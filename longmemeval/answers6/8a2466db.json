@@ -1,0 +1,5 @@
+{
+ "question_id": "8a2466db",
+ "answer": "In the s008 (2023/05/21) session, the assistant gave tips for learning advanced Adobe Premiere Pro settings: master the Timeline Panel, understand the Render Cache, use the Lumetri Color Panel for color grading, explore Audio Advanced Settings (Audio Clip Mixer, Dynamics/EQ plugins, Audio Gain/Normalize), and explore the Effects and Transitions panel/library.",
+ "basis": "s008_2023/05/21 memos #1-13: user asked about learning advanced Adobe Premiere Pro settings; assistant listed Timeline Panel, Render Cache, Lumetri Color Panel, Audio Advanced Settings, Effects and Transitions as resources/tips."
+}

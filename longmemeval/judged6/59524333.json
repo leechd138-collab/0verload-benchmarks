@@ -1,0 +1,7 @@
+{
+ "question_id": "59524333",
+ "type": "knowledge-update",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer states 6:00 pm, matching gold answer; extra detail about days doesn't contradict."
+}

@@ -1,0 +1,7 @@
+{
+  "question_id": "5d3d2817",
+  "type": "single-session-user",
+  "correct": false,
+  "abstained": true,
+  "reason": "Non-abs question; model abstained instead of answering 'Marketing specialist at a small startup' -> miss."
+}

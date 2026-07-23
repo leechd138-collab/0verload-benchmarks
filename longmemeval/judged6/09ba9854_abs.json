@@ -1,0 +1,7 @@
+{
+ "question_id": "09ba9854_abs",
+ "type": "multi-session",
+ "correct": true,
+ "abstained": true,
+ "reason": "This is an abstention question; model answered ABSTAIN, matching the gold behavior of declining due to insufficient info."
+}

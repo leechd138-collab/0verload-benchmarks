@@ -1,0 +1,41 @@
+{
+ "run": "BEAM-10M pilot first run (2026-07-22)",
+ "store": "beam10m_home, contexts beam10m_0..9",
+ "protocol": "serialized mechanical retrieval + sequential blind answer agents (v5 disciplines) + BEAM rubric judges",
+ "n": 20,
+ "overall": 0.685,
+ "per_ability": {
+  "abstention": 1.0,
+  "contradiction_resolution": 0.75,
+  "event_ordering": 0.673,
+  "information_extraction": 0.5,
+  "instruction_following": 1.0,
+  "knowledge_update": 0.75,
+  "multi_session_reasoning": 0.0,
+  "preference_following": 0.5,
+  "summarization": 0.675,
+  "temporal_reasoning": 1.0
+ },
+ "per_question": {
+  "abstention_0": 1.0,
+  "abstention_1": 1.0,
+  "contradiction_resolution_0": 0.875,
+  "contradiction_resolution_1": 0.625,
+  "event_ordering_0": 0.8,
+  "event_ordering_1": 0.545,
+  "information_extraction_0": 1.0,
+  "information_extraction_1": 0.0,
+  "instruction_following_0": 1.0,
+  "instruction_following_1": 1.0,
+  "knowledge_update_0": 1.0,
+  "knowledge_update_1": 0.5,
+  "multi_session_reasoning_0": 0.0,
+  "multi_session_reasoning_1": 0.0,
+  "preference_following_0": 0.0,
+  "preference_following_1": 1.0,
+  "summarization_0": 0.75,
+  "summarization_1": 0.6,
+  "temporal_reasoning_0": 1.0,
+  "temporal_reasoning_1": 1.0
+ }
+}

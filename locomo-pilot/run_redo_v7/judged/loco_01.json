@@ -1,0 +1,6 @@
+{
+ "qid": "loco_01",
+ "category": 1,
+ "correct": true,
+ "reason": "\"Dog grooming\" contains the gold key fact \"Grooming\"; equivalent meaning."
+}

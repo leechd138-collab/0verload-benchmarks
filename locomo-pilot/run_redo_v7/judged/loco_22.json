@@ -1,0 +1,6 @@
+{
+ "qid": "loco_22",
+ "category": 2,
+ "correct": true,
+ "reason": "Model states 10 July 2023, matching the gold key date exactly; extra context is fine."
+}

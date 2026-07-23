@@ -1,0 +1,6 @@
+{
+ "qid": "loco_49",
+ "category": 5,
+ "correct": false,
+ "reason": "Gold gives a real fact (custom controller decorations); model declines/says not mentioned for Joanna, missing the key fact, so it is wrong under the rules."
+}

@@ -1,0 +1,1 @@
+{"question_id": "multi_session_reasoning_1", "type": "multi_session_reasoning", "item_scores": [0.0], "llm_judge_score": 0.0, "reason": "Answer totals 6,000 qps (1,500+2,000+2,500; alt 3,700); rubric requires 5,000, which never appears."}

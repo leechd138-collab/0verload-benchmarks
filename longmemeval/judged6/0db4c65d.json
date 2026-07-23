@@ -1,0 +1,7 @@
+{
+ "question_id": "0db4c65d",
+ "type": "temporal-reasoning",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer 18 days matches gold's primary accepted answer of 18 days."
+}

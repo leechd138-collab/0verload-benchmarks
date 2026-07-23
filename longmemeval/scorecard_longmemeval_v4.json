@@ -1,0 +1,422 @@
+[
+ {
+  "question_id": "09ba9854_abs",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": true,
+  "reason": "ABSTAIN on abstention question \u2014 correct"
+ },
+ {
+  "question_id": "0db4c65d",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "18 days matches gold"
+ },
+ {
+  "question_id": "0e5e2d1a",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "38 subjects matches gold"
+ },
+ {
+  "question_id": "15745da0_abs",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": true,
+  "reason": "Correctly abstains; notes cameras not films were mentioned"
+ },
+ {
+  "question_id": "1da05512",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Uses storage capacity issues and external-drive reliance to recommend buying now"
+ },
+ {
+  "question_id": "1e043500",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Summer Vibes matches gold"
+ },
+ {
+  "question_id": "2133c1b5_abs",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Correctly notes apartment is in Harajuku, no Shinjuku record \u2014 matches gold abstention behavior"
+ },
+ {
+  "question_id": "2ebe6c90",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "21 days matches gold"
+ },
+ {
+  "question_id": "352ab8bd",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "~20% average framerate improvement matches gold"
+ },
+ {
+  "question_id": "35a27287",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Suggests Spanish/French language-practice and cultural-exchange events"
+ },
+ {
+  "question_id": "3b6f954b",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "University of Melbourne matches gold"
+ },
+ {
+  "question_id": "3ba21379",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Ford F-150 pickup truck matches gold"
+ },
+ {
+  "question_id": "4baee567",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "12 times at Arrowhead matches gold"
+ },
+ {
+  "question_id": "4c36ccef",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Roscioli matches gold"
+ },
+ {
+  "question_id": "505af2f5",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Variations on almond milk/vanilla/honey base, low sugar and cheap"
+ },
+ {
+  "question_id": "54026fce",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Builds on virtual coffee break idea for remote worker missing watercooler chats"
+ },
+ {
+  "question_id": "57f827a0",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Tailors advice to new mid-century modern dresser plans and design aesthetic as gold requires"
+ },
+ {
+  "question_id": "59524333",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "6:00 pm matches gold"
+ },
+ {
+  "question_id": "5d3d2817",
+  "type": "single-session-user",
+  "correct": false,
+  "abstained": false,
+  "reason": "Says worked at a startup managing interns but omits the key fact of being a marketing specialist"
+ },
+ {
+  "question_id": "60bf93ed_abs",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": true,
+  "reason": "ABSTAIN on abstention question \u2014 correct"
+ },
+ {
+  "question_id": "6a1eabeb",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "25:50 matches gold 25 minutes 50 seconds"
+ },
+ {
+  "question_id": "6aeb4375",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Four Korean restaurants matches gold"
+ },
+ {
+  "question_id": "6c49646a",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "3,000 miles matches gold"
+ },
+ {
+  "question_id": "73d42213",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "9:00 AM matches gold"
+ },
+ {
+  "question_id": "75f70248",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Attributes sneezing to cat shedding and living-room dust per gold"
+ },
+ {
+  "question_id": "77eafa52",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "$300 more matches gold"
+ },
+ {
+  "question_id": "7a8d0b71",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "$2,000 for influencer marketing matches gold"
+ },
+ {
+  "question_id": "8752c811",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Sound effects (ambient, diegetic, non-diegetic) matches gold 27th parameter"
+ },
+ {
+  "question_id": "8a2466db",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Premiere Pro-specific resources covering advanced settings"
+ },
+ {
+  "question_id": "8aef76bc",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Mod Podge matches gold"
+ },
+ {
+  "question_id": "8e9d538c",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "17 skeins matches gold"
+ },
+ {
+  "question_id": "a3332713",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "$200 total matches gold"
+ },
+ {
+  "question_id": "a9f6b44c",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "Two bikes matches gold 2"
+ },
+ {
+  "question_id": "ac031881",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Designation LIV matches gold"
+ },
+ {
+  "question_id": "b0479f84",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Recommends documentaries similar to Our Planet/Free Solo/Tiger King viewing history"
+ },
+ {
+  "question_id": "c14c00dd",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Trader Joe's matches gold"
+ },
+ {
+  "question_id": "c4ea545c",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Yes, gym frequency increased (3x to 4x/week) matches gold Yes"
+ },
+ {
+  "question_id": "c7dc5443",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "5-2 record matches gold"
+ },
+ {
+  "question_id": "c8090214_abs",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": true,
+  "reason": "Correctly abstains; no iPad purchase in memory"
+ },
+ {
+  "question_id": "caf03d32",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Tips tied to beef stew success and slow-cooker yogurt project"
+ },
+ {
+  "question_id": "caf9ead2",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "About 5 hours matches gold"
+ },
+ {
+  "question_id": "cf22b7bf",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "10 pounds matches gold"
+ },
+ {
+  "question_id": "d24813b1",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Leads with proven lemon poppyseed cake and manageable variations"
+ },
+ {
+  "question_id": "d3ab962e",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "8 miles total matches gold"
+ },
+ {
+  "question_id": "d52b4f67",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Grand Ballroom matches gold"
+ },
+ {
+  "question_id": "d596882b",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "By Chloe matches gold"
+ },
+ {
+  "question_id": "d905b33f",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "20% discount matches gold"
+ },
+ {
+  "question_id": "dccbc061",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Staunch atheist matches gold"
+ },
+ {
+  "question_id": "e25c3b8d",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "$300 saved matches gold"
+ },
+ {
+  "question_id": "e66b632c",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "States previous PB was 27:45, matching gold"
+ },
+ {
+  "question_id": "f8c5f88b",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Sports store downtown matches gold"
+ },
+ {
+  "question_id": "f9e8c073",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Five sessions matches gold"
+ },
+ {
+  "question_id": "fca762bc",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Memrise matches gold"
+ },
+ {
+  "question_id": "gpt4_45189cb4",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Order NBA game, college championship, NFL playoffs matches gold"
+ },
+ {
+  "question_id": "gpt4_5438fa52",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Spanish classes first matches gold"
+ },
+ {
+  "question_id": "gpt4_65aabe59",
+  "type": "temporal-reasoning",
+  "correct": false,
+  "abstained": false,
+  "reason": "Says mesh network was set up first; gold is smart thermostat"
+ },
+ {
+  "question_id": "gpt4_74aed68e",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "29 days matches gold"
+ },
+ {
+  "question_id": "gpt4_8279ba02",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "10 days matches gold"
+ },
+ {
+  "question_id": "gpt4_93159ced_abs",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": true,
+  "reason": "Correctly states no Google job appears in history"
+ },
+ {
+  "question_id": "gpt4_9a159967",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "United Airlines matches gold"
+ }
+]

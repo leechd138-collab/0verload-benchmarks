@@ -1,0 +1,1 @@
+{"question_id": "multi_session_reasoning_0", "type": "multi_session_reasoning", "item_scores": [0.0], "llm_judge_score": 0.0, "reason": "Answer totals 2.3 million documents (1.5M + 800K); rubric requires 1.8 million, which never appears."}

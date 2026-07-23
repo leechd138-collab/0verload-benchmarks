@@ -1,0 +1,1 @@
+{"question_id": "knowledge_update_1", "type": "knowledge_update", "item_scores": [0.0, 1.0], "llm_judge_score": 0.5, "reason": "Answer states 12 tasks (rubric requires 14) but correctly states the 85% completion target."}

@@ -1,0 +1,17 @@
+{
+ "question_id": "summarization_1",
+ "type": "summarization",
+ "item_scores": [
+  0.5,
+  0.5,
+  0.0,
+  1.0,
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5
+ ],
+ "llm_judge_score": 0.5,
+ "reason": "Fine-tuning JSONL covered; no Kubernetes cluster/manifests, misconfigured-port diagnosis, Flask endpoint, memoization, resource limits/health checks, or atomic cache-miss handling."
+}

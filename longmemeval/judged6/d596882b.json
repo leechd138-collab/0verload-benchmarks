@@ -1,0 +1,7 @@
+{
+ "question_id": "d596882b",
+ "type": "single-session-assistant",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer 'By Chloe' matches gold answer exactly."
+}

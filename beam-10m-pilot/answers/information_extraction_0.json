@@ -1,0 +1,5 @@
+{
+ "question_id": "information_extraction_0",
+ "answer": "When setting up logs to catch the \"IngestionParseError\" (with a 400 status code) during the testing-suite work on February 15, 2025, you said you were targeting a 98% detection rate across 10,000 test records.",
+ "basis": "beam10m_7/s000#75-76 and #278-281 (Feb-15-2025 USER: 'setting up logs to catch IngestionParseError with a 400 status code, targeting 98% detection across 10,000 test records'); cross-checked all 'records'/'detection' keyword hits across beam10m_0..9 — only this session pairs a detection rate with 'test records' for a log setup."
+}

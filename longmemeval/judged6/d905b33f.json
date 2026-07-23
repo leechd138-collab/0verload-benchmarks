@@ -1,0 +1,7 @@
+{
+ "question_id": "d905b33f",
+ "type": "multi-session",
+ "correct": false,
+ "abstained": true,
+ "reason": "Question is not an _abs type; model abstained instead of giving the gold answer \"20%\", so it is WRONG per rules."
+}

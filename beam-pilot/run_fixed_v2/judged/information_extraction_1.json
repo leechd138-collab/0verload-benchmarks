@@ -1,0 +1,9 @@
+{
+ "question_id": "information_extraction_1",
+ "type": "information_extraction",
+ "item_scores": [
+  1.0
+ ],
+ "llm_judge_score": 1.0,
+ "reason": "Port 4000 stated."
+}

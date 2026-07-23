@@ -1,0 +1,7 @@
+{
+  "question_id": "59524333",
+  "type": "knowledge-update",
+  "correct": false,
+  "abstained": false,
+  "reason": "Gold is 6:00 pm; model answered 7:00 pm, a different time."
+}

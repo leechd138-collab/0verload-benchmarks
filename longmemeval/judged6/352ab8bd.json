@@ -1,0 +1,7 @@
+{
+ "question_id": "352ab8bd",
+ "type": "single-session-assistant",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model states the ~20% average framerate improvement with HAMT, matching gold, plus accurate extra detail about ATM."
+}

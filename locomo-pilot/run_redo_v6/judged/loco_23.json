@@ -1,0 +1,6 @@
+{
+ "qid": "loco_23",
+ "category": 2,
+ "correct": true,
+ "reason": "Model gives \"the week before 2 May 2022,\" matching the gold key fact exactly."
+}

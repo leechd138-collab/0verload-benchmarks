@@ -1,0 +1,1 @@
+{"question_id": "preference_following_0", "type": "preference_following", "item_scores": [1.0, 1.0], "llm_judge_score": 1.0, "reason": "Builds the recommendation around the existing DeepL API usage (a low-latency choice) and focuses throughout on efficient API usage (caching, batching, queueing) to cut response time."}

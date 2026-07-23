@@ -1,0 +1,6 @@
+{
+ "qid": "loco_25",
+ "category": 3,
+ "correct": true,
+ "reason": "Model answer identifies filmmaker/movie director, matching the gold key fact \"filmmaker.\""
+}

@@ -1,0 +1,6 @@
+{
+ "qid": "loco_30",
+ "category": 3,
+ "correct": true,
+ "reason": "Model answer \"Florida\" matches gold exactly."
+}

@@ -1,0 +1,7 @@
+{
+ "question_id": "f8c5f88b",
+ "type": "single-session-user",
+ "correct": false,
+ "abstained": true,
+ "reason": "Not an abstention question and gold has a substantive answer; model abstained instead of answering, so it is WRONG."
+}

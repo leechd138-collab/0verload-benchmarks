@@ -1,0 +1,7 @@
+{
+  "question_id": "c4ea545c",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model says Yes and gives detail consistent with going more frequently, matching gold Yes."
+}

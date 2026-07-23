@@ -1,0 +1,144 @@
+{"t":"latency-optimization","p":"note","c":"[None|user] What's the best way to measure the performance improvement after implementing these optimizations?"}
+{"t":"latency-optimization","p":"note","c":"[None|assistant] Measuring performance improvement after implementing optimizations is crucial to validate the effectiveness of changes."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Baseline measurement: measure API performance (response time, throughput, error rates) before any optimizations."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Optimization implementation: apply optimizations such as a more efficient library, caching, or asynchronous processing."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Post-optimization measurement: re-measure performance and compare new metrics against the baseline to assess improvement."}
+{"t":"latency-optimization","p":"reference","c":"[None|assistant] Apache JMeter is a popular open-source load testing tool."}
+{"t":"latency-optimization","p":"reference","c":"[None|assistant] Locust is an easy-to-use, distributed, user load testing tool."}
+{"t":"latency-optimization","p":"reference","c":"[None|assistant] Artillery is a modern load testing tool focused on ease of use and flexibility."}
+{"t":"latency-optimization","p":"reference","c":"[None|assistant] cProfile is a built-in Python profiler."}
+{"t":"latency-optimization","p":"reference","c":"[None|assistant] Py-Spy is a sampling profiler for Python programs that works without modifying the profiled program."}
+{"t":"latency-optimization","p":"reference","c":"[None|assistant] Prometheus is a monitoring solution that scrapes metrics from an application."}
+{"t":"latency-optimization","p":"reference","c":"[None|assistant] Grafana is a visualization tool used with Prometheus to build dashboards."}
+{"t":"latency-optimization","p":"reference","c":"[None|assistant] Redis Insight is a web-based tool for monitoring Redis performance."}
+{"t":"latency-optimization","p":"example","c":"[None|assistant] Install command for Locust load testing tool: pip install locust."}
+{"t":"latency-optimization","p":"example","c":"[None|assistant] Locust load test script: LanguageDetectionUser(HttpUser) class with wait_time=between(1,5) and a language_detection task that POSTs {text: 'Hello, how are you?'} to /api/language-detect."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Run Locust with locust -f locustfile.py then open http://localhost:8089 to start the load test and view results."}
+{"t":"latency-optimization","p":"example","c":"[None|assistant] Flask code example: /api/language-detect endpoint using redis_client (redis.Redis host='localhost', port=6379, db=0) caching langdetect detect() results under key language_detection:{text} with 600s (10 min) expiry via redis_client.set(..., ex=600), wrapped in cProfile.run('app.run(port=4000)', sort='cumulative')."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Run the profiled Flask app with python app.py."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Install Prometheus and Grafana per the official documentation."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Configure Prometheus to scrape metrics by adding a scrape configuration in prometheus.yml."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Create Grafana dashboards by adding Prometheus as a data source and visualizing metrics such as response time, throughput, and error rates."}
+{"t":"react-chat-ui","p":"note","c":"[None|user] User is trying to improve the performance of the chat UI and wants the language badge displayed correctly on mobile screens."}
+{"t":"react-chat-ui","p":"state","c":"[None|user] User has set the language badge max-width to 480px but is unsure if that is the best approach."}
+{"t":"react-chat-ui","p":"note","c":"[None|user] User asked whether a more flexible layout or different CSS unit would be better for the max-width."}
+{"t":"react-chat-ui","p":"example","c":"[None|user] Current language badge HTML: <div class='language-badge'><span>Language: {{ language }}</span></div>."}
+{"t":"react-chat-ui","p":"note","c":"[None|user] User tried a table and a flexbox layout for the badge but is unsure which is best suited."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Recommends CSS Flexbox layout so the language badge adapts responsively to mobile screens."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Recommends using relative units like em, rem, or % for dimensions to ensure responsiveness."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Recommends media queries to adjust styles for different screen sizes."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Updated language-badge CSS: display:flex, align-items/justify-content:center, width/max-width:100%, height:2rem, border-radius:0.5rem, padding:0.5rem, box-sizing:border-box; @media (max-width:480px) sets height:1.5rem, padding:0.3rem, span font-size:0.8rem."}
+{"t":"react-chat-ui","p":"note","c":"[None|user] User is implementing a webhook to notify the frontend of language detection updates and wants it to return a 200 OK status."}
+{"t":"react-chat-ui","p":"reference","c":"[None|user] User is using React 18.2 with React Router v6.14 for navigation."}
+{"t":"react-chat-ui","p":"example","c":"[None|user] User's App.jsx uses useState/useEffect with axios.get('/api/language-detect') inside a BrowserRouter/Routes setup to set the language state (React Router v6.14, React 18.2)."}
+{"t":"language-detection","p":"todo","c":"[None|user] User scheduled a code review for the language detection module on March 15, 2024."}
+{"t":"react-chat-ui","p":"note","c":"[None|user] User wants help implementing the webhook and reviewing the code before the March 15, 2024 review."}
+{"t":"react-chat-ui","p":"design","c":"[None|assistant] Proposes a Flask backend /api/webhook endpoint returning jsonify({status: success}), 200 alongside a Flask /api/language-detect endpoint (detect_language placeholder returns 'en', app.run(port=4000))."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Frontend code adds new EventSource('/api/webhook') with onmessage parsing JSON and setLanguage(data.language), closed in the useEffect cleanup."}
+{"t":"react-chat-ui","p":"design","c":"[None|assistant] Recommends Server-Sent Events (SSE) so the backend streams events to the frontend for webhook updates."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Flask SSE example: /api/sse route returns Response(event_stream(), mimetype='text/event-stream') yielding an SSE data event with the detected language every 5 seconds (time.sleep(5)); alongside /api/webhook (POST, 200 OK) and /api/language-detect (port 4000)."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Frontend updated to use new EventSource('/api/sse'), parsing event.data JSON to setLanguage, with cleanup closing the source in useEffect."}
+{"t":"react-chat-ui","p":"warning","c":"[None|user] User is getting errors navigating between routes after upgrading to React 18.2 with React Router v6.14."}
+{"t":"react-chat-ui","p":"example","c":"[None|user] User's App.jsx defines a BrowserRouter with Routes for path '/' (Home) and '/about' (About) using inline div elements, React Router v6.14 syntax."}
+{"t":"react-chat-ui","p":"lesson","c":"[None|assistant] Common React Router v6 upgrade issues: incorrect import statements, incorrect route structure, or Strict Mode side effects."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Refactored code defines separate Home and About function components rendered via Route element={<Home/>} and Route element={<About/>}."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Debugging steps: check browser console errors, check the Network tab for failed requests, and inspect the component tree with React DevTools."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Example using the Link component from react-router-dom: <Link to='/about'>About</Link> inside a nav list on the Home component."}
+{"t":"react-chat-ui","p":"note","c":"[None|user] User agreed to check the console for errors, verify imports, and double-check route definitions."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] When debugging React Router errors, check for syntax errors, incorrect imports, and runtime errors in route definitions or component rendering."}
+{"t":"react-chat-ui","p":"note","c":"[None|user] User asked what to do if errors persist after checking the console and imports."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Recommended dependency pin: npm install react-router-dom@6.14.1 react@18.2.0."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Suggests simplifying to a minimal Home/About route setup to isolate the navigation bug."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Suggests checking for typos in component names, incorrect path syntax, and unclosed JSX tags."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Example wrapping the app in React's StrictMode via a RootApp component (<StrictMode><App/></StrictMode>) to surface hidden issues."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Suggests checking for conflicting package versions using npm ls react-router-dom and npm ls react."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Lint check commands: npm install eslint --save-dev then npx eslint ."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Suggests seeking community help on Stack Overflow or the React subreddit if the issue persists."}
+{"t":"react-chat-ui","p":"note","c":"[None|user] User asked what to do if route navigation issues persist after trying all prior steps."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Advanced troubleshooting: verify BrowserRouter's HTML5 history API usage, check nested route definitions, and use the useNavigate hook correctly for programmatic navigation."}
+{"t":"react-chat-ui","p":"warning","c":"[None|assistant] Nesting multiple BrowserRouter components can cause routing issues."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Suggests using the useLocation hook to debug and log the current pathname."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Debug example logs useLocation() in Home, About, and App components via console.log('Home Location:', location) etc., using useNavigate for programmatic navigation."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Example uses useNavigate() inside useEffect with setTimeout(() => navigate('/about'), 3000) to programmatically redirect after 3 seconds."}
+{"t":"language-detection","p":"note","c":"[None|user] User wants to detect the language of text using the franc library and its franc.all method but is unsure how to use it correctly."}
+{"t":"language-detection","p":"example","c":"[None|user] User's current code: import franc from 'franc'; function detectLanguage(text){ return franc.all(text); } console.log(detectLanguage('Hello, world!'))."}
+{"t":"language-detection","p":"note","c":"[None|assistant] franc.all returns an array of ISO 639-3 language codes representing detected languages in the text."}
+{"t":"language-detection","p":"procedure","c":"[None|assistant] Install franc via npm install franc."}
+{"t":"language-detection","p":"decision","c":"[None|assistant] Recommends mapping franc's ISO 639-3 codes to human-readable names using the languages npm library."}
+{"t":"language-detection","p":"example","c":"[None|assistant] Improved code: import franc from 'franc'; import languages from 'languages'; function detectLanguage(text){ const codes=franc.all(text); return codes.map(c=>languages[c]?.name||'Unknown'); } with examples returning English, French, Spanish, Italian."}
+{"t":"language-detection","p":"procedure","c":"[None|assistant] Install the mapping library via npm install languages."}
+{"t":"language-detection","p":"note","c":"[None|user] User wants to optimize language detection API response time and compares franc against langdetect, believing langdetect might be faster."}
+{"t":"language-detection","p":"example","c":"[None|user] User's current code uses franc(text) in a detectLanguage function called via axios.get('/api/language-detect', {params:{text:'Hello, world!'}})."}
+{"t":"language-detection","p":"example","c":"[None|assistant] Install both libraries: npm install franc langdetect."}
+{"t":"language-detection","p":"example","c":"[None|assistant] Express /api/language-detect endpoint on PORT=4000 selects between franc(text) and detect.detect(text)[0] based on a library query param, throwing 'Unsupported library' otherwise."}
+{"t":"language-detection","p":"procedure","c":"[None|assistant] Recommends using the benchmark npm package (npm install benchmark) to compare franc vs langdetect speed."}
+{"t":"language-detection","p":"example","c":"[None|assistant] Benchmark.js Suite adds 'franc' and 'langdetect' cases calling franc('Hello, world!') and detect.detect('Hello, world!'), logging the fastest on 'complete'."}
+{"t":"docker-deployment","p":"note","c":"[None|user] User asked how to integrate the chosen language-detection library into their existing Docker setup."}
+{"t":"language-detection","p":"decision","c":"[None|assistant] Example assumes langdetect was chosen as the language-detection library for the Docker integration walkthrough."}
+{"t":"docker-deployment","p":"example","c":"[None|assistant] Express app (PORT=4000) with /api/language-detect using detect.detect(text)[0] via the langdetect package."}
+{"t":"docker-deployment","p":"example","c":"[None|assistant] package.json for language-detection-api v1.0.0 depends on express ^4.18.2 and langdetect ^1.0.1, start script node index.js."}
+{"t":"docker-deployment","p":"example","c":"[None|assistant] Dockerfile: FROM node:18-alpine, WORKDIR /usr/src/app, RUN npm ci --production, EXPOSE 4000, CMD [node, index.js]."}
+{"t":"docker-deployment","p":"procedure","c":"[None|assistant] Build and run: docker build -t language-detection-api . then docker run -p 4000:4000 language-detection-api."}
+{"t":"docker-deployment","p":"procedure","c":"[None|assistant] Test with curl http://localhost:4000/api/language-detect?text=Hello%2C%20world!."}
+{"t":"docker-deployment","p":"decision","c":"[None|assistant] Recommends multi-stage Docker builds to reduce image size, separating the build stage from the runtime stage."}
+{"t":"docker-deployment","p":"example","c":"[None|assistant] Multi-stage Dockerfile: builder stage FROM node:18-alpine AS builder runs npm ci --production, final stage FROM node:18-alpine copies COPY --from=builder /usr/src/app ., EXPOSE 4000, CMD node index.js."}
+{"t":"docker-deployment","p":"note","c":"[None|user] User asked whether the Dockerfile for the translation microservice also needs updating for the language-detection library."}
+{"t":"translation-service","p":"example","c":"[None|assistant] Express translation microservice (PORT=5000) /api/translate uses detect.detect(text)[0] as sourceLanguage then builds a placeholder translatedText string."}
+{"t":"translation-service","p":"example","c":"[None|assistant] package.json for translation-service v1.0.0 depends on express ^4.18.2 and langdetect ^1.0.1."}
+{"t":"translation-service","p":"example","c":"[None|assistant] Translation-service Dockerfile mirrors the language-detection one but with EXPOSE 5000, base image node:18-alpine."}
+{"t":"translation-service","p":"procedure","c":"[None|assistant] Build and run: docker build -t translation-service . then docker run -p 5000:5000 translation-service."}
+{"t":"translation-service","p":"procedure","c":"[None|assistant] Test with curl http://localhost:5000/api/translate?text=Hello%2C%20world!&targetLanguage=es."}
+{"t":"translation-service","p":"decision","c":"[None|assistant] Recommends a multi-stage Dockerfile for the translation-service too, using node:18-alpine for both build and runtime stages, EXPOSE 5000."}
+{"t":"language-detection","p":"todo","c":"[None|user] User needs to schedule a code review for the language detection module and wants the code ready for it."}
+{"t":"react-chat-ui","p":"example","c":"[None|user] User's code imports franc in an App component using useEffect to call franc('Hello, world!') and setLanguage, rendered via React Router v6.14 (React 18.2) with malformed JSX <div(Language: {language}) />."}
+{"t":"language-detection","p":"todo","c":"[None|user] User scheduled the code review for March 15, 2024, and wants everything working correctly by then."}
+{"t":"react-chat-ui","p":"warning","c":"[None|assistant] Flagged issues: invalid JSX syntax in the Route element prop, a naming conflict between the language state and a local language variable inside useEffect, and missing error handling around franc."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Refactored into a LanguageDetector component with language/error state, wrapping franc(text) in try/catch and setError(err.message) on failure; App renders <LanguageDetector/> via Route."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Pre-review checklist: test with different input texts, add code comments/documentation, and format code with Prettier following the Airbnb JavaScript Style Guide."}
+{"t":"react-chat-ui","p":"note","c":"[None|user] User set up a webhook to notify the frontend of language detection updates (React 18.2, React Router v6.14, franc library) and wants help testing it returns a 200 OK status."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Backend (Express, PORT=4000): /api/language-detect returns franc(text); /api/webhook is an SSE endpoint writing a language data event every 5000ms via setInterval."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Frontend App uses new EventSource('/api/webhook') with onmessage setting language state and onerror logging 'EventSource failed:' then closing the connection."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] To test: run the backend on its port (4000), run the React frontend, and confirm the UI receives updates every 5 seconds via the webhook."}
+{"t":"react-chat-ui","p":"note","c":"[None|user] User asked whether CORS needs to be configured for the webhook endpoint."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Install the cors Express middleware via npm install cors."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Backend adds app.use(cors()) (PORT 4000) to enable CORS for /api/language-detect and the /api/webhook SSE endpoint."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Custom CORS config example: corsOptions = { origin: 'http://your-frontend-domain.com', methods: ['GET','POST'], allowedHeaders: ['Content-Type','Authorization'] } passed to cors(corsOptions)."}
+{"t":"translation-service","p":"note","c":"[None|user] User asked whether CORS also needs to be configured for the translation microservice."}
+{"t":"translation-service","p":"procedure","c":"[None|assistant] Install cors middleware for the translation microservice via npm install cors."}
+{"t":"translation-service","p":"example","c":"[None|assistant] Translation microservice (Express, PORT=5000) adds app.use(cors()) to its /api/translate endpoint, which uses franc(text) as sourceLanguage."}
+{"t":"translation-service","p":"example","c":"[None|assistant] Frontend example fetches /api/translate?text=Hello,%20world!&targetLanguage=es via axios inside useEffect and renders the translatedText state."}
+{"t":"translation-service","p":"note","c":"[None|user] User wants retry logic with exponential backoff for DeepL API calls that fail with a 429 status."}
+{"t":"translation-service","p":"example","c":"[None|user] User's retry_with_exponential_backoff(max_attempts=5, initial_delay=1) doubles delay after each failed deepL_api_call() attempt, simulated to raise '429 status' about 50% of the time (random.random() < 0.5)."}
+{"t":"translation-service","p":"decision","c":"[None|assistant] Recommends only retrying on the specific 429 status (checking '429' in str(e)) rather than catching all exceptions."}
+{"t":"translation-service","p":"decision","c":"[None|assistant] Recommends adding random jitter (random.uniform(0, 0.5)) to the backoff delay to avoid synchronized retries across clients."}
+{"t":"translation-service","p":"example","c":"[None|assistant] Refined retry_with_exponential_backoff catches only 429 errors, sleeps delay + random.uniform(0,0.5) (jitter), doubles delay each attempt (max_attempts=5, initial_delay=1), and logs each retry attempt."}
+{"t":"translation-service","p":"state","c":"[None|user] Translation API currently has an average response time of 220ms against an SLA of 300ms."}
+{"t":"translation-service","p":"example","c":"[None|user] User's async translate_text simulates translation with await asyncio.sleep(0.2) and returns text.upper(), run concurrently via asyncio.gather over 6 sample texts."}
+{"t":"translation-service","p":"procedure","c":"[None|assistant] Optimization suggestions: reduce the simulated processing/sleep time, batch multiple texts per API call, and control concurrency to avoid overloading the API."}
+{"t":"translation-service","p":"example","c":"[None|assistant] Optimized version reduces the simulated delay to await asyncio.sleep(0.1) per translate_text call."}
+{"t":"translation-service","p":"example","c":"[None|assistant] Batch-processing example groups texts into batch_size=2 chunks, calls translate_texts(batch) with await asyncio.sleep(0.1 * len(texts)), then flattens results via asyncio.gather."}
+{"t":"translation-service","p":"design","c":"[None|assistant] Suggests caching frequently-translated texts to avoid redundant translation calls."}
+{"t":"translation-service","p":"decision","c":"[None|user] User decided to keep the translation service as a separate microservice on port 4500 for scalability."}
+{"t":"translation-service","p":"decision","c":"[None|user] User chose Node.js and Express.js for the translation microservice."}
+{"t":"translation-service","p":"example","c":"[None|user] Starting Express app on port = 4500 with a stub GET /translate route returning 'Translation service'."}
+{"t":"translation-service","p":"procedure","c":"[None|assistant] Set up the project via mkdir translation-service && cd translation-service && npm init -y && npm install express body-parser."}
+{"t":"translation-service","p":"example","c":"[None|assistant] server.js sets up Express with body-parser JSON middleware on port = 4500 with a stub GET /translate route."}
+{"t":"translation-service","p":"example","c":"[None|assistant] Adds a mock translateText(text, targetLanguage) returning `${text} (translated to ${targetLanguage})`, exposed via POST /translate which validates text/targetLanguage and 400s if missing."}
+{"t":"translation-service","p":"procedure","c":"[None|assistant] Test via curl -X POST http://localhost:4500/translate with header Content-Type: application/json and body {text: 'Hello, world!', targetLanguage: 'es'}, expecting response {translatedText: 'Hello, world! (translated to es)'}."}
+{"t":"docker-deployment","p":"example","c":"[None|assistant] Dockerfile for translation-service: FROM node:18-alpine, WORKDIR /usr/src/app, RUN npm ci --production, EXPOSE 4500, CMD [node, server.js]."}
+{"t":"docker-deployment","p":"procedure","c":"[None|assistant] Build and run: docker build -t translation-service . then docker run -p 4500:4500 translation-service."}
+{"t":"translation-service","p":"note","c":"[None|user] User asked how to keep DeepL retry-with-backoff logic from overwhelming the API when many requests fail simultaneously, and whether to use a circuit breaker or bulkhead pattern."}
+{"t":"translation-service","p":"design","c":"[None|assistant] A circuit breaker temporarily stops requests to the API after repeated consecutive failures until the service can recover."}
+{"t":"translation-service","p":"design","c":"[None|assistant] A bulkhead pattern isolates request groups, e.g. by limiting concurrent requests, so failures in one group don't cascade to others."}
+{"t":"translation-service","p":"example","c":"[None|assistant] CircuitBreaker class (max_failures=5, reset_timeout=30) tracks failure_count and toggles state between CLOSED/OPEN/HALF_OPEN, opening after 5 consecutive failures and resetting after 30s."}
+{"t":"translation-service","p":"example","c":"[None|assistant] Bulkhead class (max_concurrent_requests=5) tracks concurrent_requests and rejects calls (returns None) once the limit of 5 is reached."}
+{"t":"translation-service","p":"example","c":"[None|assistant] deepL_api_call is decorated with @circuit_breaker @bulkhead @retry_with_exponential_backoff() combining all three resilience patterns for the simulated DeepL call."}
+{"t":"translation-service","p":"state","c":"[None|user] User is currently using a simple in-memory cache for the translation API and wants better caching or database optimization strategies."}
+{"t":"redis-cache","p":"decision","c":"[None|assistant] Recommends upgrading from in-memory caching to Redis for the translation API."}
+{"t":"redis-cache","p":"design","c":"[None|assistant] Recommends an LRU (Least Recently Used) cache eviction policy to manage cache size."}
+{"t":"database-optimization","p":"procedure","c":"[None|assistant] Database optimization recommendations: proper indexing on frequently-queried columns, connection pooling, and read replicas for read-heavy workloads."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] Install the Redis client via npm install redis."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] Express /translate (PORT 4500) creates a Redis client (redis.createClient({url:'redis://localhost:6379'})), builds cache key `translate:${text}:${targetLanguage}` via generateCacheKey, checks client.get(cacheKey), and on miss calls translateText then client.setex(cacheKey, 3600, translatedText) (1 hour TTL)."}
+{"t":"database-optimization","p":"example","c":"[None|assistant] SQL example: CREATE INDEX idx_translations ON translations (text, target_language); on a translations table."}
+{"t":"database-optimization","p":"example","c":"[None|assistant] MySQL connection pool via mysql2/promise createPool({host:'localhost', user:'root', password:'password', database:'mydatabase', waitForConnections:true, connectionLimit:10, queueLimit:0})."}
+{"t":"database-optimization","p":"example","c":"[None|assistant] After a cache miss, the handler inserts the translation via pool.getConnection() then INSERT INTO translations (text, target_language, translated_text) VALUES (?, ?, ?), releasing the connection in a finally block."}

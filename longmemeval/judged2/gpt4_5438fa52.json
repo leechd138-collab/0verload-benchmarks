@@ -1,0 +1,7 @@
+{
+  "question_id": "gpt4_5438fa52",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer correctly identifies Spanish classes as happening first, matching gold."
+}

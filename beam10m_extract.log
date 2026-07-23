@@ -1,0 +1,4 @@
+cols: ['conversation_id', 'conversation_seed', 'narratives', 'user_profile', 'conversation_plan', 'user_questions', 'chat', 'probing_questions', 'plans']
+Traceback (most recent call last):
+  File "<stdin>", line 19, in <module>
+AttributeError: 'str' object has no attribute 'get'

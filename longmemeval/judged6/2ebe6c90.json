@@ -1,0 +1,7 @@
+{
+ "question_id": "2ebe6c90",
+ "type": "temporal-reasoning",
+ "correct": false,
+ "abstained": true,
+ "reason": "Not an _abs question; gold requires a computed duration (21/22 days), but model abstained instead of answering, so it is scored WRONG per rules."
+}

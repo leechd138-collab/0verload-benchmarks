@@ -1,0 +1,7 @@
+{
+ "question_id": "2133c1b5_abs",
+ "type": "knowledge-update",
+ "correct": true,
+ "abstained": true,
+ "reason": "This is an abstention question; model declined to answer citing no relevant info found, matching gold's decline-to-answer behavior."
+}

@@ -1,0 +1,7 @@
+{
+ "question_id": "dccbc061",
+ "type": "single-session-user",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer matches gold exactly, supported by direct quote from session."
+}

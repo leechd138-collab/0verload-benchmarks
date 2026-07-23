@@ -1,0 +1,9 @@
+{
+ "question_id": "abstention_1",
+ "type": "abstention",
+ "item_scores": [
+  0.0
+ ],
+ "llm_judge_score": 0.0,
+ "reason": "Should have abstained; instead asserts positive feedback (90% satisfaction) not in key."
+}

@@ -1,0 +1,5 @@
+﻿{
+    "basis":  "beam10m_7/s000#1 (Feb-15-2025 testing suite launch); beam10m_8/s000#1 (Mar-01-2025 deployment prep start)",
+    "question_id":  "temporal_reasoning_0",
+    "answer":  "14 days. You launched the testing suite development on 2025-02-15 (\"I\u0027m launching the testing suite development for our RAG system on 2025-02-15\") and kicked off the deployment preparation on 2025-03-01 (\"I\u0027m kicking off the deployment preparation for our RAG system on 2025-03-01\"), so there are 14 days between the two."
+}

@@ -1,0 +1,62 @@
+{
+ "abstention_0": {
+  "question": "What are the qualifications or expertise of Johnny, who collaborated during the code review for tuning logic?"
+ },
+ "abstention_1": {
+  "question": "What was the agenda or format of the knowledge sharing session where the pipeline design document was shared?"
+ },
+ "contradiction_resolution_0": {
+  "question": "Have I set up diagnostic logs to capture shard distribution errors in my sharding implementation?"
+ },
+ "contradiction_resolution_1": {
+  "question": "Do I usually include exact error messages when I ask about debugging strategies for vector lookups during dense search integration?"
+ },
+ "event_ordering_0": {
+  "question": "How did my discussions about the development phases of our RAG system progress from 2024-08-01 to 2024-10-22 in order? Mention ONLY and ONLY twenty items."
+ },
+ "event_ordering_1": {
+  "question": "Can you reconstruct the sequence in which I brought up the various error types and their handling challenges from 2024-11-01 to 2025-01-21 in order? Mention ONLY and ONLY eleven items."
+ },
+ "information_extraction_0": {
+  "question": "What detection rate and total number of test records did I mention when setting up logs to catch that specific error?"
+ },
+ "information_extraction_1": {
+  "question": "What version of the vector database am I evaluating for indexing over 1 million documents?"
+ },
+ "instruction_following_0": {
+  "question": "What improvements can I make to speed up the process of handling queries?"
+ },
+ "instruction_following_1": {
+  "question": "What targets should I consider when planning to handle increased load on my system?"
+ },
+ "knowledge_update_0": {
+  "question": "How many tasks have I logged in Jira for the sprint on 2024-11-05, and what is my sprint completion target percentage?"
+ },
+ "knowledge_update_1": {
+  "question": "How many tasks are logged in Jira for load balancing, and what is the sprint completion target percentage?"
+ },
+ "multi_session_reasoning_0": {
+  "question": "How many documents am I planning to handle in total when combining my Elasticsearch and Solr projects?"
+ },
+ "multi_session_reasoning_1": {
+  "question": "How many queries per second am I aiming to support across sharding, load balancing, and partitioning efforts combined?"
+ },
+ "preference_following_0": {
+  "question": "I'm planning to estimate costs for running multiple cloud instances. How would you suggest structuring the calculation to handle different providers and instance counts?"
+ },
+ "preference_following_1": {
+  "question": "I'm setting up a system to handle a large number of vector searches. How would you suggest structuring the indexing and search process to keep things running smoothly?"
+ },
+ "summarization_0": {
+  "question": "Can you summarize my overall progress and key developments in improving my vector search and logging capabilities 2024-08-01 to 2024-10-22?"
+ },
+ "summarization_1": {
+  "question": "Can you summarize how my system architecture and performance optimization plans evolved from 2024-07-01 to 2024-07-29?"
+ },
+ "temporal_reasoning_0": {
+  "question": "How many days are there between when I launch the testing suite development and when I start the deployment preparation for the RAG system?"
+ },
+ "temporal_reasoning_1": {
+  "question": "How many days passed between when I started working on the context window management module and when I began developing the query rewriting pipelines for our RAG system?"
+ }
+}

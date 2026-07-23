@@ -1,0 +1,7 @@
+{
+  "question_id": "gpt4_45189cb4",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer gives correct order: NBA game, then college football championship, then NFL playoffs game, matching gold."
+}

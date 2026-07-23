@@ -1,0 +1,1 @@
+{"question_id": "instruction_following_1", "type": "instruction_following", "item_scores": [1.0], "llm_judge_score": 1.0, "reason": "Gives explicit numerical latency goals (90th percentile <200ms, 99th percentile <300ms, <300ms overall) for scalability planning."}

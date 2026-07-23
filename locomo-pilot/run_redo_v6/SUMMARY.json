@@ -1,0 +1,44 @@
+{
+ "run": "redo_v6_fresh_blind",
+ "date": "2026-07-22",
+ "store": "locomo_home (enriched keywords: semantic/thesaurus + thematic cascade, auto-attached)",
+ "score": "39/60",
+ "by_category": {
+  "1": "6/12",
+  "2": "10/12",
+  "3": "6/12",
+  "4": "10/12",
+  "5": "7/12"
+ },
+ "vs_tuned": "53/60 (prior tuned ceiling)",
+ "miss_buckets": {
+  "assembly_underprobe": [
+   "loco_00",
+   "loco_04",
+   "loco_07",
+   "loco_11",
+   "loco_32",
+   "loco_33"
+  ],
+  "over_abstention_fact_present": [
+   "loco_21",
+   "loco_30",
+   "loco_35",
+   "loco_50",
+   "loco_55",
+   "loco_58",
+   "loco_59"
+  ],
+  "retrieval_wall_or_dispute": [
+   "loco_05",
+   "loco_10",
+   "loco_18",
+   "loco_24",
+   "loco_28",
+   "loco_39",
+   "loco_44",
+   "loco_54"
+  ]
+ },
+ "note": "Fresh single-pass agents. Enrichment confirmed working (spot-check: necklace 3 direct hits, ned 4 hits). Gap to tuned dominated by enumeration under-probing and over-abstention on present facts; a few genuine retrieval walls (kitten/cat/adopt unindexed in conv-47) and gold/inference disputes."
+}

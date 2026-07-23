@@ -1,0 +1,7 @@
+{
+ "question_id": "505af2f5",
+ "type": "single-session-preference",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer builds on the existing almond milk/vanilla/honey recipe and suggests reducing sweetener/sugar reliance, matching the core gold preference; it doesn't explicitly address cost-saving but captures the main key fact."
+}

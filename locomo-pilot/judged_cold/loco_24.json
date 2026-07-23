@@ -1,0 +1,1 @@
+{"qid": "loco_24", "category": 3, "correct": false, "reason": "Gold gives a definite inferred answer (most likely yes, lonely); model claims it is not mentioned, contradicting the key fact."}

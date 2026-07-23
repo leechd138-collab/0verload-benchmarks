@@ -1,0 +1,6 @@
+{
+ "qid": "loco_53",
+ "category": 5,
+ "correct": true,
+ "reason": "Model states knee injury, matching the gold key fact exactly."
+}

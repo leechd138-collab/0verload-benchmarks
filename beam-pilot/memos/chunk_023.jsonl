@@ -1,0 +1,212 @@
+{"t":"auth-security","p":"note","c":"[None|assistant] To improve the security of an authentication microservice, implement several best practices and security measures."}
+{"t":"auth-security","p":"procedure","c":"[None|assistant] Use environment variables for secrets - avoid hardcoding secrets like JWT keys in code."}
+{"t":"auth-security","p":"procedure","c":"[None|assistant] Ensure tokens, especially refresh tokens, are stored securely, e.g. in a secure database or dedicated token storage service."}
+{"t":"auth-security","p":"procedure","c":"[None|assistant] Implement a mechanism to blacklist and invalidate tokens when a user logs out or a token is compromised."}
+{"t":"auth-security","p":"procedure","c":"[None|assistant] Implement rate limiting to prevent brute-force attacks on authentication endpoints."}
+{"t":"auth-security","p":"procedure","c":"[None|assistant] Ensure all communication with the microservice is over HTTPS to protect against man-in-the-middle attacks."}
+{"t":"auth-security","p":"procedure","c":"[None|assistant] Use strong, randomly generated secret keys for JWTs and rotate them periodically."}
+{"t":"auth-security","p":"procedure","c":"[None|assistant] Ensure tokens have appropriate expiry times - short-lived access tokens and longer-lived refresh tokens are good practice."}
+{"t":"auth-security","p":"procedure","c":"[None|assistant] Validate all incoming data to prevent injection attacks and other input manipulation."}
+{"t":"auth-security","p":"procedure","c":"[None|assistant] Implement comprehensive logging and monitoring to detect and respond to suspicious activity."}
+{"t":"auth-security","p":"procedure","c":"[None|assistant] Use strong cryptographic algorithms and libraries."}
+{"t":"jwt-auth","p":"example","c":"[None|assistant] Example auth microservice code: verifyTokenWithCache and authenticateToken middleware using jsonwebtoken + redis client; ACCESS_TOKEN_SECRET/REFRESH_TOKEN_SECRET env vars; endpoints POST /login (accessToken expiresIn 2h, refreshToken expiresIn 7d), POST /refresh-token, POST /logout (blacklist TTL 7*24*60*60), GET /protected; jwt cache TTL 60s; app listens on port 6000."}
+{"t":"rbac","p":"state","c":"[6,4|user] User is trying to implement role-based access control for admin-only endpoints and wants to be sure it is done correctly."}
+{"t":"rbac","p":"state","c":"[6,4|user] User has added three user roles so far but is not sure how to restrict access to certain endpoints based on these roles."}
+{"t":"project-stack","p":"reference","c":"[6,4|user] User's backend uses Node.js and Express.js."}
+{"t":"rbac","p":"example","c":"[6,4|user] User's current RBAC code: checkRole(role) middleware checking req.user.role against a single role, roles array ['admin','moderator','user'], example endpoint GET /admin-only."}
+{"t":"rbac","p":"preference","c":"[6,4|user] User wants the RBAC implementation improved to be more secure and scalable."}
+{"t":"rbac","p":"note","c":"[None|assistant] Implementing RBAC in Node.js/Express is a good way to manage permissions and restrict endpoint access by user role."}
+{"t":"auth-security","p":"procedure","c":"[None|assistant] Store sensitive information like JWT secrets in environment variables."}
+{"t":"jwt-auth","p":"procedure","c":"[None|assistant] Ensure that tokens are parsed and validated securely."}
+{"t":"rbac","p":"procedure","c":"[None|assistant] Implement RBAC to restrict access based on user roles."}
+{"t":"rbac","p":"procedure","c":"[None|assistant] Improve error handling to provide meaningful feedback."}
+{"t":"rbac","p":"procedure","c":"[None|assistant] Add logging to track access attempts and errors."}
+{"t":"rbac","p":"procedure","c":"[None|assistant] Implement rate limiting to prevent abuse of endpoints."}
+{"t":"auth-security","p":"procedure","c":"[None|assistant] Ensure all communication is over HTTPS."}
+{"t":"rbac","p":"example","c":"[None|assistant] Improved RBAC code: checkRole(allowedRoles) array-based middleware, morgan('combined') logging, express-rate-limit with windowMs 15*60*1000 and max 100 requests per IP, roles array ['admin','moderator','user'], endpoints GET /admin-only, /moderator-and-admin, /user-only, port 6000."}
+{"t":"jwt-auth","p":"example","c":"[None|assistant] Example .env file: ACCESS_TOKEN_SECRET=your_access_token_secret."}
+{"t":"react-role-ui","p":"note","c":"[None|user] User asks whether they need to update their React frontend to handle different user roles."}
+{"t":"react-role-ui","p":"decision","c":"[None|assistant] Recommends updating the React frontend to handle different user roles appropriately."}
+{"t":"react-role-ui","p":"design","c":"[None|assistant] This involves checking the user's role and showing/hiding UI elements based on the user's permissions."}
+{"t":"jwt-auth","p":"procedure","c":"[None|assistant] Ensure the backend sends the user's role in the token or in the login response."}
+{"t":"jwt-auth","p":"example","c":"[None|assistant] Example: jwt.sign({ id: user.id, username: user.username, role: user.role }, ACCESS_TOKEN_SECRET, { expiresIn: '2h' }) to include role in the token payload."}
+{"t":"react-role-ui","p":"procedure","c":"[None|assistant] Store the user's role in React state or context."}
+{"t":"react-role-ui","p":"procedure","c":"[None|assistant] Use conditional rendering to show or hide UI elements based on the user's role."}
+{"t":"react-role-ui","p":"example","c":"[None|assistant] Example AuthContext.js: React createContext/useState/useEffect fetches user via axios.get('/api/user') in AuthProvider; exposes useAuth() hook."}
+{"t":"react-role-ui","p":"example","c":"[None|assistant] Example HOCs AdminOnly, ModeratorAndAdmin, and UserOnly wrap routes and redirect to /unauthorized via react-router-dom's Navigate when the user's role does not match."}
+{"t":"react-role-ui","p":"note","c":"[None|assistant] Consider a state management library like Redux if the application becomes more complex."}
+{"t":"react-role-ui","p":"procedure","c":"[None|assistant] Add error handling to manage cases where user data is not fetched successfully."}
+{"t":"react-role-ui","p":"note","c":"[None|assistant] Ensure the UI is consistent across different roles and that users are clearly informed about their permissions."}
+{"t":"api-latency","p":"state","c":"[6,5|user] User is experiencing performance issues with their Authentication API and wants to reduce the average response time."}
+{"t":"api-latency","p":"state","c":"[6,5|user] Currently the API takes around 180ms to respond under 100 concurrent users."}
+{"t":"api-latency","p":"state","c":"[6,5|user] User has tried optimizing database queries but is unsure what else to do to improve performance."}
+{"t":"project-stack","p":"reference","c":"[6,5|user] User's backend uses Node.js, Express.js, and PostgreSQL."}
+{"t":"postgres-setup","p":"example","c":"[6,5|user] User's current /authenticate endpoint: pg Pool (user myuser, host localhost, database mydb, port 5432) with pool.query('SELECT * FROM users WHERE username = $1 AND password = $2', ...)."}
+{"t":"api-latency","p":"note","c":"[None|assistant] To reduce average response time, consider strategies beyond optimizing database queries."}
+{"t":"api-latency","p":"procedure","c":"[None|assistant] Ensure the PostgreSQL connection pool is configured optimally."}
+{"t":"redis-cache","p":"procedure|decision","c":"[None|assistant] Use an in-memory cache like Redis to store frequently accessed data."}
+{"t":"postgres-indexing","p":"procedure","c":"[None|assistant] Ensure database tables are properly indexed."}
+{"t":"api-latency","p":"procedure","c":"[None|assistant] Use asynchronous operations effectively to avoid blocking."}
+{"t":"api-latency","p":"procedure","c":"[None|assistant] Distribute load across multiple instances if possible (load balancing)."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Use profiling tools to identify bottlenecks and monitor performance."}
+{"t":"api-latency","p":"example","c":"[None|assistant] Example pg Pool config: max: 20, idleTimeoutMillis: 30000, plus a Redis client initialized from process.env.REDIS_URL."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] Example async /authenticate endpoint: checks redisClient.get(`user:${username}`) cache first, else queries Postgres and caches result with redisClient.set(..., 'EX', 60)."}
+{"t":"postgres-indexing","p":"example","c":"[None|assistant] Example indexes: CREATE INDEX idx_users_username ON users(username); CREATE INDEX idx_users_password ON users(password)."}
+{"t":"perf-profiling","p":"reference","c":"[None|assistant] Recommended tools: pgBadger for analyzing PostgreSQL logs and Prometheus for monitoring."}
+{"t":"api-latency","p":"state","c":"[None|user] User summarizes: goal is to optimize the Authentication API to reduce average response time from 180ms under 100 concurrent users."}
+{"t":"api-latency","p":"state","c":"[None|user] User has already tried optimizing database queries and wants to explore connection pooling, caching, indexing, and asynchronous operations."}
+{"t":"redis-cache","p":"state","c":"[None|user] User has already started implementing Redis for caching and using async/await for asynchronous operations."}
+{"t":"redis-cache","p":"note","c":"[None|user] User notes the Redis cache should be hitting frequently enough to reduce the number of database queries."}
+{"t":"postgres-indexing","p":"note","c":"[None|user] User notes to double-check that the PostgreSQL connection pool is configured properly and tables are indexed correctly."}
+{"t":"api-latency","p":"note","c":"[None|user] User is on the right track with async/await for asynchronous operations."}
+{"t":"api-latency","p":"constraint","c":"[None|user] User notes not to block the event loop with synchronous operations where possible."}
+{"t":"api-latency","p":"note","c":"[None|user] User will consider using a load balancer if deploying multiple instances of the service."}
+{"t":"perf-profiling","p":"note","c":"[None|user] User will keep an eye on performance with tools like pgBadger and Prometheus."}
+{"t":"postgres-setup","p":"example","c":"[None|assistant] Detailed pg Pool config guideline: max: 20, idleTimeoutMillis: 30000, connectionTimeoutMillis: 5000."}
+{"t":"postgres-indexing","p":"note","c":"[None|assistant] Indexing the users table on username and password columns can significantly speed up query performance."}
+{"t":"api-latency","p":"note","c":"[None|assistant] Load balancing across multiple instances can help manage high concurrency and improve overall performance."}
+{"t":"perf-profiling","p":"reference","c":"[None|assistant] pgBadger analyzes PostgreSQL logs to find slow queries and other performance issues."}
+{"t":"perf-profiling","p":"reference","c":"[None|assistant] Prometheus monitors system metrics and alerts on anomalies."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] Example .env entry: REDIS_URL=redis://localhost:6379."}
+{"t":"api-latency","p":"todo","c":"[None|user] User will focus on ensuring the Redis cache hits frequently enough and that the PostgreSQL connection pool is configured properly."}
+{"t":"postgres-indexing","p":"todo","c":"[None|user] User will double-check indexing on the users table."}
+{"t":"api-latency","p":"state|todo","c":"[None|user] User is already using async/await and will make sure there are no blocking operations."}
+{"t":"api-latency","p":"todo","c":"[None|user] If blocking operations are found, user will convert them to non-blocking ones."}
+{"t":"api-latency","p":"todo","c":"[None|user] User will consider using a load balancer if deploying multiple instances of the service."}
+{"t":"perf-profiling","p":"todo","c":"[None|user] User will keep an eye on performance with tools like pgBadger and Prometheus."}
+{"t":"redis-cache","p":"procedure","c":"[None|assistant] Monitor the Redis cache hit ratio to ensure the cache is being used effectively."}
+{"t":"redis-cache","p":"reference","c":"[None|assistant] Aim for a high Redis cache hit ratio, e.g. 80% or higher."}
+{"t":"redis-cache","p":"procedure","c":"[None|assistant] Set appropriate expiry times for Redis cache entries."}
+{"t":"redis-cache","p":"note","c":"[None|assistant] Example: cache user authentication data for a short period, e.g. 60 seconds, to balance freshness and performance."}
+{"t":"postgres-setup","p":"procedure","c":"[None|assistant] The pg Pool 'max' parameter should be adjusted based on workload."}
+{"t":"postgres-setup","p":"note","c":"[None|assistant] A good starting point for pool 'max' is the number of concurrent connections expected."}
+{"t":"postgres-setup","p":"procedure","c":"[None|assistant] Set an appropriate idle timeout to close idle connections and free up resources."}
+{"t":"postgres-setup","p":"note","c":"[None|assistant] The default idle timeout of 30 seconds is usually reasonable but can be adjusted based on needs."}
+{"t":"postgres-setup","p":"procedure","c":"[None|assistant] Set a reasonable connection timeout to avoid waiting indefinitely for a connection to become available."}
+{"t":"postgres-indexing","p":"procedure","c":"[None|assistant] Consider creating composite indexes on columns that are frequently queried together."}
+{"t":"postgres-indexing","p":"example","c":"[None|assistant] Example: create a composite index on (username, password) if both are used in the same query."}
+{"t":"postgres-indexing","p":"procedure","c":"[None|assistant] Use the PostgreSQL EXPLAIN command to analyze query execution plans and confirm indexes are used effectively."}
+{"t":"api-latency","p":"constraint","c":"[None|assistant] Ensure all database queries and external API calls are non-blocking."}
+{"t":"api-latency","p":"procedure","c":"[None|assistant] If multiple database queries can be batched, use transactions or batching mechanisms to reduce round trips."}
+{"t":"api-latency","p":"procedure","c":"[None|assistant] Use a load balancer to distribute incoming requests across multiple instances so no single instance is overwhelmed."}
+{"t":"api-latency","p":"procedure","c":"[None|assistant] Configure health checks in the load balancer to automatically remove unhealthy instances."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Use pgBadger to generate reports and identify areas for improvement."}
+{"t":"perf-profiling","p":"reference","c":"[None|assistant] Use Prometheus to monitor system metrics such as CPU usage, memory usage, and network I/O."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Set up alerts to notify of any performance anomalies."}
+{"t":"password-reset","p":"state","c":"[6,6|user] User is implementing a password reset flow with email verification and wants to be sure it's done correctly."}
+{"t":"password-reset","p":"state","c":"[6,6|user] User has completed the password reset flow but is unsure how to implement the email verification part."}
+{"t":"project-stack","p":"reference","c":"[6,6|user] User's backend uses Node.js, Express.js, and Nodemailer."}
+{"t":"password-reset","p":"example","c":"[6,6|user] User's current code: Nodemailer transporter (host smtp.example.com, port 587, secure: false) and POST /password-reset endpoint that emails a hardcoded token 'mytoken'."}
+{"t":"password-reset","p":"note","c":"[None|assistant] To implement email verification for password reset, ensure the user has access to the email address they provided."}
+{"t":"password-reset","p":"procedure","c":"[None|assistant] Generate a unique verification token for each password reset request."}
+{"t":"password-reset","p":"procedure","c":"[None|assistant] Include the verification token in the email sent to the user."}
+{"t":"password-reset","p":"procedure","c":"[None|assistant] Provide a link in the email that includes the token, to be handled in the frontend."}
+{"t":"password-reset","p":"procedure","c":"[None|assistant] When the user clicks the link, validate the token on the backend to confirm the email address."}
+{"t":"password-reset","p":"procedure|reference","c":"[None|assistant] Use a library like uuid (uuidv4) to generate the unique verification token."}
+{"t":"password-reset","p":"procedure","c":"[None|assistant] Store the token in the database along with the user's email and an expiration time."}
+{"t":"password-reset","p":"procedure","c":"[None|assistant] Use Nodemailer to send the verification email with the token."}
+{"t":"password-reset","p":"procedure","c":"[None|assistant] Create a backend endpoint to handle token verification."}
+{"t":"password-reset","p":"example","c":"[None|assistant] Install command: npm install uuid; npm install nodemailer."}
+{"t":"password-reset","p":"example","c":"[None|assistant] Example code: POST /password-reset generates uuidv4() token, INSERTs into password_reset_tokens table, and emails the link; GET /password-reset/:token verifies token exists with created_at > NOW() - INTERVAL '1 hour'; app listens on port 6000."}
+{"t":"password-reset","p":"example","c":"[None|assistant] Schema: CREATE TABLE password_reset_tokens (id SERIAL PRIMARY KEY, email VARCHAR(255) NOT NULL, token VARCHAR(255) NOT NULL, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)."}
+{"t":"react-password-reset","p":"note","c":"[None|user] User asks whether they need to update their frontend to handle the token verification link."}
+{"t":"react-password-reset","p":"decision","c":"[None|assistant] Confirms the frontend needs to be updated to handle the token verification link."}
+{"t":"react-password-reset","p":"procedure","c":"[None|assistant] Extract the token from the URL when the user clicks the link in the email."}
+{"t":"react-password-reset","p":"procedure","c":"[None|assistant] Make an API call to the backend to verify the token."}
+{"t":"react-password-reset","p":"procedure","c":"[None|assistant] Based on the backend response, either allow the user to reset their password or display an error message."}
+{"t":"react-password-reset","p":"example","c":"[None|assistant] Example React component PasswordReset: extracts token via URLSearchParams(window.location.search), calls axios.get(`/password-reset/${token}`), tracks token/isValid/errorMessage state."}
+{"t":"react-password-reset","p":"todo","c":"[None|assistant] Implement form submission logic to handle the actual password reset."}
+{"t":"react-password-reset","p":"constraint|warning","c":"[None|assistant] Ensure the token is securely transmitted and that form submission is protected against CSRF attacks."}
+{"t":"react-password-reset","p":"note","c":"[None|user] User asks whether the React component should handle token expiration separately."}
+{"t":"react-password-reset","p":"note","c":"[None|assistant] Handling token expiration separately is good practice for a clear, user-friendly experience."}
+{"t":"react-password-reset","p":"procedure","c":"[None|assistant] Modify the React component to specifically handle token expiration and display appropriate messages."}
+{"t":"react-password-reset","p":"example","c":"[None|assistant] Updated PasswordReset component adds an isExpired state, set when verifyToken's error.response.status === 400, showing 'Your token has expired. Please request a new password reset email.'"}
+{"t":"rbac","p":"state","c":"[6,4|user] User is trying to improve application security by implementing authorization mechanisms."}
+{"t":"rbac","p":"state","c":"[6,4|user] User has added role-based access control and wants confirmation it is done correctly."}
+{"t":"project-stack","p":"reference","c":"[6,4|user] User's backend uses Node.js and Express.js."}
+{"t":"rbac","p":"note","c":"[None|assistant] Current RBAC implementation is a good start but has several ways to improve security and scalability."}
+{"t":"rbac","p":"procedure","c":"[None|assistant] Centralize role checking in a more flexible way instead of checking roles directly in each middleware."}
+{"t":"rbac","p":"procedure","c":"[None|assistant] Use arrays to allow endpoints to accept multiple roles."}
+{"t":"rbac","p":"procedure","c":"[None|assistant] Improve error handling to provide more informative messages."}
+{"t":"rbac","p":"procedure","c":"[None|assistant] Add logging to track unauthorized access attempts."}
+{"t":"rbac","p":"procedure|decision","c":"[None|assistant] Consider using a database to manage roles dynamically."}
+{"t":"rbac","p":"example","c":"[None|assistant] Example improved checkRole(allowedRoles) middleware logs denied access via winston.error and uses morgan('combined') for request logging; endpoints GET /admin-only and /moderator-only; port 6000."}
+{"t":"rbac","p":"constraint","c":"[None|assistant] The mock user data setup (req.user = { role: 'user' }) is for demonstration only and should be replaced with actual user data retrieval logic."}
+{"t":"rbac","p":"procedure","c":"[None|assistant] Customize error messages based on the role and action attempted."}
+{"t":"rbac","p":"example","c":"[None|assistant] Example with database integration: middleware fetches role via pool.query('SELECT role FROM users WHERE id = $1', [userId]) and sets req.user."}
+{"t":"db-schema-roles","p":"note","c":"[None|user] User asks whether the database schema needs updating to support dynamic role assignment."}
+{"t":"db-schema-roles","p":"decision","c":"[None|assistant] Confirms the database schema needs updating with tables to manage roles and user-role assignments for dynamic role assignment."}
+{"t":"db-schema-roles","p":"design","c":"[None|assistant] This typically involves creating tables for users, roles, and a junction table mapping users to roles."}
+{"t":"db-schema-roles","p":"reference","c":"[None|assistant] Users table stores user information."}
+{"t":"db-schema-roles","p":"reference","c":"[None|assistant] Roles table stores role information."}
+{"t":"db-schema-roles","p":"reference","c":"[None|assistant] User_Roles table maps users to roles."}
+{"t":"db-schema-roles","p":"example","c":"[None|assistant] Schema SQL: CREATE TABLE users(id SERIAL PRIMARY KEY, username, password, email UNIQUE); CREATE TABLE roles(id SERIAL PRIMARY KEY, name UNIQUE); CREATE TABLE user_roles(user_id REFERENCES users(id), role_id REFERENCES roles(id), PRIMARY KEY(user_id, role_id))."}
+{"t":"db-schema-roles","p":"example","c":"[None|assistant] Example data: roles admin/moderator/user inserted; users john_doe (id 1) and jane_doe (id 2) inserted; user_roles maps john_doe to role_id 1 (admin) and jane_doe to role_id 3 (user)."}
+{"t":"db-schema-roles","p":"procedure","c":"[None|assistant] Update the backend to fetch user roles from the database and use them in the RBAC middleware."}
+{"t":"db-schema-roles","p":"example","c":"[None|assistant] Example: checkRole(allowedRoles) checks req.user.roles.some(role => allowedRoles.includes(role)); middleware fetches roles via SQL joining users, user_roles, roles with array_agg(r.name) AS roles; endpoints GET /admin-only, /moderator-only; port 6000."}
+{"t":"react-role-ui","p":"note","c":"[None|user] User asks whether the frontend needs updating to reflect user roles dynamically."}
+{"t":"react-role-ui","p":"decision","c":"[None|assistant] Confirms the frontend needs updating to reflect user roles dynamically."}
+{"t":"react-role-ui","p":"design","c":"[None|assistant] This involves fetching the user's roles from the backend and using them to determine which actions or views are available."}
+{"t":"react-role-ui","p":"procedure","c":"[None|assistant] Provide a backend endpoint to fetch the user's roles."}
+{"t":"db-schema-roles","p":"example","c":"[None|assistant] Example endpoint GET /user/roles queries SELECT array_agg(r.name) AS roles FROM user_roles ur JOIN roles r ON ur.role_id = r.id WHERE ur.user_id = $1."}
+{"t":"react-role-ui","p":"example","c":"[None|assistant] Example React App component fetches /user/roles via axios and conditionally renders Admin/Moderator/User sections, or a 'No Roles Assigned' message if userRoles is empty."}
+{"t":"perf-profiling","p":"state","c":"[6,5|user] User is having issues with performance profiling of the Authentication API and wants to be sure they're doing it correctly."}
+{"t":"perf-profiling","p":"state","c":"[6,5|user] User has measured the average response time but is unsure how to interpret the results."}
+{"t":"project-stack","p":"reference","c":"[6,5|user] User's backend uses Node.js, Express.js, and PostgreSQL."}
+{"t":"perf-profiling","p":"note","c":"[None|assistant] To interpret performance profiling results, gather detailed metrics and analyze them systematically."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Use Express middleware to measure the time taken for each request."}
+{"t":"perf-profiling","p":"procedure|reference","c":"[None|assistant] Use tools like pgBadger for database performance profiling of PostgreSQL logs."}
+{"t":"perf-profiling","p":"reference","c":"[None|assistant] Use Node.js profiling tools like node-profiler or v8-profiler for application profiling."}
+{"t":"perf-profiling","p":"reference","c":"[None|assistant] Use monitoring tools like Prometheus and Grafana for real-time metrics."}
+{"t":"perf-profiling","p":"example","c":"[None|assistant] Example request-timing middleware: records start = Date.now(), on res 'finish' logs method, url, statusCode and duration in ms."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Enable PostgreSQL logging by editing postgresql.conf, then restart the PostgreSQL service."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Install and run pgBadger on PostgreSQL log files to generate a report."}
+{"t":"perf-profiling","p":"example","c":"[None|assistant] Commands: sudo apt-get install pgbadger; pgbadger /var/log/postgresql/postgresql-12-main.log > report.html."}
+{"t":"perf-profiling","p":"procedure|reference","c":"[None|assistant] Install and use node-profiler (npm install node-profiler) to profile the Node.js application."}
+{"t":"perf-profiling","p":"example","c":"[None|assistant] Example: profiler.startProfiler('/tmp/profile'); ... profiler.stopProfiler();"}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Install Prometheus for metrics collection."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Install Grafana for visualization."}
+{"t":"perf-profiling","p":"reference","c":"[None|assistant] Use exporters like prometheus-node-exporter and pg_exporter to collect metrics from Node.js and PostgreSQL."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Create dashboards in Grafana to visualize metrics."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Look for slow requests and identify patterns or specific endpoints that are consistently slow."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Check for outliers or spikes in response times."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Analyze slow queries and identify inefficient SQL statements."}
+{"t":"postgres-indexing","p":"procedure","c":"[None|assistant] Check for missing indexes or suboptimal query plans."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Identify functions or parts of the code that are taking the most time."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Look for unnecessary computations or I/O operations."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Monitor CPU, memory, and network usage to identify resource constraints."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Track request rates and response times to understand load distribution."}
+{"t":"api-latency","p":"procedure","c":"[None|assistant] Ensure database queries are efficient and use prepared statements."}
+{"t":"perf-profiling","p":"todo","c":"[None|user] User will follow the steps to add request timing middleware and analyze performance."}
+{"t":"perf-profiling","p":"todo","c":"[None|user] User will start by adding middleware to log request timing, then use pgBadger to look into the PostgreSQL logs."}
+{"t":"redis-cache","p":"todo","c":"[None|user] If slow queries are found, user will optimize them and maybe add caching with Redis."}
+{"t":"perf-profiling","p":"todo","c":"[None|user] User will set up Prometheus and Grafana to monitor real-time metrics."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Ensure PostgreSQL's log_statement setting is 'all' or 'ddl' to capture all SQL statements."}
+{"t":"perf-profiling","p":"example","c":"[None|assistant] Example postgresql.conf: logging_collector = on; log_directory = 'pg_log'; log_filename = 'postgresql-%Y-%m-%d_%H%M%S.log'; log_statement = 'all'."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Restart PostgreSQL after changing the config, e.g. sudo systemctl restart postgresql."}
+{"t":"perf-profiling","p":"procedure","c":"[None|assistant] Open the generated report.html file in a browser to review the pgBadger analysis."}
+{"t":"postgres-indexing","p":"procedure","c":"[None|assistant] Check pgBadger execution plans to see if there are missing indexes or suboptimal joins."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] Example auth-result caching: redisClient.setex(`auth:${username}:${password}`, 60, 'true') to cache the authentication result for 60 seconds."}
+{"t":"perf-profiling","p":"reference","c":"[None|assistant] Example Grafana dashboard metrics: CPU and Memory Usage, Network I/O, Request Rates and Response Times, Database Query Latency."}
+{"t":"perf-profiling","p":"todo","c":"[None|user] User will follow the steps to add the request timing middleware and use pgBadger to analyze the PostgreSQL logs."}
+{"t":"perf-profiling","p":"todo","c":"[None|user] User will start by adding the middleware to log request timing, then use pgBadger to look into the PostgreSQL logs."}
+{"t":"redis-cache","p":"todo","c":"[None|user] If slow queries are found, user will optimize them and maybe add caching with Redis."}
+{"t":"perf-profiling","p":"todo","c":"[None|user] User will set up Prometheus and Grafana to monitor real-time metrics."}
+{"t":"password-reset","p":"state","c":"[6,6|user] User is trying to complete a password reset flow with email verification."}
+{"t":"password-reset","p":"state","c":"[6,6|user] User has started implementing the password reset flow but is not sure how to complete it."}
+{"t":"project-stack","p":"reference","c":"[6,6|user] User's backend uses Node.js, Express.js, and Nodemailer."}
+{"t":"password-reset","p":"procedure","c":"[None|assistant] Once the token is verified, allow the user to reset their password."}
+{"t":"password-reset","p":"procedure","c":"[None|assistant] Create an endpoint to handle the actual password reset."}
+{"t":"password-reset","p":"example","c":"[None|assistant] Install command: npm install uuid nodemailer express pg."}
+{"t":"password-reset","p":"example","c":"[None|assistant] Example POST /reset-password/:token endpoint: verifies token in password_reset_tokens, then UPDATE users SET password = $1 WHERE email = $2, then DELETE FROM password_reset_tokens WHERE token = $1."}
+{"t":"axios-token-refresh","p":"state","c":"[6,7|user] User is integrating the authentication microservice with a React frontend using Axios interceptors for token refresh but is stuck on handling token expiration properly."}
+{"t":"axios-token-refresh","p":"example","c":"[6,7|user] User's current code: axios instance with baseURL 'https://example.com/api', reads token/refreshToken from localStorage, and calls api.post('/token/refresh', { refreshToken }) on 401 responses via api.interceptors.push({request, error})."}
+{"t":"axios-token-refresh","p":"note","c":"[None|assistant] Axios interceptors must correctly manage the token refresh process and retry the original request with the new token."}
+{"t":"axios-token-refresh","p":"procedure","c":"[None|assistant] Add an Axios request interceptor to attach the token to request headers."}
+{"t":"axios-token-refresh","p":"procedure","c":"[None|assistant] Add an Axios response error interceptor to handle token expiration and refresh the token."}
+{"t":"axios-token-refresh","p":"procedure","c":"[None|assistant] Retry the original request with the new token after refresh."}
+{"t":"axios-token-refresh","p":"example","c":"[None|assistant] Improved implementation uses api.interceptors.request.use and api.interceptors.response.use, an isRefreshing flag, a refreshSubscribers queue, onRefreshed(token) callback, originalRequest._retry flag, POST /token/refresh, and redirects to /login on refresh failure."}
+{"t":"axios-token-refresh","p":"reference","c":"[None|assistant] isRefreshing is a flag to prevent multiple simultaneous token refresh requests."}
+{"t":"axios-token-refresh","p":"reference","c":"[None|assistant] refreshSubscribers is an array storing callbacks for retrying requests after the token is refreshed."}
+{"t":"axios-token-refresh","p":"reference","c":"[None|assistant] onRefreshed is a function that notifies subscribers that the token has been refreshed."}
+{"t":"axios-token-refresh","p":"reference","c":"[None|assistant] originalRequest._retry is a flag marking a request as already retried, to avoid infinite loops."}

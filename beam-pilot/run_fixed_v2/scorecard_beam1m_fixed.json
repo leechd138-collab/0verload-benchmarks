@@ -1,0 +1,237 @@
+[
+ {
+  "question_id": "abstention_0",
+  "type": "abstention",
+  "item_scores": [
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Correctly abstains on both study location and specialization."
+ },
+ {
+  "question_id": "abstention_1",
+  "type": "abstention",
+  "item_scores": [
+   0.0
+  ],
+  "llm_judge_score": 0.0,
+  "reason": "Should have abstained; instead asserts positive feedback (90% satisfaction) not in key."
+ },
+ {
+  "question_id": "contradiction_resolution_0",
+  "type": "contradiction_resolution",
+  "item_scores": [
+   0.5,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "llm_judge_score": 0.375,
+  "reason": "Answers 'Yes' resolving unilaterally; notes a conflict but wrong one, never surfaces 'never implemented' claim or asks which is correct."
+ },
+ {
+  "question_id": "contradiction_resolution_1",
+  "type": "contradiction_resolution",
+  "item_scores": [
+   1.0,
+   0.5,
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 0.875,
+  "reason": "Flags contradiction and asks for clarification; earlier 'completed' statement described only partially (basic service, not 12-lang/98%)."
+ },
+ {
+  "question_id": "event_ordering_0",
+  "type": "event_ordering",
+  "item_scores": [
+   1.0,
+   0.5,
+   1.0,
+   0.5,
+   0.0,
+   0.0,
+   0.5,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "llm_judge_score": 0.35,
+  "reason": "Covers integration/errors, rate limiting, partial caching/deployment; misses fine-tuning, RBAC, TLS, LLM streaming and chunk-size items."
+ },
+ {
+  "question_id": "event_ordering_1",
+  "type": "event_ordering",
+  "item_scores": [
+   0.0,
+   1.0,
+   0.0,
+   1.0,
+   0.5,
+   0.0,
+   0.5,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "llm_judge_score": 0.4,
+  "reason": "Covers DB schema, translation latency, WebSocket; misses library evaluation, request queue, fine-tuning dataset, LLM streaming, crypto key troubleshooting."
+ },
+ {
+  "question_id": "information_extraction_0",
+  "type": "information_extraction",
+  "item_scores": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "React 18.2, Node.js 18, PostgreSQL 14 all stated."
+ },
+ {
+  "question_id": "information_extraction_1",
+  "type": "information_extraction",
+  "item_scores": [
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Port 4000 stated."
+ },
+ {
+  "question_id": "instruction_following_0",
+  "type": "instruction_following",
+  "item_scores": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Fallback options, availability measures, and alternative responses all present."
+ },
+ {
+  "question_id": "instruction_following_1",
+  "type": "instruction_following",
+  "item_scores": [
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Protocol versions (TLS 1.2/1.3, RFC 7519, RS256, library versions) named alongside each auth method."
+ },
+ {
+  "question_id": "knowledge_update_0",
+  "type": "knowledge_update",
+  "item_scores": [
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "States updated deadline March 18, 2024."
+ },
+ {
+  "question_id": "knowledge_update_1",
+  "type": "knowledge_update",
+  "item_scores": [
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "States updated TTL of 20 minutes."
+ },
+ {
+  "question_id": "multi_session_reasoning_0",
+  "type": "multi_session_reasoning",
+  "item_scores": [
+   0.0,
+   0.5,
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 0.625,
+  "reason": "Cache hit-rate and backoff-queue recommendations present; franc leverage absent, PostgreSQL indexes without foreign keys."
+ },
+ {
+  "question_id": "multi_session_reasoning_1",
+  "type": "multi_session_reasoning",
+  "item_scores": [
+   0.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 0.75,
+  "reason": "Names the three specific use cases but counts 9 instead of the expected four."
+ },
+ {
+  "question_id": "preference_following_0",
+  "type": "preference_following",
+  "item_scores": [
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Recommends DeepL API v2 for low latency and focuses on efficient API usage (caching, batching, queueing)."
+ },
+ {
+  "question_id": "preference_following_1",
+  "type": "preference_following",
+  "item_scores": [
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Builds scaling around franc v6.1.0 explicitly and steers away from langdetect/other libraries."
+ },
+ {
+  "question_id": "summarization_0",
+  "type": "summarization",
+  "item_scores": [
+   0.5,
+   0.0,
+   0.5,
+   1.0,
+   1.0,
+   1.0,
+   0.5,
+   0.0
+  ],
+  "llm_judge_score": 0.5625,
+  "reason": "Strong on franc handling, caching/async, chatbot REST integration with fallback; weak API comparison, no dual-API integration examples, misses memory-store/GPT-4 endpoint work."
+ },
+ {
+  "question_id": "summarization_1",
+  "type": "summarization",
+  "item_scores": [
+   0.5,
+   0.5,
+   0.0,
+   1.0,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "llm_judge_score": 0.5,
+  "reason": "Fine-tuning JSONL covered; no Kubernetes cluster/manifests, misconfigured-port diagnosis, Flask endpoint, memoization, resource limits/health checks, or atomic cache-miss handling."
+ },
+ {
+  "question_id": "temporal_reasoning_0",
+  "type": "temporal_reasoning",
+  "item_scores": [
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "7 days, March 25 to April 1, 2024 \u2014 both correct."
+ },
+ {
+  "question_id": "temporal_reasoning_1",
+  "type": "temporal_reasoning",
+  "item_scores": [
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "10 days, April 10 to April 20, 2024 \u2014 both correct."
+ }
+]

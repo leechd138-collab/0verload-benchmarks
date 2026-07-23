@@ -1,0 +1,7 @@
+{
+  "question_id": "gpt4_45189cb4",
+  "type": "temporal-reasoning",
+  "correct": false,
+  "abstained": false,
+  "reason": "Model only lists 2 of the 3 required events (NBA game, championship game) and omits the NFL playoffs, missing a key fact."
+}

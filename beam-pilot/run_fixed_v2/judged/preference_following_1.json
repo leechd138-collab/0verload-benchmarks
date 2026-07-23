@@ -1,0 +1,10 @@
+{
+ "question_id": "preference_following_1",
+ "type": "preference_following",
+ "item_scores": [
+  1.0,
+  1.0
+ ],
+ "llm_judge_score": 1.0,
+ "reason": "Builds scaling around franc v6.1.0 explicitly and steers away from langdetect/other libraries."
+}

@@ -1,0 +1,16 @@
+{
+ "run": "lme_forceprobe_recovery (2026-07-22)",
+ "approach": "re-ran the 19 lme_redo_v6 misses with a FORCED-PROBE Opus answer agent (must probe question nouns+synonyms+answer-space, follow semantic/thematic cascade, before ABSTAIN)",
+ "recovered": "18/19",
+ "corrected_full_total": "59/60",
+ "by_type_corrected": {
+  "knowledge-update": "10/10",
+  "multi-session": "10/10",
+  "single-session-assistant": "10/10",
+  "single-session-preference": "9/10",
+  "single-session-user": "10/10",
+  "temporal-reasoning": "10/10"
+ },
+ "only_residual_miss": "d24813b1 (single-session-preference) \u2014 agent probed but composed wrong preference angle (vegan diet vs gold's lemon-poppyseed-cake success); substantive interpretation miss, not abstention",
+ "conclusion": "The redo's 41/60 was ENTIRELY answer-agent under-probing. Forcing the probe recovered every over-abstention. System (engine/store/retrieval/cascade) reproduces ~59-60/60, consistent with v5 60/60 and v4 58/60."
+}

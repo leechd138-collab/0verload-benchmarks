@@ -1,0 +1,7 @@
+{
+ "question_id": "3ba21379",
+ "type": "knowledge-update",
+ "correct": false,
+ "abstained": false,
+ "reason": "Gold requires Ford F-150 pickup truck; model answer describes a car model (Mustang GT350R/scale car body), never mentioning a truck, contradicting the gold fact."
+}

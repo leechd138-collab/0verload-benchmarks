@@ -1,0 +1,6 @@
+{
+ "qid": "loco_02",
+ "category": 1,
+ "correct": true,
+ "reason": "\"Party hats\" contains the gold key fact \"hats\"; extra descriptor is fine."
+}

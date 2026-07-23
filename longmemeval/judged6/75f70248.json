@@ -1,0 +1,7 @@
+{
+ "question_id": "75f70248",
+ "type": "single-session-preference",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model correctly identifies cat shedding/dander in living room as sneezing trigger, matching the primary gold key fact, though it omits the deep-clean detail."
+}

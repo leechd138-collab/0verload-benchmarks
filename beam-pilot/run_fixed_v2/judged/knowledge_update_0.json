@@ -1,0 +1,9 @@
+{
+ "question_id": "knowledge_update_0",
+ "type": "knowledge_update",
+ "item_scores": [
+  1.0
+ ],
+ "llm_judge_score": 1.0,
+ "reason": "States updated deadline March 18, 2024."
+}

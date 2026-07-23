@@ -1,0 +1,7 @@
+{
+  "question_id": "e66b632c",
+  "type": "knowledge-update",
+  "correct": false,
+  "abstained": false,
+  "reason": "Gold is 27 minutes 45 seconds; model answered 26 minutes 30 seconds, a different value."
+}

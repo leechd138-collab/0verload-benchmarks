@@ -1,0 +1,6 @@
+{
+ "qid": "loco_36",
+ "category": 4,
+ "correct": true,
+ "reason": "Model answer contains the gold key fact \"experimenting with different genres\" plus supported extra detail."
+}

@@ -1,0 +1,7 @@
+{
+ "question_id": "d3ab962e",
+ "type": "multi-session",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model gives 8 miles matching gold, with correct breakdown (3+5 miles across two weekends) supporting the total."
+}

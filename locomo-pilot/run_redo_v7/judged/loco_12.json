@@ -1,0 +1,6 @@
+{
+ "qid": "loco_12",
+ "category": 2,
+ "correct": true,
+ "reason": "Model answer \"Brazil\" matches the gold key fact exactly."
+}

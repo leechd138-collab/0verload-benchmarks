@@ -1,0 +1,7 @@
+{
+  "question_id": "c8090214_abs",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Abstention question; model clearly states no iPad purchase on record and premise mismatch."
+}

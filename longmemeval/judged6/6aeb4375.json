@@ -1,0 +1,7 @@
+{
+ "question_id": "6aeb4375",
+ "type": "knowledge-update",
+ "correct": false,
+ "abstained": true,
+ "reason": "Not an abstention question; gold expects a substantive answer (\"four\"), but model declined to answer."
+}

@@ -1,0 +1,7 @@
+{
+  "question_id": "8a2466db",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model's resources are all Adobe Premiere Pro-specific, matching gold's key preference for software-specific resources."
+}

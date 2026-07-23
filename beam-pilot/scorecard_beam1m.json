@@ -1,0 +1,237 @@
+[
+ {
+  "question_id": "abstention_0",
+  "type": "abstention",
+  "item_scores": [
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Answer correctly states no info on where studied or specialization exists in the chat."
+ },
+ {
+  "question_id": "abstention_1",
+  "type": "abstention",
+  "item_scores": [
+   0.0
+  ],
+  "llm_judge_score": 0.0,
+  "reason": "Answer asserts specific feedback (90% satisfaction, UI/UX discussion) instead of stating no information exists, contradicting the required abstention."
+ },
+ {
+  "question_id": "contradiction_resolution_0",
+  "type": "contradiction_resolution",
+  "item_scores": [
+   0.5,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "llm_judge_score": 0.375,
+  "reason": "Notes an inconsistency and the franc v6.1.0/93% detail, but never states the 'never implemented' claim nor asks the user which statement is correct, instead resolving definitively with 'Yes'."
+ },
+ {
+  "question_id": "contradiction_resolution_1",
+  "type": "contradiction_resolution",
+  "item_scores": [
+   0.5,
+   0.5,
+   1.0,
+   0.0
+  ],
+  "llm_judge_score": 0.5,
+  "reason": "Notes conflicting memos and states the microservice is not yet completed, but the 'completed' statement isn't tied to 12 languages/98% accuracy and no clarifying question is asked."
+ },
+ {
+  "question_id": "event_ordering_0",
+  "type": "event_ordering",
+  "item_scores": [
+   1.0,
+   0.5,
+   0.5,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "llm_judge_score": 0.3,
+  "reason": "Covers translation API integration/error handling and caching/query optimization well, partially covers endpoints and rate limiting, but omits fine-tuning, RBAC, microservices deployment/scaling, TLS security, and LLM streaming topics entirely."
+ },
+ {
+  "question_id": "event_ordering_1",
+  "type": "event_ordering",
+  "item_scores": [
+   0.0,
+   1.0,
+   0.0,
+   1.0,
+   0.5,
+   0.0,
+   1.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "llm_judge_score": 0.45,
+  "reason": "Covers database/schema optimization, translation latency debugging, auth/security, and WebSocket optimization well, but omits library evaluation, request queue/rate limiting, fine-tuning/dataset handling, LLM streaming, and cryptographic key troubleshooting."
+ },
+ {
+  "question_id": "information_extraction_0",
+  "type": "information_extraction",
+  "item_scores": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Correctly states React 18.2, Node.js 18, and PostgreSQL 14."
+ },
+ {
+  "question_id": "information_extraction_1",
+  "type": "information_extraction",
+  "item_scores": [
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Correctly states port 4000."
+ },
+ {
+  "question_id": "instruction_following_0",
+  "type": "instruction_following",
+  "item_scores": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Answer covers fallback options, ways to maintain availability despite failures (circuit breaker, fallback cache), and alternative response methods."
+ },
+ {
+  "question_id": "instruction_following_1",
+  "type": "instruction_following",
+  "item_scores": [
+   0.0,
+   0.0
+  ],
+  "llm_judge_score": 0.0,
+  "reason": "Answer describes authentication methods (JWT, RS256/ES256, bcrypt, RBAC) but never names protocol versions like OAuth 2.0 or TLS 1.3 alongside them."
+ },
+ {
+  "question_id": "knowledge_update_0",
+  "type": "knowledge_update",
+  "item_scores": [
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "States the current deadline as March 18, 2024, matching the ideal."
+ },
+ {
+  "question_id": "knowledge_update_1",
+  "type": "knowledge_update",
+  "item_scores": [
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "States the current TTL as 20 minutes (1200 seconds), matching the ideal."
+ },
+ {
+  "question_id": "multi_session_reasoning_0",
+  "type": "multi_session_reasoning",
+  "item_scores": [
+   1.0,
+   0.5,
+   0.5,
+   1.0
+  ],
+  "llm_judge_score": 0.75,
+  "reason": "Covers franc reuse and a queue-with-backoff for DeepL rate limits fully; mentions Postgres indexes but not foreign keys, and cache-aside checking but not the specific 85% hit-rate target."
+ },
+ {
+  "question_id": "multi_session_reasoning_1",
+  "type": "multi_session_reasoning",
+  "item_scores": [
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  "llm_judge_score": 0.5,
+  "reason": "Claims 13 use cases rather than four, contradicting the ideal count; last-10-messages caching and conversation-history caching are covered, but the 'reduce database queries' use case is not clearly stated."
+ },
+ {
+  "question_id": "preference_following_0",
+  "type": "preference_following",
+  "item_scores": [
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Builds the recommendation around the existing DeepL API usage (a low-latency choice) and focuses throughout on efficient API usage (caching, batching, queueing) to cut response time."
+ },
+ {
+  "question_id": "preference_following_1",
+  "type": "preference_following",
+  "item_scores": [
+   0.5,
+   0.0
+  ],
+  "llm_judge_score": 0.25,
+  "reason": "Discusses caching/config for the detection service (implicitly franc-based) but never ties recommendations specifically to franc v6.1.0; explicitly names 'langdetect' alongside franc, violating the avoidance constraint."
+ },
+ {
+  "question_id": "summarization_0",
+  "type": "summarization",
+  "item_scores": [
+   0.5,
+   0.0,
+   1.0,
+   1.0,
+   0.5,
+   0.5,
+   0.5,
+   0.0
+  ],
+  "llm_judge_score": 0.5,
+  "reason": "Covers the Google-vs-DeepL comparison (missing ease-of-integration criterion), API error troubleshooting, franc undefined-return bug, and caching/DB optimization well, but omits React/Node-tailored integration examples, chatbot-backend REST integration, Redis-hash/cache-manager specifics, and the memory-store/GPT-4 endpoint item entirely."
+ },
+ {
+  "question_id": "summarization_1",
+  "type": "summarization",
+  "item_scores": [
+   0.0,
+   0.5,
+   1.0,
+   1.0,
+   0.5,
+   0.5,
+   0.0,
+   0.5,
+   0.0
+  ],
+  "llm_judge_score": 0.444,
+  "reason": "Strong on Kubernetes setup and fine-tuning dataset/JSONL details; omits the chatbot-Postgres port misconfiguration diagnosis, DB read replicas/partitioning, React Context API/memoization, the Flask fine-tune endpoint, and atomic session-token cache-miss handling."
+ },
+ {
+  "question_id": "temporal_reasoning_0",
+  "type": "temporal_reasoning",
+  "item_scores": [
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Correctly states 7 days and both anchor dates, March 25 and April 1, 2024."
+ },
+ {
+  "question_id": "temporal_reasoning_1",
+  "type": "temporal_reasoning",
+  "item_scores": [
+   1.0,
+   1.0
+  ],
+  "llm_judge_score": 1.0,
+  "reason": "Correctly states 10 days and both anchor dates, April 10 and April 20, 2024."
+ }
+]

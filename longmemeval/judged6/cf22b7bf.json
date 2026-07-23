@@ -1,0 +1,7 @@
+{
+ "question_id": "cf22b7bf",
+ "type": "knowledge-update",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer matches gold \"10 pounds\" exactly, supported by session evidence."
+}

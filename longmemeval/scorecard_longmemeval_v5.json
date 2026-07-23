@@ -1,0 +1,35 @@
+{
+ "run": "v5 fresh full-60 (2026-07-21 evening)",
+ "protocol": "ANSWER_INSTRUCTIONS_v5 + harness2 synonym expansion + vote-order cap fill",
+ "total": 60,
+ "correct": 60,
+ "accuracy": 1.0,
+ "abstained": 6,
+ "by_type": {
+  "knowledge-update": {
+   "correct": 10,
+   "total": 10
+  },
+  "multi-session": {
+   "correct": 10,
+   "total": 10
+  },
+  "single-session-assistant": {
+   "correct": 10,
+   "total": 10
+  },
+  "single-session-preference": {
+   "correct": 10,
+   "total": 10
+  },
+  "single-session-user": {
+   "correct": 10,
+   "total": 10
+  },
+  "temporal-reasoning": {
+   "correct": 10,
+   "total": 10
+  }
+ },
+ "misses": []
+}

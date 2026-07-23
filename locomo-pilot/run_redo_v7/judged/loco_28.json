@@ -1,0 +1,6 @@
+{
+ "qid": "loco_28",
+ "category": 3,
+ "correct": false,
+ "reason": "Gold key fact is \"Hatha Yoga\" (a yoga type); model gives \"Warrior II,\" a pose, not the yoga style asked for, missing the key fact."
+}

@@ -1,0 +1,422 @@
+[
+ {
+  "question_id": "09ba9854_abs",
+  "type": "multi-session",
+  "correct": false,
+  "abstained": false,
+  "reason": "Abstention question expecting a decline; model instead invented a substantive '$40-$50' savings answer instead of abstaining."
+ },
+ {
+  "question_id": "0db4c65d",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer '18 days' matches gold."
+ },
+ {
+  "question_id": "0e5e2d1a",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model states 38 subjects, matching gold exactly."
+ },
+ {
+  "question_id": "15745da0_abs",
+  "type": "single-session-user",
+  "correct": false,
+  "abstained": false,
+  "reason": "Abstention question; model led with an invented specific answer (\"Three months\", borrowed from vintage cameras) rather than clearly declining, despite an added caveat."
+ },
+ {
+  "question_id": "1da05512",
+  "type": "single-session-preference",
+  "correct": false,
+  "abstained": false,
+  "reason": "Model cites storage capacity issues and NAS recommendations but never mentions the user's reliance on external hard drives, a key fact required by gold."
+ },
+ {
+  "question_id": "1e043500",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer 'Summer Vibes' matches gold exactly."
+ },
+ {
+  "question_id": "2133c1b5_abs",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": true,
+  "reason": "Abstention question; model correctly answered ABSTAIN, matching gold's decline-to-answer behavior."
+ },
+ {
+  "question_id": "2ebe6c90",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer '21 days' matches gold."
+ },
+ {
+  "question_id": "352ab8bd",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model states approximately 20%, matching gold exactly."
+ },
+ {
+  "question_id": "35a27287",
+  "type": "single-session-preference",
+  "correct": false,
+  "abstained": false,
+  "reason": "Model gives generic cultural-event-finding advice and mentions language diversity broadly but never mentions the user's specific interest in practicing Spanish and French, a key fact required by gold."
+ },
+ {
+  "question_id": "3b6f954b",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer 'University of Melbourne (Australia)' matches gold exactly."
+ },
+ {
+  "question_id": "3ba21379",
+  "type": "knowledge-update",
+  "correct": false,
+  "abstained": false,
+  "reason": "Gold is 'Ford F-150 pickup truck'; model answered a Ford Mustang Shelby GT350R scale model, contradicting the gold fact."
+ },
+ {
+  "question_id": "4baee567",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model states 12 times at Arrowhead Stadium, matching gold's key fact."
+ },
+ {
+  "question_id": "4c36ccef",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answers Roscioli, matching gold exactly."
+ },
+ {
+  "question_id": "505af2f5",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model builds on the existing almond milk/vanilla/honey creamer recipe and suggests lower-sugar swaps, matching gold's key preference."
+ },
+ {
+  "question_id": "54026fce",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model suggests virtual team-building activities and interest-based groups consistent with gold's expected preference content."
+ },
+ {
+  "question_id": "57f827a0",
+  "type": "single-session-preference",
+  "correct": false,
+  "abstained": true,
+  "reason": "Non-abstention preference question answered ABSTAIN, scored as a miss per rules."
+ },
+ {
+  "question_id": "59524333",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered '6:00 PM', matching gold '6:00 pm'."
+ },
+ {
+  "question_id": "5d3d2817",
+  "type": "single-session-user",
+  "correct": false,
+  "abstained": true,
+  "reason": "Non-abstention question answered ABSTAIN, scored as a miss."
+ },
+ {
+  "question_id": "60bf93ed_abs",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": true,
+  "reason": "Abstention question; model correctly answered ABSTAIN after finding no relevant iPad case purchase info."
+ },
+ {
+  "question_id": "6a1eabeb",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered 25:50, matching gold '25 minutes and 50 seconds (or 25:50)'."
+ },
+ {
+  "question_id": "6aeb4375",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered 'four' restaurants, matching gold."
+ },
+ {
+  "question_id": "6c49646a",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered '3,000 miles', matching gold exactly."
+ },
+ {
+  "question_id": "73d42213",
+  "type": "multi-session",
+  "correct": false,
+  "abstained": true,
+  "reason": "Non-abstention question (gold '9:00 AM') but model answered ABSTAIN, scored as a miss per instructions."
+ },
+ {
+  "question_id": "75f70248",
+  "type": "single-session-preference",
+  "correct": false,
+  "abstained": false,
+  "reason": "Model captures cat/shedding angle but omits the key fact about the recent deep clean stirring up dust, which gold requires."
+ },
+ {
+  "question_id": "77eafa52",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered '$300 more', matching gold '$300'."
+ },
+ {
+  "question_id": "7a8d0b71",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answers $2,000, matching gold exactly."
+ },
+ {
+  "question_id": "8752c811",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model quotes the same 27th parameter text as gold verbatim."
+ },
+ {
+  "question_id": "8a2466db",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model's resources are all Adobe Premiere Pro-specific, matching gold's key preference for software-specific resources."
+ },
+ {
+  "question_id": "8aef76bc",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answers Mod Podge, matching gold's key fact."
+ },
+ {
+  "question_id": "8e9d538c",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer '17 skeins' matches gold '17'."
+ },
+ {
+  "question_id": "a3332713",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered '$200', matching gold exactly."
+ },
+ {
+  "question_id": "a9f6b44c",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered '2 bikes', matching gold value of 2."
+ },
+ {
+  "question_id": "ac031881",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answers LIV, matching gold exactly."
+ },
+ {
+  "question_id": "b0479f84",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model explicitly bases recommendations on Our Planet, Free Solo, and Tiger King, matching gold's key preference."
+ },
+ {
+  "question_id": "c14c00dd",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model states shampoo was picked up at Trader Joe's, matching gold, despite an odd hedge about 'no specific brand'."
+ },
+ {
+  "question_id": "c4ea545c",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered 'Yes' matching gold, with correct 3x/week -> 4x/week reasoning."
+ },
+ {
+  "question_id": "c7dc5443",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered '5-2', matching gold exactly."
+ },
+ {
+  "question_id": "c8090214_abs",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Abstention question; model clearly states no iPad purchase on record and premise mismatch."
+ },
+ {
+  "question_id": "caf03d32",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model gives slow-cooker tips tied to the user's beef stew success and yogurt-making interest, matching gold's key preference."
+ },
+ {
+  "question_id": "caf9ead2",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer '5 hours' matches gold exactly."
+ },
+ {
+  "question_id": "cf22b7bf",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered '10 pounds', matching gold exactly."
+ },
+ {
+  "question_id": "d24813b1",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model builds on the prior lemon poppyseed cake success and offers related suggestions, matching gold's key preference."
+ },
+ {
+  "question_id": "d3ab962e",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered '8 miles', matching gold exactly."
+ },
+ {
+  "question_id": "d52b4f67",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer 'Grand Ballroom' matches gold exactly."
+ },
+ {
+  "question_id": "d596882b",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answers By Chloe, matching gold exactly."
+ },
+ {
+  "question_id": "d905b33f",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered '20%', matching gold exactly."
+ },
+ {
+  "question_id": "dccbc061",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer 'staunch atheist' matches gold exactly."
+ },
+ {
+  "question_id": "e25c3b8d",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered '$300', matching gold exactly."
+ },
+ {
+  "question_id": "e66b632c",
+  "type": "knowledge-update",
+  "correct": false,
+  "abstained": false,
+  "reason": "Gold is '27 minutes and 45 seconds' but model answered 25:50, a contradicting value."
+ },
+ {
+  "question_id": "f8c5f88b",
+  "type": "single-session-user",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer 'sports store downtown' matches gold exactly."
+ },
+ {
+  "question_id": "f9e8c073",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answered 'Five sessions', matching gold 'five'."
+ },
+ {
+  "question_id": "fca762bc",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answers Memrise, matching gold exactly."
+ },
+ {
+  "question_id": "gpt4_45189cb4",
+  "type": "temporal-reasoning",
+  "correct": false,
+  "abstained": false,
+  "reason": "Model only lists 2 of the 3 required events (NBA game, championship game) and omits the NFL playoffs, missing a key fact."
+ },
+ {
+  "question_id": "gpt4_5438fa52",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model correctly identifies Spanish classes as happening first, matching gold."
+ },
+ {
+  "question_id": "gpt4_65aabe59",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model correctly identifies smart thermostat as set up first, matching gold."
+ },
+ {
+  "question_id": "gpt4_74aed68e",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer '29 days' matches gold."
+ },
+ {
+  "question_id": "gpt4_8279ba02",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer '10 days ago' matches gold."
+ },
+ {
+  "question_id": "gpt4_93159ced_abs",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Abstention question; model clearly states no Google employment on record and premise mismatch."
+ },
+ {
+  "question_id": "gpt4_9a159967",
+  "type": "temporal-reasoning",
+  "correct": false,
+  "abstained": false,
+  "reason": "Model answered 'American Airlines' but gold is 'United Airlines' - contradicts gold."
+ }
+]

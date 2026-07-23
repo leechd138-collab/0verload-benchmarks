@@ -1,0 +1,6 @@
+{
+ "qid": "loco_10",
+ "category": 1,
+ "correct": false,
+ "reason": "Gold key fact is \"six months\"; model says \"about 4 months\", contradicting the gold duration."
+}

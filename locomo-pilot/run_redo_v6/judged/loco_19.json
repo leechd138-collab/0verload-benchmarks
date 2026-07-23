@@ -1,0 +1,6 @@
+{
+ "qid": "loco_19",
+ "category": 2,
+ "correct": true,
+ "reason": "Model answer \"Camping\" matches the gold key fact; the omitted \"with girlfriend\" is extra detail, not required."
+}

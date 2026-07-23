@@ -1,0 +1,1 @@
+{"question_id": "preference_following_1", "type": "preference_following", "item_scores": [0.5, 0.0], "llm_judge_score": 0.25, "reason": "Discusses caching/config for the detection service (implicitly franc-based) but never ties recommendations specifically to franc v6.1.0; explicitly names 'langdetect' alongside franc, violating the avoidance constraint."}

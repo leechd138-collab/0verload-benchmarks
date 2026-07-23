@@ -1,0 +1,1 @@
+{"question_id": "instruction_following_0", "type": "instruction_following", "item_scores": [1.0, 1.0], "llm_judge_score": 1.0, "reason": "Includes a concrete latency number (~30ms cache access) and timing metrics (QPS, latency percentiles) among the query-speed improvements."}

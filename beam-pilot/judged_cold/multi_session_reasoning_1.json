@@ -1,0 +1,1 @@
+{"question_id": "multi_session_reasoning_1", "type": "multi_session_reasoning", "item_scores": [0.0, 1.0, 0.0, 1.0], "llm_judge_score": 0.5, "reason": "Claims 13 use cases rather than four, contradicting the ideal count; last-10-messages caching and conversation-history caching are covered, but the 'reduce database queries' use case is not clearly stated."}

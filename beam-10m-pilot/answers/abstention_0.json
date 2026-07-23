@@ -1,0 +1,5 @@
+{
+ "question_id": "abstention_0",
+ "answer": "Based on the provided chat, there is no information related to Johnny's qualifications or expertise. Johnny does appear as your collaborator — including in the November 9, 2024 code review to secure the tuning logic for a 25% protection boost — and in later, unrelated sessions he is once referred to in passing as \"a security analyst\" (March 16-17, 2025) and listed as a QA Engineer in a March 25, 2025 resource plan, but his actual qualifications, credentials, or expertise were never described anywhere in the conversation.",
+ "basis": "Exhaustive pull of all 149 literal 'johnny' hits across beam10m_3..9 (none in beam10m_0..2); tuning-logic review = beam10m_4/s002#2120 (Nov-09-2024); passing role mentions beam10m_9/s000#2386, s001#2700, s009#144; no memo states qualifications."
+}

@@ -1,0 +1,7 @@
+{
+  "question_id": "gpt4_9a159967",
+  "type": "temporal-reasoning",
+  "correct": false,
+  "abstained": false,
+  "reason": "Model answered 'American Airlines' but gold is 'United Airlines' - contradicts gold."
+}

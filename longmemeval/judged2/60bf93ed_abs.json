@@ -1,0 +1,7 @@
+{
+  "question_id": "60bf93ed_abs",
+  "type": "multi-session",
+  "correct": true,
+  "abstained": true,
+  "reason": "Gold expects abstention; model answered ABSTAIN, matching expected behavior."
+}

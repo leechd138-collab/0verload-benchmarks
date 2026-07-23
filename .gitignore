@@ -1,0 +1,16 @@
+# Raw benchmark datasets (large, licensed upstream — not ours to redistribute)
+/beam-1m/
+/beam-10m/
+/locomo/
+/longmemeval/longmemeval_s_cleaned.json
+
+# 0verload stores (multi-GB working state, reproducible via ingest pipelines)
+/beam10m_home/
+/locomo_home/
+/locomo_home_v2/
+/longmemeval/shard_home_*/
+/localAppData/
+/learn/
+
+# 0verload working dirs
+.0verload/

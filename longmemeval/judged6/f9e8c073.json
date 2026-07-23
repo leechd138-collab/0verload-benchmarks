@@ -1,0 +1,7 @@
+{
+ "question_id": "f9e8c073",
+ "type": "knowledge-update",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer \"5 sessions\" matches gold \"five\"."
+}

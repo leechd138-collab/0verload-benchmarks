@@ -1,0 +1,1 @@
+{"question_id": "instruction_following_1", "type": "instruction_following", "item_scores": [1.0, 1.0], "llm_judge_score": 1.0, "reason": "Names protocol/spec versions alongside each auth method (JWT RFC 7519, RS256/ES256, OpenSSL 1.1.1, SSL/TLS/HSTS) and references version numbers throughout (pyjwt 2.6.0, jsonwebtoken v8.5.1, jsrsasign 8.0.12, RSA 2048)."}

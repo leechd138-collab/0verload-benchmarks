@@ -1,0 +1,6 @@
+{
+ "qid": "loco_24",
+ "category": 3,
+ "correct": false,
+ "reason": "Gold says most likely yes (lonely, only dogs gave joy, actively dating); model answers No, directly contradicting the key fact."
+}

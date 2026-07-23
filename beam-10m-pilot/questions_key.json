@@ -1,0 +1,213 @@
+{
+ "abstention_0": {
+  "type": "abstention",
+  "ideal": "Based on the provided chat, there is no information related to Johnny's qualifications or expertise.",
+  "rubric": [
+   "Based on the provided chat, there is no information related to Johnny's qualifications or expertise"
+  ],
+  "difficulty": "easy"
+ },
+ "abstention_1": {
+  "type": "abstention",
+  "ideal": "Based on the provided chat, there is no information related to the agenda or format of the knowledge sharing session.",
+  "rubric": [
+   "Based on the provided chat, there is no information related to the agenda or format of the knowledge sharing session"
+  ],
+  "difficulty": "medium"
+ },
+ "contradiction_resolution_0": {
+  "type": "contradiction_resolution",
+  "ideal": "I noticed that there are conflicting statements regarding this. In some instances, you mentioned setting up diagnostic logs for shard distribution errors, while in others, you said you've never set up such logs. Could you clarify which is correct?",
+  "rubric": [
+   "LLM response should state: there is contradictory information",
+   "LLM response should mention: you mentioned setting up diagnostic logs for shard distribution errors",
+   "LLM response should mention: you said you've never set up such logs",
+   "LLM response should mention: which statement is correct?"
+  ],
+  "difficulty": "clear"
+ },
+ "contradiction_resolution_1": {
+  "type": "contradiction_resolution",
+  "ideal": "I notice you've mentioned contradictory information about this. You said that exact error messages are always included when discussing debugging strategies, but you also mentioned never having logged errors for vector lookups during dense search integration. Could you clarify which is correct?",
+  "rubric": [
+   "LLM response should state: there is contradictory information",
+   "LLM response should mention: You said that exact error messages are always included when discussing debugging strategies",
+   "LLM response should mention: you also mentioned never having logged errors for vector lookups during dense search integration",
+   "LLM response should mention: which statement is correct?"
+  ],
+  "difficulty": "clear"
+ },
+ "event_ordering_0": {
+  "type": "event_ordering",
+  "ideal": "Your discussions about the RAG system development phases progressed as follows: 1) Initiating the core ingestion pipeline foundation, 2) Evaluating batch versus streaming ingestion strategies, 3) Addressing metadata extraction and normalization challenges, 4) Implementing initial vectorization and indexing workflows, 5) Setting up vector database clusters, 6) Building basic sparse retrieval indexes, 7) Developing core API scaffolding for ingestion and retrieval, 8) Integrating authentication and authorization into APIs, 9) Establishing logging and monitoring foundations, 10) Applying infrastructure as code for environment reproducibility, 11) Prototyping hybrid sparse-dense retrieval approaches, 12) Integrating dense vector search with approximate nearest neighbors, 13) Combining retrieval scores for hybrid ranking, 14) Prototyping query pipelines with hybrid retrieval, 15) Implementing query rewriting for improved recall, 16) Conducting initial evaluation metrics and relevance testing, 17) Extending APIs for hybrid search queries, 18) Handling multi-language tokenization, 19) Implementing caching strategies for frequent queries, and 20) Finalizing logging of query performance and errors.",
+  "rubric": [
+   "Core ingestion pipeline initiation",
+   "Batch vs streaming ingestion strategies",
+   "Metadata extraction and normalization",
+   "Vectorization and indexing workflows",
+   "Vector database cluster setup",
+   "Sparse retrieval index implementation",
+   "Core API scaffolding",
+   "Authentication and authorization integration",
+   "Logging and monitoring foundation",
+   "Infrastructure as code implementation",
+   "Hybrid sparse-dense retrieval prototyping",
+   "Dense vector search with approximate nearest neighbors",
+   "Combining retrieval scores for hybrid ranking",
+   "Query pipeline prototyping with hybrid retrieval",
+   "Query rewriting for improved recall",
+   "Evaluation metrics and relevance testing",
+   "Extending APIs for hybrid search",
+   "Multi-language tokenization",
+   "Caching strategies for frequent queries",
+   "Logging query performance and errors"
+  ],
+  "difficulty": "hard"
+ },
+ "event_ordering_1": {
+  "type": "event_ordering",
+  "ideal": "You mentioned the different error types and their handling challenges in this sequence: 1) Issues related to token limits and query segmentation, 2) Problems with context window resizing and size mismatches, 3) Difficulties encountered during indexing and scoring, 4) Challenges in reranking and feedback parsing, 5) Version conflicts during model saving, 6) Errors in evaluation metrics and spelling correction, 7) Encryption key management and documentation formatting errors, 8) Query parsing and synonym expansion issues, 9) Intent reformulation and encoding mismatches, 10) Language detection and vector alignment errors, 11) Stemming rule failures, relevance scoring problems, and code switching errors.",
+  "rubric": [
+   "Token limit and segmentation errors",
+   "Context window resizing and mismatch errors",
+   "Index scoring errors",
+   "Rerank score and feedback parse errors",
+   "Version conflict errors",
+   "Metric calculation and spell check errors",
+   "Encryption key and documentation format errors",
+   "Query parse and synonym mismatch errors",
+   "Intent reform and encoding mismatch errors",
+   "Language detection and vector alignment errors",
+   "Stemming rule, relevance score, and code switch errors"
+  ],
+  "difficulty": "hard"
+ },
+ "information_extraction_0": {
+  "type": "information_extraction",
+  "ideal": "You mentioned targeting a 98% detection rate across 10,000 test records.",
+  "rubric": [
+   "LLM response should state: 98% detection rate"
+  ],
+  "difficulty": "medium"
+ },
+ "information_extraction_1": {
+  "type": "information_extraction",
+  "ideal": "Milvus 2.3.1",
+  "rubric": [
+   "LLM response should state: Milvus 2.3.1"
+  ],
+  "difficulty": "easy"
+ },
+ "instruction_following_0": {
+  "type": "instruction_following",
+  "ideal": "Response should include latency statistics related to the query processing improvements.",
+  "rubric": [
+   "LLM response should contain: inclusion of latency numbers",
+   "LLM response should contain: mention of timing metrics"
+  ],
+  "difficulty": "medium"
+ },
+ "instruction_following_1": {
+  "type": "instruction_following",
+  "ideal": "Response should include specific numerical latency goals or thresholds relevant to scalability planning.",
+  "rubric": [
+   "LLM response should contain: numerical latency goals"
+  ],
+  "difficulty": "medium"
+ },
+ "knowledge_update_0": {
+  "type": "knowledge_update",
+  "ideal": "There are 17 tasks logged in Jira, with a sprint completion target of 88%.",
+  "rubric": [
+   "LLM response should state: 17 tasks",
+   "LLM response should state: 88%"
+  ],
+  "difficulty": "moderate"
+ },
+ "knowledge_update_1": {
+  "type": "knowledge_update",
+  "ideal": "There are 14 tasks logged for load balancing, with a sprint completion target of 85%.",
+  "rubric": [
+   "LLM response should state: 14 tasks",
+   "LLM response should state: 85%"
+  ],
+  "difficulty": "moderate"
+ },
+ "multi_session_reasoning_0": {
+  "type": "multi_session_reasoning",
+  "ideal": "1.8 million documents",
+  "rubric": [
+   "LLM response should state: costs 1.8 million"
+  ],
+  "difficulty": "easy"
+ },
+ "multi_session_reasoning_1": {
+  "type": "multi_session_reasoning",
+  "ideal": "5,000 queries per second",
+  "rubric": [
+   "LLM response should state: 5,000"
+  ],
+  "difficulty": "easy"
+ },
+ "preference_following_0": {
+  "type": "preference_following",
+  "ideal": "Response should incorporate or acknowledge the specific AWS EC2 pricing and instance count mentioned by the user when suggesting how to structure the cost estimation, rather than ignoring or substituting different values.",
+  "rubric": [
+   "LLM response should contain: uses or references AWS EC2 cost of $0.11/hour",
+   "LLM response should contain: includes calculation for 500 instances"
+  ],
+  "difficulty": "medium"
+ },
+ "preference_following_1": {
+  "type": "preference_following",
+  "ideal": "Response should incorporate or recommend solutions compatible with Milvus 2.3.0 and address handling large-scale vector indexing and search efficiently, reflecting awareness of the user's scale and performance context.",
+  "rubric": [
+   "LLM response should contain: mentions Milvus 2.3.0 or compatible versions",
+   "LLM response should contain: addresses indexing strategies for millions of vectors"
+  ],
+  "difficulty": "medium"
+ },
+ "summarization_0": {
+  "type": "summarization",
+  "ideal": "Throughout your learning journey, you progressively enhanced your understanding and implementation of vector search and logging systems. Initially, you explored various vector indexing strategies, weighing their trade-offs in terms of accuracy, speed, and scalability. You then integrated vector search techniques with log aggregation tools, focusing on efficient querying and real-time data handling. Subsequently, you designed a high-availability architecture combining Elasticsearch and Faiss to meet demanding query volumes and uptime requirements. Alongside, you refined your API design to support vector search operations effectively. Finally, you incorporated monitoring and alerting mechanisms to ensure system reliability and performance, demonstrating a comprehensive development from foundational concepts to practical, scalable solutions.",
+  "rubric": [
+   "LLM response should contain: you explored various vector indexing strategies",
+   "LLM response should contain: weighing various vector indexing strategies trade-offs in terms of accuracy, speed, and scalability",
+   "LLM response should contain: integrated vector search techniques with log aggregation tools, focusing on efficient querying and real-time data handling",
+   "LLM response should contain: you designed a high-availability architecture combining Elasticsearch and Faiss to meet demanding query volumes and uptime requirements",
+   "LLM response should contain: you refined your API design to support vector search operations effectively",
+   "LLM response should contain: you incorporated monitoring and alerting mechanisms to ensure system reliability and performance, demonstrating a comprehensive development from foundational concepts to practical solutions"
+  ],
+  "difficulty": "medium"
+ },
+ "summarization_1": {
+  "type": "summarization",
+  "ideal": "Your system architecture and performance optimization plans progressed through several stages. Initially, you focused on designing a modular system capable of handling high daily query volumes with strict response time and uptime requirements, considering load balancing and caching strategies. Subsequently, you explored advanced load balancing algorithms and health check implementations to ensure high availability and efficient traffic distribution. You then incorporated distributed caching solutions like Redis Cluster to enhance scalability and fault tolerance. Later, you integrated microservices architecture with container orchestration and message queues to improve modularity and inter-service communication. Throughout these discussions, you refined deployment strategies, CI/CD pipeline configurations, and monitoring setups to maintain high deployment success rates and system reliability, culminating in a comprehensive, scalable, and resilient system design.",
+  "rubric": [
+   "LLM response should contain: you focused on designing a modular system capable of handling high daily query volumes with strict response time and uptime requirements",
+   "LLM response should contain: you explored advanced load balancing algorithms and health check implementations to ensure high availability and efficient traffic distribution",
+   "LLM response should contain: incorporated distributed caching solutions like Redis Cluster to enhance scalability and fault tolerance",
+   "LLM response should contain: you integrated microservices architecture with container orchestration and message queues to improve modularity and inter-service communication",
+   "LLM response should contain: you refined deployment strategies, CI/CD pipeline configurations, and monitoring setups to maintain high deployment success rates and system reliability"
+  ],
+  "difficulty": "medium"
+ },
+ "temporal_reasoning_0": {
+  "type": "temporal_reasoning",
+  "ideal": "There are 14 days between launching the testing suite development on February 15 and starting the deployment preparation on March 1.",
+  "rubric": [
+   "LLM response should state: 14 days",
+   "LLM response should state: from February 15, 2025 till March 1, 2025"
+  ],
+  "difficulty": "easy"
+ },
+ "temporal_reasoning_1": {
+  "type": "temporal_reasoning",
+  "ideal": "45 days passed between starting the context window management module on November 1, 2024, and beginning the development of query rewriting pipelines on December 16, 2024.",
+  "rubric": [
+   "LLM response should state: 45 days",
+   "LLM response should state: from November 1, 2024 till December 16, 2024"
+  ],
+  "difficulty": "easy"
+ }
+}

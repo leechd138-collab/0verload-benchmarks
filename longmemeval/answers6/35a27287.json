@@ -1,0 +1,5 @@
+{
+ "question_id": "35a27287",
+ "answer": "ABSTAIN",
+ "basis": "s040_2023/05/29 shows user asked about cultural events/festivals in their area, but the assistant explicitly stated it has no access to location or real-time event data and only offered generic tips for finding such events (no specific event names, dates, or venues were ever given in any retrieved session)."
+}

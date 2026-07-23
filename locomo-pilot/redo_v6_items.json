@@ -1,0 +1,422 @@
+[
+ {
+  "qid": "loco_00",
+  "sample_id": "conv-43",
+  "question": "What books has Tim read?",
+  "gold": "Harry Potter, Game of Thrones, the Name of the Wind, The Alchemist, The Hobbit, A Dance with Dragons, and the Wheel of Time.",
+  "category": 1
+ },
+ {
+  "qid": "loco_01",
+  "sample_id": "conv-44",
+  "question": "What is a skill that Audrey learned to take care of her dogs?",
+  "gold": "Grooming",
+  "category": 1
+ },
+ {
+  "qid": "loco_02",
+  "sample_id": "conv-44",
+  "question": "What is something that Audrey often dresses up her dogs with?",
+  "gold": "Hats",
+  "category": 1
+ },
+ {
+  "qid": "loco_03",
+  "sample_id": "conv-50",
+  "question": "What activities has Dave participated in with his friends?",
+  "gold": "weekly visits to local parks, countryside roadtrip, celebration of the opening of his car maintenance shop, card-playing nights",
+  "category": 1
+ },
+ {
+  "qid": "loco_04",
+  "sample_id": "conv-49",
+  "question": "What kind of foods or recipes has Sam recommended to Evan?",
+  "gold": "grilled vegetables, grilled chicken and veggie stir-fry, poutine",
+  "category": 1
+ },
+ {
+  "qid": "loco_05",
+  "sample_id": "conv-41",
+  "question": "What area was hit by a flood?",
+  "gold": "West County",
+  "category": 1
+ },
+ {
+  "qid": "loco_06",
+  "sample_id": "conv-49",
+  "question": "What is Evan's favorite food?",
+  "gold": "Ginger snaps",
+  "category": 1
+ },
+ {
+  "qid": "loco_07",
+  "sample_id": "conv-44",
+  "question": "What are the names of Andrew's dogs?",
+  "gold": "Toby, Scout, Buddy",
+  "category": 1
+ },
+ {
+  "qid": "loco_08",
+  "sample_id": "conv-30",
+  "question": "Which city have both Jean and John visited?",
+  "gold": "Rome",
+  "category": 1
+ },
+ {
+  "qid": "loco_09",
+  "sample_id": "conv-50",
+  "question": "How many times has Calvin had to deal with insurance paperwork?",
+  "gold": "two times",
+  "category": 1
+ },
+ {
+  "qid": "loco_10",
+  "sample_id": "conv-30",
+  "question": "How long did it take for Jon to open his studio?",
+  "gold": "six months",
+  "category": 1
+ },
+ {
+  "qid": "loco_11",
+  "sample_id": "conv-41",
+  "question": "What shelters does Maria volunteer at?",
+  "gold": "The homeless shelter, the dog shelter",
+  "category": 1
+ },
+ {
+  "qid": "loco_12",
+  "sample_id": "conv-48",
+  "question": "Which country was Jolene located in during the last week of August 2023?",
+  "gold": "Brazil",
+  "category": 2
+ },
+ {
+  "qid": "loco_13",
+  "sample_id": "conv-42",
+  "question": "When did Joanna make a desert with almond milk?",
+  "gold": "The Friday before 14September, 2022",
+  "category": 2
+ },
+ {
+  "qid": "loco_14",
+  "sample_id": "conv-50",
+  "question": "When did Calvin record a podcast with his friends?",
+  "gold": "21 August, 2023",
+  "category": 2
+ },
+ {
+  "qid": "loco_15",
+  "sample_id": "conv-43",
+  "question": "When is Tim attending a book conference?",
+  "gold": "September 2023",
+  "category": 2
+ },
+ {
+  "qid": "loco_16",
+  "sample_id": "conv-48",
+  "question": "Which pet did Jolene adopt more recently - Susie or Seraphim?",
+  "gold": "Seraphim",
+  "category": 2
+ },
+ {
+  "qid": "loco_17",
+  "sample_id": "conv-48",
+  "question": "When did Jolene gift her partner a new console?",
+  "gold": "17 August, 2023",
+  "category": 2
+ },
+ {
+  "qid": "loco_18",
+  "sample_id": "conv-49",
+  "question": "When did Evan lose his job?",
+  "gold": "end of October 2023",
+  "category": 2
+ },
+ {
+  "qid": "loco_19",
+  "sample_id": "conv-44",
+  "question": "Where did Andrew go during the first weekend of August 2023?",
+  "gold": "camping with girlfriend",
+  "category": 2
+ },
+ {
+  "qid": "loco_20",
+  "sample_id": "conv-42",
+  "question": "Where did Joanna travel to in July 2022?",
+  "gold": "Woodhaven",
+  "category": 2
+ },
+ {
+  "qid": "loco_21",
+  "sample_id": "conv-30",
+  "question": "When Jon is planning to open his dance studio?",
+  "gold": "20 June, 2023",
+  "category": 2
+ },
+ {
+  "qid": "loco_22",
+  "sample_id": "conv-26",
+  "question": "When did Caroline go to the LGBTQ conference?",
+  "gold": "10 July 2023",
+  "category": 2
+ },
+ {
+  "qid": "loco_23",
+  "sample_id": "conv-42",
+  "question": "When did Nate win his second tournament?",
+  "gold": "The week before 2 May, 2022.",
+  "category": 2
+ },
+ {
+  "qid": "loco_24",
+  "sample_id": "conv-47",
+  "question": "Was James feeling lonely before meeting Samantha?",
+  "gold": "Most likely yes, because he mentioned that the only creatures that gave him joy are dogs and he was actively trying to date.",
+  "category": 3
+ },
+ {
+  "qid": "loco_25",
+  "sample_id": "conv-42",
+  "question": "What kind of job is Joanna beginning to preform the duties of because of her movie scripts?",
+  "gold": "filmmaker.",
+  "category": 3
+ },
+ {
+  "qid": "loco_26",
+  "sample_id": "conv-49",
+  "question": "Does Evan live close to a beach or mountains?",
+  "gold": "beach",
+  "category": 3
+ },
+ {
+  "qid": "loco_27",
+  "sample_id": "conv-47",
+  "question": "What is the game with different colored cards that was John talking about with James?",
+  "gold": "UNO",
+  "category": 3
+ },
+ {
+  "qid": "loco_28",
+  "sample_id": "conv-43",
+  "question": "What kind of yoga for building core strength might John benefit from?",
+  "gold": "Hatha Yoga",
+  "category": 3
+ },
+ {
+  "qid": "loco_29",
+  "sample_id": "conv-49",
+  "question": "What electronic device could Evan gift Sam to help him keep up with his fitness goals?",
+  "gold": "fitness tracker",
+  "category": 3
+ },
+ {
+  "qid": "loco_30",
+  "sample_id": "conv-42",
+  "question": "What state did Nate visit?",
+  "gold": "Florida",
+  "category": 3
+ },
+ {
+  "qid": "loco_31",
+  "sample_id": "conv-49",
+  "question": "Which country was Evan visiting in May 2023?",
+  "gold": "Canada",
+  "category": 3
+ },
+ {
+  "qid": "loco_32",
+  "sample_id": "conv-49",
+  "question": "What challenges does Sam face in his quest for a healthier lifestyle, and how does he address them?",
+  "gold": "Sam faces challenges like maintaining motivation and making dietary changes. He addresses them by enrolling in cooking classes and seeking support from friends like Evan.",
+  "category": 3
+ },
+ {
+  "qid": "loco_33",
+  "sample_id": "conv-49",
+  "question": "Considering their conversations and personal growth, what advice might Evan and Sam give to someone facing a major life transition or challenge?",
+  "gold": "Evan and Sam would likely advise embracing small, consistent changes\u200b\u200b, finding stress-relieving activities like hiking\u200b\u200b, painting, and road trips\u200b\u200b, and the importance of friendship and support in navigating challenges\u200b\u200b.",
+  "category": 3
+ },
+ {
+  "qid": "loco_34",
+  "sample_id": "conv-26",
+  "question": "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+  "gold": "Likely no",
+  "category": 3
+ },
+ {
+  "qid": "loco_35",
+  "sample_id": "conv-47",
+  "question": "What are John's suspected health problems?",
+  "gold": "Obesity",
+  "category": 3
+ },
+ {
+  "qid": "loco_36",
+  "sample_id": "conv-50",
+  "question": "What kind of music has Calvin been creating lately?",
+  "gold": "experimenting with different genres",
+  "category": 4
+ },
+ {
+  "qid": "loco_37",
+  "sample_id": "conv-48",
+  "question": "What type of projects is Jolene interested in getting involved in the future?",
+  "gold": "Sustainable initiatives and developing innovative solutions for environmental issues",
+  "category": 4
+ },
+ {
+  "qid": "loco_38",
+  "sample_id": "conv-48",
+  "question": "What did Deborah buy to enhance her yoga practice besides the props?",
+  "gold": "candle",
+  "category": 4
+ },
+ {
+  "qid": "loco_39",
+  "sample_id": "conv-41",
+  "question": "What event did John volunteer at last weekend?",
+  "gold": "career fair at a local school",
+  "category": 4
+ },
+ {
+  "qid": "loco_40",
+  "sample_id": "conv-42",
+  "question": "What kind of content did Joanna share that someone wrote her a letter about?",
+  "gold": "A blog post about a hard moment in her life",
+  "category": 4
+ },
+ {
+  "qid": "loco_41",
+  "sample_id": "conv-49",
+  "question": "What advice did Evan give to Sam to avoid injuries while starting weightlifting?",
+  "gold": "Find a trainer",
+  "category": 4
+ },
+ {
+  "qid": "loco_42",
+  "sample_id": "conv-50",
+  "question": "What was the necklace Calvin received meant to remind him of?",
+  "gold": "why he keeps hustling as a musician",
+  "category": 4
+ },
+ {
+  "qid": "loco_43",
+  "sample_id": "conv-43",
+  "question": "What did John's teammates give him when they met on Aug 15th?",
+  "gold": "a basketball with autographs on it",
+  "category": 4
+ },
+ {
+  "qid": "loco_44",
+  "sample_id": "conv-50",
+  "question": "Why did Dave start working on cars?",
+  "gold": "Fascinated with how machines work",
+  "category": 4
+ },
+ {
+  "qid": "loco_45",
+  "sample_id": "conv-26",
+  "question": "Why did Melanie choose to use colors and patterns in her pottery project?",
+  "gold": "She wanted to catch the eye and make people smile.",
+  "category": 4
+ },
+ {
+  "qid": "loco_46",
+  "sample_id": "conv-42",
+  "question": "What creative activity does Nate joke about pursuing after being inspired by their hikes with Jo?",
+  "gold": "Start thinking about a drama and publish a screenplay",
+  "category": 4
+ },
+ {
+  "qid": "loco_47",
+  "sample_id": "conv-50",
+  "question": "Why did Calvin get his guitar customized with a shiny finish?",
+  "gold": "unique look",
+  "category": 4
+ },
+ {
+  "qid": "loco_48",
+  "sample_id": "conv-41",
+  "question": "What did John do to feel closer to a community and his faith?",
+  "gold": "joined a nearby church",
+  "category": 5
+ },
+ {
+  "qid": "loco_49",
+  "sample_id": "conv-42",
+  "question": "What special items did Joanna get for everyone at her gaming party?",
+  "gold": "Custom controller decorations",
+  "category": 5
+ },
+ {
+  "qid": "loco_50",
+  "sample_id": "conv-43",
+  "question": "What charity event did Tim organize recently in 2024?",
+  "gold": "benefit basketball game",
+  "category": 5
+ },
+ {
+  "qid": "loco_51",
+  "sample_id": "conv-48",
+  "question": "What method does Jolene suggest Deborah to try for organizing tasks based on importance and urgency?",
+  "gold": "The Eisenhower Matrix",
+  "category": 5
+ },
+ {
+  "qid": "loco_52",
+  "sample_id": "conv-26",
+  "question": "How did Caroline feel after the accident?",
+  "gold": "Grateful and thankful for her family",
+  "category": 5
+ },
+ {
+  "qid": "loco_53",
+  "sample_id": "conv-44",
+  "question": "What was the reason Andrew couldn't walk his dogs for a period of time?",
+  "gold": "Knee injury",
+  "category": 5
+ },
+ {
+  "qid": "loco_54",
+  "sample_id": "conv-47",
+  "question": "What is the name of the kitten that was adopted by James?",
+  "gold": "Ned",
+  "category": 5
+ },
+ {
+  "qid": "loco_55",
+  "sample_id": "conv-41",
+  "question": "How does Maria plan to honor the memories of her beloved pet?",
+  "gold": "By considering adopting a rescue dog",
+  "category": 5
+ },
+ {
+  "qid": "loco_56",
+  "sample_id": "conv-26",
+  "question": "What did Melanie find in her neighborhood during her walk?",
+  "gold": "a rainbow sidewalk",
+  "category": 5
+ },
+ {
+  "qid": "loco_57",
+  "sample_id": "conv-43",
+  "question": "What does Tim write on the whiteboard to help him stay motivated?",
+  "gold": "motivational quotes and strategies",
+  "category": 5
+ },
+ {
+  "qid": "loco_58",
+  "sample_id": "conv-26",
+  "question": "What are Melanie's plans for the summer with respect to adoption?",
+  "gold": "researching adoption agencies",
+  "category": 5
+ },
+ {
+  "qid": "loco_59",
+  "sample_id": "conv-26",
+  "question": "What was grandpa's gift to Caroline?",
+  "gold": "necklace",
+  "category": 5
+ }
+]

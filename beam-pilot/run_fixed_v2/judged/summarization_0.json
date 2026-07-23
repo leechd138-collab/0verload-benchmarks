@@ -1,0 +1,16 @@
+{
+ "question_id": "summarization_0",
+ "type": "summarization",
+ "item_scores": [
+  0.5,
+  0.0,
+  0.5,
+  1.0,
+  1.0,
+  1.0,
+  0.5,
+  0.0
+ ],
+ "llm_judge_score": 0.5625,
+ "reason": "Strong on franc handling, caching/async, chatbot REST integration with fallback; weak API comparison, no dual-API integration examples, misses memory-store/GPT-4 endpoint work."
+}

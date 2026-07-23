@@ -1,0 +1,193 @@
+{
+ "conversation_id": "1",
+ "row": 0,
+ "chunks": [
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_000.txt",
+   "chars": 90965
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_001.txt",
+   "chars": 92165
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_002.txt",
+   "chars": 90365
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_003.txt",
+   "chars": 90988
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_004.txt",
+   "chars": 91380
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_005.txt",
+   "chars": 90755
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_006.txt",
+   "chars": 92847
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_007.txt",
+   "chars": 95322
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_008.txt",
+   "chars": 95197
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_009.txt",
+   "chars": 91862
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_010.txt",
+   "chars": 91309
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_011.txt",
+   "chars": 91525
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_012.txt",
+   "chars": 90053
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_013.txt",
+   "chars": 94111
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_014.txt",
+   "chars": 94408
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_015.txt",
+   "chars": 90021
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_016.txt",
+   "chars": 93063
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_017.txt",
+   "chars": 94077
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_018.txt",
+   "chars": 93598
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_019.txt",
+   "chars": 90247
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_020.txt",
+   "chars": 91055
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_021.txt",
+   "chars": 90329
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_022.txt",
+   "chars": 90034
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_023.txt",
+   "chars": 91190
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_024.txt",
+   "chars": 91677
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_025.txt",
+   "chars": 90906
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_026.txt",
+   "chars": 91860
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_027.txt",
+   "chars": 92217
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_028.txt",
+   "chars": 92169
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_029.txt",
+   "chars": 91841
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_030.txt",
+   "chars": 98917
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_031.txt",
+   "chars": 90074
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_032.txt",
+   "chars": 94152
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_033.txt",
+   "chars": 91774
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_034.txt",
+   "chars": 92211
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_035.txt",
+   "chars": 90397
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_036.txt",
+   "chars": 93282
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_037.txt",
+   "chars": 93030
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_038.txt",
+   "chars": 90002
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_039.txt",
+   "chars": 93450
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_040.txt",
+   "chars": 90269
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_041.txt",
+   "chars": 134834
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_042.txt",
+   "chars": 93709
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_043.txt",
+   "chars": 91438
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_044.txt",
+   "chars": 93405
+  },
+  {
+   "file": "C:\\Users\\dbl1000\\benchmarks\\beam-pilot\\chunks\\chunk_045.txt",
+   "chars": 91383
+  }
+ ],
+ "sessions": 10,
+ "turns": 1710,
+ "chars": 4246095
+}

@@ -1,0 +1,5 @@
+{
+ "question_id": "d3ab962e",
+ "answer": "8 miles (3-mile loop trail at Valley of Fire State Park \"last weekend\" + 5-mile hike at Red Rock Canyon \"two weekends ago\")",
+ "basis": "Retrieval file's surfaced sessions (s001,s002,s005,s032) were off-topic; live-store probes (memory.keywords \"miles\"/\"weekend\") found the actual hike mentions: s008_2022/09/24#3 (3-mile loop, Valley of Fire, last weekend) and s037_2022/09/24#3 (5-mile hike, Red Rock Canyon, two weekends ago) \u00e2\u20ac\u201d the two consecutive weekends referenced."
+}

@@ -1,0 +1,6 @@
+{
+ "qid": "loco_18",
+ "category": 2,
+ "correct": true,
+ "reason": "Model's \"October 2023\" matches the gold key fact (end of October 2023); month/year align."
+}

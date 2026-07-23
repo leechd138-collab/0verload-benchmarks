@@ -1,0 +1,1 @@
+{"question_id": "e66b632c", "type": "knowledge-update", "correct": false, "abstained": false, "reason": "Gold is '27 minutes and 45 seconds' but model answered 25:50, a contradicting value."}

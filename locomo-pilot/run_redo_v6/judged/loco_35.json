@@ -1,0 +1,6 @@
+{
+ "qid": "loco_35",
+ "category": 3,
+ "correct": false,
+ "reason": "Gold states a real suspected problem (obesity); model said \"not mentioned,\" missing the key fact."
+}

@@ -1,0 +1,20 @@
+abstention_0 ||| Can you tell me more about my background in psychology, like where I studied or my specialization?
+abstention_1 ||| What was the feedback or user reaction to the multi-language assistant's dynamic language switching feature in the chat UI?
+contradiction_resolution_0 ||| Have I implemented the language detection microservice using franc v6.1.0 before?
+contradiction_resolution_1 ||| Have I completed the translation microservice that supports 12 languages with 98% accuracy using the DeepL API v2?
+event_ordering_0 ||| How did my discussions about integrating and optimizing language and translation services progress in order? Mention ONLY and ONLY ten items.
+event_ordering_1 ||| How did my discussions about system performance and optimization progress in order? Mention ONLY and ONLY nine items.
+information_extraction_0 ||| What versions of the frontend framework, backend runtime, and database did I say I was starting the project with?
+information_extraction_1 ||| Which port did I say my memory store was running on when I mentioned the connection error?
+instruction_following_0 ||| What are some ways I can manage problems that come up when my API calls fail?
+instruction_following_1 ||| What are the common methods used for verifying user identity in web applications?
+knowledge_update_0 ||| What is the deadline for completing my language detection module?
+knowledge_update_1 ||| What is the TTL value set for caching recent translations in my Redis implementation?
+multi_session_reasoning_0 ||| Considering my use of franc v6.1.0 in a Node.js backend with PostgreSQL, Redis caching, and a translation queue to handle rate limits, how can I optimize my system to reduce API latency below current levels while maintaining high cache hit rates and avoiding rate limit errors?
+multi_session_reasoning_1 ||| How many different Redis caching use cases have I described across my messages?
+preference_following_0 ||| I'm planning to set up a translation feature in my app that needs to respond quickly. Can you help me with the best way to implement the API calls to translate text efficiently?
+preference_following_1 ||| I'm planning to scale up my language detection API to handle more simultaneous requests. What approaches would you suggest to maintain responsiveness as the load increases?
+summarization_0 ||| Can you provide a detailed and comprehensive summary of the entire process involved in developing and optimizing the language translation and detection services, covering all key technical decisions, integration challenges, performance improvements, error handling strategies, and deployment considerations?
+summarization_1 ||| Can you provide a thorough summary of the entire process involved in developing, deploying, and optimizing my chatbot system, covering all the key challenges, technical solutions, and improvements implemented across different components and stages?
+temporal_reasoning_0 ||| How many days are there between when I need to integrate the translation API and my sprint review to discuss the project status?
+temporal_reasoning_1 ||| How many days do I have between when I planned to finish implementing the contextual memory store and the deadline for completing the GPT-4 fine-tuning?

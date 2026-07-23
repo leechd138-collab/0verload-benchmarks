@@ -1,0 +1,20 @@
+{
+ "loco_00": "baseline",
+ "loco_03": "baseline",
+ "loco_04": "run_gate_v1",
+ "loco_05": "run_gate_v2",
+ "loco_06": "run_gate_v1",
+ "loco_10": "run_gate_v1",
+ "loco_11": "run_gate_v1",
+ "loco_13": "run_gate_v1",
+ "loco_18": "run_gate_v1",
+ "loco_23": "run_gate_v1",
+ "loco_24": "run_gate_v1",
+ "loco_28": "baseline",
+ "loco_32": "baseline",
+ "loco_35": "run_fixed_v3",
+ "loco_39": "baseline",
+ "loco_44": "run_gate_v2",
+ "loco_52": "baseline",
+ "loco_55": "baseline"
+}

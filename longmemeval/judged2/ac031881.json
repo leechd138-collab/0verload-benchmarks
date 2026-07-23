@@ -1,0 +1,7 @@
+{
+  "question_id": "ac031881",
+  "type": "single-session-assistant",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answer 'LIV' matches gold designation exactly."
+}

@@ -1,0 +1,302 @@
+[
+ {
+  "qid": "loco_00",
+  "sample_id": "conv-43",
+  "question": "What books has Tim read?"
+ },
+ {
+  "qid": "loco_01",
+  "sample_id": "conv-44",
+  "question": "What is a skill that Audrey learned to take care of her dogs?"
+ },
+ {
+  "qid": "loco_02",
+  "sample_id": "conv-44",
+  "question": "What is something that Audrey often dresses up her dogs with?"
+ },
+ {
+  "qid": "loco_03",
+  "sample_id": "conv-50",
+  "question": "What activities has Dave participated in with his friends?"
+ },
+ {
+  "qid": "loco_04",
+  "sample_id": "conv-49",
+  "question": "What kind of foods or recipes has Sam recommended to Evan?"
+ },
+ {
+  "qid": "loco_05",
+  "sample_id": "conv-41",
+  "question": "What area was hit by a flood?"
+ },
+ {
+  "qid": "loco_06",
+  "sample_id": "conv-49",
+  "question": "What is Evan's favorite food?"
+ },
+ {
+  "qid": "loco_07",
+  "sample_id": "conv-44",
+  "question": "What are the names of Andrew's dogs?"
+ },
+ {
+  "qid": "loco_08",
+  "sample_id": "conv-30",
+  "question": "Which city have both Jean and John visited?"
+ },
+ {
+  "qid": "loco_09",
+  "sample_id": "conv-50",
+  "question": "How many times has Calvin had to deal with insurance paperwork?"
+ },
+ {
+  "qid": "loco_10",
+  "sample_id": "conv-30",
+  "question": "How long did it take for Jon to open his studio?"
+ },
+ {
+  "qid": "loco_11",
+  "sample_id": "conv-41",
+  "question": "What shelters does Maria volunteer at?"
+ },
+ {
+  "qid": "loco_12",
+  "sample_id": "conv-48",
+  "question": "Which country was Jolene located in during the last week of August 2023?"
+ },
+ {
+  "qid": "loco_13",
+  "sample_id": "conv-42",
+  "question": "When did Joanna make a desert with almond milk?"
+ },
+ {
+  "qid": "loco_14",
+  "sample_id": "conv-50",
+  "question": "When did Calvin record a podcast with his friends?"
+ },
+ {
+  "qid": "loco_15",
+  "sample_id": "conv-43",
+  "question": "When is Tim attending a book conference?"
+ },
+ {
+  "qid": "loco_16",
+  "sample_id": "conv-48",
+  "question": "Which pet did Jolene adopt more recently - Susie or Seraphim?"
+ },
+ {
+  "qid": "loco_17",
+  "sample_id": "conv-48",
+  "question": "When did Jolene gift her partner a new console?"
+ },
+ {
+  "qid": "loco_18",
+  "sample_id": "conv-49",
+  "question": "When did Evan lose his job?"
+ },
+ {
+  "qid": "loco_19",
+  "sample_id": "conv-44",
+  "question": "Where did Andrew go during the first weekend of August 2023?"
+ },
+ {
+  "qid": "loco_20",
+  "sample_id": "conv-42",
+  "question": "Where did Joanna travel to in July 2022?"
+ },
+ {
+  "qid": "loco_21",
+  "sample_id": "conv-30",
+  "question": "When Jon is planning to open his dance studio?"
+ },
+ {
+  "qid": "loco_22",
+  "sample_id": "conv-26",
+  "question": "When did Caroline go to the LGBTQ conference?"
+ },
+ {
+  "qid": "loco_23",
+  "sample_id": "conv-42",
+  "question": "When did Nate win his second tournament?"
+ },
+ {
+  "qid": "loco_24",
+  "sample_id": "conv-47",
+  "question": "Was James feeling lonely before meeting Samantha?"
+ },
+ {
+  "qid": "loco_25",
+  "sample_id": "conv-42",
+  "question": "What kind of job is Joanna beginning to preform the duties of because of her movie scripts?"
+ },
+ {
+  "qid": "loco_26",
+  "sample_id": "conv-49",
+  "question": "Does Evan live close to a beach or mountains?"
+ },
+ {
+  "qid": "loco_27",
+  "sample_id": "conv-47",
+  "question": "What is the game with different colored cards that was John talking about with James?"
+ },
+ {
+  "qid": "loco_28",
+  "sample_id": "conv-43",
+  "question": "What kind of yoga for building core strength might John benefit from?"
+ },
+ {
+  "qid": "loco_29",
+  "sample_id": "conv-49",
+  "question": "What electronic device could Evan gift Sam to help him keep up with his fitness goals?"
+ },
+ {
+  "qid": "loco_30",
+  "sample_id": "conv-42",
+  "question": "What state did Nate visit?"
+ },
+ {
+  "qid": "loco_31",
+  "sample_id": "conv-49",
+  "question": "Which country was Evan visiting in May 2023?"
+ },
+ {
+  "qid": "loco_32",
+  "sample_id": "conv-49",
+  "question": "What challenges does Sam face in his quest for a healthier lifestyle, and how does he address them?"
+ },
+ {
+  "qid": "loco_33",
+  "sample_id": "conv-49",
+  "question": "Considering their conversations and personal growth, what advice might Evan and Sam give to someone facing a major life transition or challenge?"
+ },
+ {
+  "qid": "loco_34",
+  "sample_id": "conv-26",
+  "question": "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?"
+ },
+ {
+  "qid": "loco_35",
+  "sample_id": "conv-47",
+  "question": "What are John's suspected health problems?"
+ },
+ {
+  "qid": "loco_36",
+  "sample_id": "conv-50",
+  "question": "What kind of music has Calvin been creating lately?"
+ },
+ {
+  "qid": "loco_37",
+  "sample_id": "conv-48",
+  "question": "What type of projects is Jolene interested in getting involved in the future?"
+ },
+ {
+  "qid": "loco_38",
+  "sample_id": "conv-48",
+  "question": "What did Deborah buy to enhance her yoga practice besides the props?"
+ },
+ {
+  "qid": "loco_39",
+  "sample_id": "conv-41",
+  "question": "What event did John volunteer at last weekend?"
+ },
+ {
+  "qid": "loco_40",
+  "sample_id": "conv-42",
+  "question": "What kind of content did Joanna share that someone wrote her a letter about?"
+ },
+ {
+  "qid": "loco_41",
+  "sample_id": "conv-49",
+  "question": "What advice did Evan give to Sam to avoid injuries while starting weightlifting?"
+ },
+ {
+  "qid": "loco_42",
+  "sample_id": "conv-50",
+  "question": "What was the necklace Calvin received meant to remind him of?"
+ },
+ {
+  "qid": "loco_43",
+  "sample_id": "conv-43",
+  "question": "What did John's teammates give him when they met on Aug 15th?"
+ },
+ {
+  "qid": "loco_44",
+  "sample_id": "conv-50",
+  "question": "Why did Dave start working on cars?"
+ },
+ {
+  "qid": "loco_45",
+  "sample_id": "conv-26",
+  "question": "Why did Melanie choose to use colors and patterns in her pottery project?"
+ },
+ {
+  "qid": "loco_46",
+  "sample_id": "conv-42",
+  "question": "What creative activity does Nate joke about pursuing after being inspired by their hikes with Jo?"
+ },
+ {
+  "qid": "loco_47",
+  "sample_id": "conv-50",
+  "question": "Why did Calvin get his guitar customized with a shiny finish?"
+ },
+ {
+  "qid": "loco_48",
+  "sample_id": "conv-41",
+  "question": "What did John do to feel closer to a community and his faith?"
+ },
+ {
+  "qid": "loco_49",
+  "sample_id": "conv-42",
+  "question": "What special items did Joanna get for everyone at her gaming party?"
+ },
+ {
+  "qid": "loco_50",
+  "sample_id": "conv-43",
+  "question": "What charity event did Tim organize recently in 2024?"
+ },
+ {
+  "qid": "loco_51",
+  "sample_id": "conv-48",
+  "question": "What method does Jolene suggest Deborah to try for organizing tasks based on importance and urgency?"
+ },
+ {
+  "qid": "loco_52",
+  "sample_id": "conv-26",
+  "question": "How did Caroline feel after the accident?"
+ },
+ {
+  "qid": "loco_53",
+  "sample_id": "conv-44",
+  "question": "What was the reason Andrew couldn't walk his dogs for a period of time?"
+ },
+ {
+  "qid": "loco_54",
+  "sample_id": "conv-47",
+  "question": "What is the name of the kitten that was adopted by James?"
+ },
+ {
+  "qid": "loco_55",
+  "sample_id": "conv-41",
+  "question": "How does Maria plan to honor the memories of her beloved pet?"
+ },
+ {
+  "qid": "loco_56",
+  "sample_id": "conv-26",
+  "question": "What did Melanie find in her neighborhood during her walk?"
+ },
+ {
+  "qid": "loco_57",
+  "sample_id": "conv-43",
+  "question": "What does Tim write on the whiteboard to help him stay motivated?"
+ },
+ {
+  "qid": "loco_58",
+  "sample_id": "conv-26",
+  "question": "What are Melanie's plans for the summer with respect to adoption?"
+ },
+ {
+  "qid": "loco_59",
+  "sample_id": "conv-26",
+  "question": "What was grandpa's gift to Caroline?"
+ }
+]

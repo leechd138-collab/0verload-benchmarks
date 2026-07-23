@@ -1,0 +1,7 @@
+{
+ "question_id": "caf03d32",
+ "type": "single-session-preference",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model captures the key fact: tailored slow cooker advice tied to the user's specific experience (recipe suggestions, adjusting to taste) and mentions the yogurt-in-slow-cooker interest, matching gold's core content."
+}

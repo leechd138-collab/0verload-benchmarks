@@ -1,0 +1,10 @@
+{
+ "question_id": "preference_following_0",
+ "type": "preference_following",
+ "item_scores": [
+  1.0,
+  1.0
+ ],
+ "llm_judge_score": 1.0,
+ "reason": "Recommends DeepL API v2 for low latency and focuses on efficient API usage (caching, batching, queueing)."
+}

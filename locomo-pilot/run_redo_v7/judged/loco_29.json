@@ -1,0 +1,6 @@
+{
+ "qid": "loco_29",
+ "category": 3,
+ "correct": true,
+ "reason": "Model answer names a fitness tracker, matching the gold key fact exactly."
+}

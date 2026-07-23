@@ -1,0 +1,6 @@
+{
+ "qid": "loco_20",
+ "category": 2,
+ "correct": true,
+ "reason": "Model answer states Woodhaven, matching the gold key fact; extra descriptive detail is fine."
+}

@@ -1,0 +1,6 @@
+{
+ "qid": "loco_35",
+ "category": 3,
+ "correct": false,
+ "reason": "Gold key fact is obesity (a physical health problem); model answer gives stress/emotional overwhelm, missing the gold fact."
+}

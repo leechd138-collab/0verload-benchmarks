@@ -1,0 +1,7 @@
+{
+ "question_id": "35a27287",
+ "type": "single-session-preference",
+ "correct": false,
+ "abstained": true,
+ "reason": "Not an _abs question; model abstained instead of stating the preference for language-practice cultural events, so it is WRONG per rules."
+}

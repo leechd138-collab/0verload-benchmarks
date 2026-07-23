@@ -1,0 +1,1 @@
+{"question_id": "summarization_0", "type": "summarization", "item_scores": [1.0, 0.5, 1.0, 0.0, 1.0, 1.0], "llm_judge_score": 0.75, "reason": "Covers indexing strategies, logging/log-aggregation integration, API extension, and monitoring; trade-off weighing only implicit, and the high-availability Elasticsearch+Faiss architecture is missing."}

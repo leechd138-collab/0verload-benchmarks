@@ -1,0 +1,5 @@
+{
+ "question_id": "8752c811",
+ "answer": "Sound effects (e.g., ambient, diegetic, non-diegetic, etc.)",
+ "basis": "Session s013_2023/05/22 (the \"100 prompt parameters\" list); live store probe memory.getmemo on s013_2023/05/22 memo 30 (item #27 in the enumerated list) returned \"Sound effects (e.g., ambient, diegetic, non-diegetic, etc.) 28.\" confirming item 27 = Sound effects."
+}

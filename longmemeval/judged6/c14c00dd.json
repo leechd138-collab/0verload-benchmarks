@@ -1,0 +1,7 @@
+{
+ "question_id": "c14c00dd",
+ "type": "single-session-user",
+ "correct": false,
+ "abstained": true,
+ "reason": "Gold answer requires stating Trader Joe's; model abstained instead, which is wrong for a non-abstention question."
+}

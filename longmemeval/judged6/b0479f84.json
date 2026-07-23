@@ -1,0 +1,7 @@
+{
+ "question_id": "b0479f84",
+ "type": "single-session-preference",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model recommends nature/adventure documentaries based explicitly on the user's prior enjoyment of Our Planet, Free Solo, and Tiger King, matching the gold preference."
+}

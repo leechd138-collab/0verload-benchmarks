@@ -1,0 +1,6 @@
+{
+ "qid": "loco_09",
+ "category": 1,
+ "correct": false,
+ "reason": "Gold says two times; model answers \"Once,\" contradicting the key count."
+}

@@ -1,0 +1,7 @@
+{
+ "question_id": "0e5e2d1a",
+ "type": "single-session-assistant",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer \"38 subjects\" matches gold answer exactly."
+}

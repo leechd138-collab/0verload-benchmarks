@@ -1,0 +1,11 @@
+{
+ "question_id": "information_extraction_0",
+ "type": "information_extraction",
+ "item_scores": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "llm_judge_score": 1.0,
+ "reason": "React 18.2, Node.js 18, PostgreSQL 14 all stated."
+}

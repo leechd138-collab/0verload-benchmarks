@@ -1,0 +1,7 @@
+{
+  "question_id": "1da05512",
+  "type": "single-session-preference",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model references the user's NAS need to replace external hard drive backup, capturing the key preference context from gold."
+}

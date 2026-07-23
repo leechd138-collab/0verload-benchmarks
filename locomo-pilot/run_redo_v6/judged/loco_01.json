@@ -1,0 +1,6 @@
+{
+ "qid": "loco_01",
+ "category": 1,
+ "correct": true,
+ "reason": "Model answer states grooming, matching the gold key fact exactly."
+}

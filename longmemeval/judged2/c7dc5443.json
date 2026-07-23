@@ -1,0 +1,7 @@
+{
+  "question_id": "c7dc5443",
+  "type": "knowledge-update",
+  "correct": true,
+  "abstained": false,
+  "reason": "Model answer 5-2 matches gold record exactly."
+}

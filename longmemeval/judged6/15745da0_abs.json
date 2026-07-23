@@ -1,0 +1,7 @@
+{
+ "question_id": "15745da0_abs",
+ "type": "single-session-user",
+ "correct": true,
+ "abstained": true,
+ "reason": "Gold expects decline since the info (duration collecting vintage films) isn't in memory; model correctly abstained noting user collects cameras not films."
+}

@@ -1,0 +1,7 @@
+{
+  "question_id": "57f827a0",
+  "type": "single-session-preference",
+  "correct": false,
+  "abstained": true,
+  "reason": "Non-abstention preference question answered ABSTAIN, scored as a miss per rules."
+}

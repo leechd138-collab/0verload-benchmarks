@@ -1,0 +1,7 @@
+{
+ "question_id": "77eafa52",
+ "type": "multi-session",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer states $300 more, matching gold answer of $300, with correct supporting math."
+}

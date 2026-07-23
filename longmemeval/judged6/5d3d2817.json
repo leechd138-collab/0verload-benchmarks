@@ -1,0 +1,7 @@
+{
+ "question_id": "5d3d2817",
+ "type": "single-session-user",
+ "correct": false,
+ "abstained": true,
+ "reason": "Question is not an abstention type; gold requires the specific fact (marketing specialist at a small startup), but model abstained instead of answering."
+}

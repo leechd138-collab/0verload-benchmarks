@@ -1,0 +1,6 @@
+{
+ "qid": "loco_59",
+ "category": 5,
+ "correct": false,
+ "reason": "Gold key fact is \"necklace\"; model declines (\"not mentioned\") and attributes the necklace to grandma, contradicting the gold, so it misses the key fact."
+}

@@ -1,0 +1,5 @@
+{
+ "question_id": "09ba9854_abs",
+ "answer": "ABSTAIN",
+ "basis": "Retrieved sessions (s005, s032) discuss train/bus/taxi options from airport to Tokyo hotel but give no bus fare or taxi fare comparison; s030 gives only a Mumbai taxi cost with no bus price - no session provides both a bus cost and taxi cost for the same route to compute a savings."
+}

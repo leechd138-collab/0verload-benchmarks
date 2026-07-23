@@ -1,0 +1,7 @@
+{
+ "question_id": "e66b632c",
+ "type": "knowledge-update",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer '27 minutes 45 seconds' matches gold '27 minutes and 45 seconds' exactly in meaning."
+}

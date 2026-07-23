@@ -1,0 +1,12 @@
+beam10m_0 : 4578 / 27420
+beam10m_1 : 3815 / 33320
+beam10m_2 : 4063 / 28967
+beam10m_3 : 4194 / 25491
+beam10m_4 : 4004 / 27446
+beam10m_5 : 0 / 27951
+beam10m_6 : 0 / 27625
+beam10m_7 : 0 / 26507
+beam10m_8 : 0 / 33029
+beam10m_9 : 0 / 28377
+questions saved: {'abstention': 2, 'contradiction_resolution': 2, 'event_ordering': 2, 'information_extraction': 2, 'instruction_following': 2, 'knowledge_update': 2, 'multi_session_reasoning': 2, 'preference_following': 2, 'summarization': 2, 'temporal_reasoning': 2}
+INGEST DONE

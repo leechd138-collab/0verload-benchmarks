@@ -1,0 +1,7 @@
+{
+ "question_id": "a9f6b44c",
+ "type": "multi-session",
+ "correct": false,
+ "abstained": true,
+ "reason": "Not an abstention question; gold expects answer \"2\" but model abstained instead of answering."
+}

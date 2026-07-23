@@ -1,0 +1,7 @@
+{
+ "question_id": "54026fce",
+ "type": "single-session-preference",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer captures the key preference facts (virtual team-building suggestions like coffee breaks, interest-based groups, check-ins/celebrations) matching gold's expected suggestion types, including specific liked idea (virtual coffee breaks)."
+}

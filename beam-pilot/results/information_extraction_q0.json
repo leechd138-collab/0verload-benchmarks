@@ -1,0 +1,25 @@
+{
+  "benchmark": "BEAM-1M",
+  "conversation_id": "1",
+  "question_type": "information_extraction",
+  "question_index": 0,
+  "question": "What versions of the frontend framework, backend runtime, and database did I say I was starting the project with?",
+  "gold_answer": "React 18.2 for the frontend, Node.js 18 for the backend, and PostgreSQL 14 for memory storage.",
+  "system": "0verload reverse-cache (context beam1m_c1) + Sonnet ingest/answer agents",
+  "ingest": {
+    "memos": 7700,
+    "topics": 169,
+    "granularity": "typed memo per sentence/fact, keywords auto-extracted",
+    "chunks": 46,
+    "conversation_tokens_approx": 1061523
+  },
+  "answer": "You started the project with a React 18.2 frontend, a Node.js 18 backend, and PostgreSQL 14 for the database (memory store) - this was the initial stack stated at project kickoff (March 1, 2024) and reaffirmed shortly after when you set up the schema/connection.",
+  "answer_agent": {"tool_calls": 7, "duration_ms": 15945, "cold_context": true},
+  "judge": "BEAM unified_llm_judge_base_prompt, one judge per rubric item (Sonnet)",
+  "rubric_scores": [
+    {"item": "React 18.2 for the frontend", "score": 1.0},
+    {"item": "Node.js 18 for the backend", "score": 1.0},
+    {"item": "PostgreSQL 14 for memory storage", "score": 1.0}
+  ],
+  "llm_judge_score": 1.0
+}

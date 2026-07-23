@@ -1,0 +1,7 @@
+{
+ "question_id": "ac031881",
+ "type": "single-session-assistant",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model states the designation is \"LIV\", matching the gold answer; extra detail about the square is harmless."
+}

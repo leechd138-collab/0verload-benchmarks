@@ -1,0 +1,1 @@
+{"question_id": "2133c1b5_abs", "type": "knowledge-update", "correct": true, "abstained": true, "reason": "Abstention question; model correctly answered ABSTAIN, matching gold's decline-to-answer behavior."}

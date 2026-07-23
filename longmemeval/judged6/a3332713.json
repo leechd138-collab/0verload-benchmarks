@@ -1,0 +1,7 @@
+{
+ "question_id": "a3332713",
+ "type": "multi-session",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer states $200 total with correct breakdown, matching gold answer."
+}

@@ -1,0 +1,1 @@
+{"question_id": "information_extraction_1", "type": "information_extraction", "item_scores": [0.5], "llm_judge_score": 0.5, "reason": "Milvus 2.3.1 is mentioned but only as a superseded intermediate; the answer's primary claim is 2.2.0 evaluated / 2.3.6 current, so the rubric element is only partially satisfied."}

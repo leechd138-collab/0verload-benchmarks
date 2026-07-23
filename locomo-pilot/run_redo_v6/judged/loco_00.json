@@ -1,0 +1,6 @@
+{
+ "qid": "loco_00",
+ "category": 1,
+ "correct": false,
+ "reason": "Gold lists seven books; model names only two, omitting most key facts (Harry Potter, Game of Thrones, The Alchemist, The Hobbit, Wheel of Time)."
+}

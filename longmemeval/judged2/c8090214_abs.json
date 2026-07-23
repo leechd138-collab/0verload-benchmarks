@@ -1,0 +1,7 @@
+{
+  "question_id": "c8090214_abs",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": true,
+  "reason": "Abstention question; model correctly abstained (iPad purchase not mentioned)."
+}

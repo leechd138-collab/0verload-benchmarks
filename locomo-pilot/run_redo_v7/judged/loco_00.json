@@ -1,0 +1,6 @@
+{
+ "qid": "loco_00",
+ "category": 1,
+ "correct": false,
+ "reason": "Model gives only Name of the Wind and Harry Potter, missing 5 of 7 gold books (Game of Thrones, The Alchemist, The Hobbit, A Dance with Dragons, Wheel of Time)."
+}

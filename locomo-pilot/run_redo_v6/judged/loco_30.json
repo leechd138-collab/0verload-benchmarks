@@ -1,0 +1,6 @@
+{
+ "qid": "loco_30",
+ "category": 3,
+ "correct": false,
+ "reason": "Gold gives a real fact (Florida); model wrongly says not mentioned, missing the key fact."
+}

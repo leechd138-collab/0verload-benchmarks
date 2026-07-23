@@ -1,0 +1,5 @@
+{
+ "qid": "loco_50",
+ "answer": "Not mentioned in the conversation. (Tim did not organize a charity event; John held a benefit basketball game in Jan 2024, and Tim only praised him for organizing it.)",
+ "basis": "session_28 (7 Jan 2024): John \"I held a benefit basketball game...raise some money for charity\"; Tim \"Great job organizing the event\" \u00e2\u20ac\u201d organizer is John, not Tim; no Tim-organized event surfaced across charity/event/benefit/organize/raise probes."
+}

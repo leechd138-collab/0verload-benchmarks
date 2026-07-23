@@ -1,0 +1,5 @@
+{
+ "question_id": "352ab8bd",
+ "answer": "Approximately 20% average improvement in framerate using the HAMT agent (with a further ~4x improvement when adding the Active Training Modulation system).",
+ "basis": "s010_2023/05/22#3: \"average improvement in framerate of approximately 20% when using the Hardware-Aware Modular Training (HAMT) agent and a further improvement of approximately 4x with the addition of the Active Training Modulation system\""
+}

@@ -1,0 +1,7 @@
+{
+ "question_id": "6c49646a",
+ "type": "multi-session",
+ "correct": false,
+ "abstained": true,
+ "reason": "Not an abstention question; gold expects a computed total of 3,000 miles, but model abstained instead of answering."
+}

@@ -1,0 +1,362 @@
+[
+ {
+  "qid": "loco_00",
+  "category": 1,
+  "correct": false,
+  "reason": "Model gives only Name of the Wind and Harry Potter, missing 5 of 7 gold books (Game of Thrones, The Alchemist, The Hobbit, A Dance with Dragons, Wheel of Time)."
+ },
+ {
+  "qid": "loco_01",
+  "category": 1,
+  "correct": true,
+  "reason": "\"Dog grooming\" contains the gold key fact \"Grooming\"; equivalent meaning."
+ },
+ {
+  "qid": "loco_02",
+  "category": 1,
+  "correct": true,
+  "reason": "Party hats are a type of hat, matching the gold key fact \"hats\"."
+ },
+ {
+  "qid": "loco_03",
+  "category": 1,
+  "correct": false,
+  "reason": "Model covers parks, road trip, and card night but omits the car maintenance shop opening celebration, a gold key fact."
+ },
+ {
+  "qid": "loco_04",
+  "category": 1,
+  "correct": false,
+  "reason": "Captures grilled veggies and grilled chicken/veggie stir-fry but omits poutine, a key gold fact."
+ },
+ {
+  "qid": "loco_05",
+  "category": 1,
+  "correct": false,
+  "reason": "Gold key fact is the place name \"West County\"; model answer only says \"John's old area/neighborhood\" without naming West County."
+ },
+ {
+  "qid": "loco_06",
+  "category": 1,
+  "correct": true,
+  "reason": "Model answer \"Ginger snaps\" matches gold exactly."
+ },
+ {
+  "qid": "loco_07",
+  "category": 1,
+  "correct": false,
+  "reason": "Model lists Toby and Buddy but omits Scout, one of the three gold dog names, so it misses a key fact."
+ },
+ {
+  "qid": "loco_08",
+  "category": 1,
+  "correct": true,
+  "reason": "Model answer \"Rome\" matches gold key fact exactly."
+ },
+ {
+  "qid": "loco_09",
+  "category": 1,
+  "correct": false,
+  "reason": "Gold says two times; model answers \"Once,\" contradicting the key count."
+ },
+ {
+  "qid": "loco_10",
+  "category": 1,
+  "correct": false,
+  "reason": "Gold key fact is \"six months\"; model says \"about 4 months\", contradicting the gold duration."
+ },
+ {
+  "qid": "loco_11",
+  "category": 1,
+  "correct": false,
+  "reason": "Gold lists two shelters (homeless and dog); model gives only the homeless shelter, missing the dog shelter key fact."
+ },
+ {
+  "qid": "loco_12",
+  "category": 2,
+  "correct": true,
+  "reason": "Model answer \"Brazil\" matches the gold key fact exactly."
+ },
+ {
+  "qid": "loco_13",
+  "category": 2,
+  "correct": true,
+  "reason": "\"Last Friday (9 Sep 2022)\" equals the Friday before 14 Sep 2022 \u00e2\u20ac\u201d same date."
+ },
+ {
+  "qid": "loco_14",
+  "category": 2,
+  "correct": true,
+  "reason": "Model answer states 21 August 2023, matching the gold date exactly."
+ },
+ {
+  "qid": "loco_15",
+  "category": 2,
+  "correct": true,
+  "reason": "Model states September 2023, matching the gold key fact exactly."
+ },
+ {
+  "qid": "loco_16",
+  "category": 2,
+  "correct": true,
+  "reason": "Model answer matches gold key fact: Seraphim adopted more recently."
+ },
+ {
+  "qid": "loco_17",
+  "category": 2,
+  "correct": true,
+  "reason": "Model gives 17 August 2023, matching the gold date exactly."
+ },
+ {
+  "qid": "loco_18",
+  "category": 2,
+  "correct": true,
+  "reason": "Model's \"October 2023\" matches the gold key fact (end of October 2023); month/year align."
+ },
+ {
+  "qid": "loco_19",
+  "category": 2,
+  "correct": true,
+  "reason": "Gold key fact is camping; model says \"Camping\" \u00e2\u20ac\u201d matches, missing girlfriend detail is not contradicting."
+ },
+ {
+  "qid": "loco_20",
+  "category": 2,
+  "correct": true,
+  "reason": "Model answer states Woodhaven, matching the gold key fact; extra descriptive detail is fine."
+ },
+ {
+  "qid": "loco_21",
+  "category": 2,
+  "correct": true,
+  "reason": "Model's June 20, 2023 equals gold 20 June, 2023."
+ },
+ {
+  "qid": "loco_22",
+  "category": 2,
+  "correct": true,
+  "reason": "Model states 10 July 2023, matching the gold key date exactly; extra context is fine."
+ },
+ {
+  "qid": "loco_23",
+  "category": 2,
+  "correct": true,
+  "reason": "Model gives \"week before 2 May 2022\", matching the gold date exactly."
+ },
+ {
+  "qid": "loco_24",
+  "category": 3,
+  "correct": false,
+  "reason": "Gold says most likely yes (lonely, only dogs gave joy, actively dating); model answers No, directly contradicting the key fact."
+ },
+ {
+  "qid": "loco_25",
+  "category": 3,
+  "correct": true,
+  "reason": "Model answer identifies filmmaker/movie director, matching the gold key fact \"filmmaker.\""
+ },
+ {
+  "qid": "loco_26",
+  "category": 3,
+  "correct": true,
+  "reason": "Model answer \"A beach\" matches gold key fact \"beach\"."
+ },
+ {
+  "qid": "loco_27",
+  "category": 3,
+  "correct": true,
+  "reason": "Model answer \"UNO\" matches gold answer \"UNO\" exactly."
+ },
+ {
+  "qid": "loco_28",
+  "category": 3,
+  "correct": false,
+  "reason": "Gold key fact is \"Hatha Yoga\" (a yoga type); model gives \"Warrior II,\" a pose, not the yoga style asked for, missing the key fact."
+ },
+ {
+  "qid": "loco_29",
+  "category": 3,
+  "correct": true,
+  "reason": "Model answer names a fitness tracker, matching the gold key fact exactly."
+ },
+ {
+  "qid": "loco_30",
+  "category": 3,
+  "correct": true,
+  "reason": "Model answer \"Florida\" matches gold exactly."
+ },
+ {
+  "qid": "loco_31",
+  "category": 3,
+  "correct": true,
+  "reason": "Model answer \"Canada\" matches gold fact exactly."
+ },
+ {
+  "qid": "loco_32",
+  "category": 3,
+  "correct": false,
+  "reason": "Misses gold's key resolution facts (cooking classes, support from friends like Evan); overlaps only on motivation."
+ },
+ {
+  "qid": "loco_33",
+  "category": 3,
+  "correct": true,
+  "reason": "Model captures the key themes of incremental steps (\"one step at a time\" ~ small consistent changes) and reliance on friendship/support, matching gold's core advice despite omitting the specific hobbies."
+ },
+ {
+  "qid": "loco_34",
+  "category": 3,
+  "correct": true,
+  "reason": "Model's \"Probably not\" matches gold \"Likely no\" \u00e2\u20ac\u201d support was the source of her counseling motivation."
+ },
+ {
+  "qid": "loco_35",
+  "category": 3,
+  "correct": false,
+  "reason": "Gold key fact is obesity (a physical health problem); model answer gives stress/emotional overwhelm, missing the gold fact."
+ },
+ {
+  "qid": "loco_36",
+  "category": 4,
+  "correct": true,
+  "reason": "Model answer contains the gold key fact \"experimenting with different genres\" plus supported extra detail."
+ },
+ {
+  "qid": "loco_37",
+  "category": 4,
+  "correct": true,
+  "reason": "Model captures sustainable initiatives and innovative environmental solutions (renewable energy, clean water), matching the gold key facts."
+ },
+ {
+  "qid": "loco_38",
+  "category": 4,
+  "correct": true,
+  "reason": "Model answer \"a candle\" matches the gold key fact \"candle\"."
+ },
+ {
+  "qid": "loco_39",
+  "category": 4,
+  "correct": true,
+  "reason": "Model answer states career fair at a local school, matching the gold key fact exactly."
+ },
+ {
+  "qid": "loco_40",
+  "category": 4,
+  "correct": true,
+  "reason": "Model states an online blog post about a hard moment in her life, matching the gold key fact."
+ },
+ {
+  "qid": "loco_41",
+  "category": 4,
+  "correct": true,
+  "reason": "Model answer includes the gold key fact of finding a trainer to avoid injuries, with extra correct detail."
+ },
+ {
+  "qid": "loco_42",
+  "category": 4,
+  "correct": true,
+  "reason": "Model states the necklace reminds Calvin why he keeps hustling as a musician, matching the gold key fact."
+ },
+ {
+  "qid": "loco_43",
+  "category": 4,
+  "correct": true,
+  "reason": "\"A signed basketball\" equals gold \"basketball with autographs on it\" \u00e2\u20ac\u201d signed = autographed."
+ },
+ {
+  "qid": "loco_44",
+  "category": 4,
+  "correct": false,
+  "reason": "Gold reason is fascination with how machines work; model gives a different reason (grew up working on cars with dad), missing the key fact."
+ },
+ {
+  "qid": "loco_45",
+  "category": 4,
+  "correct": true,
+  "reason": "Model states \"to catch the eye and make people smile,\" matching the gold key facts exactly."
+ },
+ {
+  "qid": "loco_46",
+  "category": 4,
+  "correct": true,
+  "reason": "Model answer (writing a drama / publishing his own screenplay) matches the gold key facts exactly."
+ },
+ {
+  "qid": "loco_47",
+  "category": 4,
+  "correct": true,
+  "reason": "Model answer \"unique look\" matches gold key fact exactly."
+ },
+ {
+  "qid": "loco_48",
+  "category": 5,
+  "correct": true,
+  "reason": "Model answer states \"Joined a nearby church,\" matching the gold key fact exactly."
+ },
+ {
+  "qid": "loco_49",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold gives a real fact (custom controller decorations); model declines/says not mentioned for Joanna, missing the key fact, so it is wrong under the rules."
+ },
+ {
+  "qid": "loco_50",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold states Tim organized a benefit basketball game; model declines and attributes it to John, missing the key fact."
+ },
+ {
+  "qid": "loco_51",
+  "category": 5,
+  "correct": true,
+  "reason": "Model answer \"The Eisenhower Matrix\" matches the gold exactly."
+ },
+ {
+  "qid": "loco_52",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold key fact is Caroline being grateful/thankful for her own family after the accident; model instead describes sympathy over Melanie's son's accident, missing the key fact."
+ },
+ {
+  "qid": "loco_53",
+  "category": 5,
+  "correct": true,
+  "reason": "Model answer \"a knee injury\" matches gold key fact \"knee injury\"."
+ },
+ {
+  "qid": "loco_54",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold key fact is the name \"Ned\"; the model answer declines (\"Not mentioned\"), failing to state the required name, so it is wrong."
+ },
+ {
+  "qid": "loco_55",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold states a substantive fact (considering adopting a rescue dog); model wrongly says not mentioned."
+ },
+ {
+  "qid": "loco_56",
+  "category": 5,
+  "correct": true,
+  "reason": "Model states a rainbow sidewalk, matching the gold key fact; Pride Month detail is extra correct info."
+ },
+ {
+  "qid": "loco_57",
+  "category": 5,
+  "correct": true,
+  "reason": "Model states \"motivational quotes and strategies,\" matching the gold key fact exactly, with acceptable extra detail."
+ },
+ {
+  "qid": "loco_58",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold states Melanie plans to research adoption agencies; model wrongly says not mentioned and attributes adoption to Caroline, missing the key fact."
+ },
+ {
+  "qid": "loco_59",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold key fact is \"necklace\"; model answered \"not mentioned,\" failing to state the gift."
+ }
+]

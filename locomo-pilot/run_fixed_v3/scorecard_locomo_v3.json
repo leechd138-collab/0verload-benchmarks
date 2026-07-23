@@ -1,0 +1,362 @@
+[
+ {
+  "qid": "loco_00",
+  "category": 1,
+  "correct": false,
+  "reason": "Missing Game of Thrones, The Hobbit, A Dance with Dragons, and Wheel of Time from gold list"
+ },
+ {
+  "qid": "loco_01",
+  "category": 1,
+  "correct": true,
+  "reason": "Grooming matches gold"
+ },
+ {
+  "qid": "loco_02",
+  "category": 1,
+  "correct": true,
+  "reason": "Party hats matches gold (hats)"
+ },
+ {
+  "qid": "loco_03",
+  "category": 1,
+  "correct": true,
+  "reason": "Covers park visits, countryside road trip, card night, and celebration with friends"
+ },
+ {
+  "qid": "loco_04",
+  "category": 1,
+  "correct": false,
+  "reason": "Missing poutine from gold list (grilled veg and stir-fry covered)"
+ },
+ {
+  "qid": "loco_05",
+  "category": 1,
+  "correct": false,
+  "reason": "Says only Johns old area; does not identify West County"
+ },
+ {
+  "qid": "loco_06",
+  "category": 1,
+  "correct": true,
+  "reason": "Ginger snaps matches gold"
+ },
+ {
+  "qid": "loco_07",
+  "category": 1,
+  "correct": false,
+  "reason": "Missing Scout; only Toby and Buddy named"
+ },
+ {
+  "qid": "loco_08",
+  "category": 1,
+  "correct": true,
+  "reason": "Rome matches gold"
+ },
+ {
+  "qid": "loco_09",
+  "category": 1,
+  "correct": true,
+  "reason": "Twice matches gold two times"
+ },
+ {
+  "qid": "loco_10",
+  "category": 1,
+  "correct": false,
+  "reason": "Says about 5 months; gold is six months"
+ },
+ {
+  "qid": "loco_11",
+  "category": 1,
+  "correct": true,
+  "reason": "Homeless shelter and dog shelter match gold"
+ },
+ {
+  "qid": "loco_12",
+  "category": 2,
+  "correct": true,
+  "reason": "Brazil matches gold"
+ },
+ {
+  "qid": "loco_13",
+  "category": 2,
+  "correct": true,
+  "reason": "9 Sep 2022 = the Friday before 14 September 2022"
+ },
+ {
+  "qid": "loco_14",
+  "category": 2,
+  "correct": true,
+  "reason": "21 August 2023 matches gold"
+ },
+ {
+  "qid": "loco_15",
+  "category": 2,
+  "correct": true,
+  "reason": "September 2023 matches gold"
+ },
+ {
+  "qid": "loco_16",
+  "category": 2,
+  "correct": true,
+  "reason": "Seraphim matches gold"
+ },
+ {
+  "qid": "loco_17",
+  "category": 2,
+  "correct": true,
+  "reason": "17 August 2023 matches gold"
+ },
+ {
+  "qid": "loco_18",
+  "category": 2,
+  "correct": true,
+  "reason": "October 2023 matches gold end of October 2023"
+ },
+ {
+  "qid": "loco_19",
+  "category": 2,
+  "correct": true,
+  "reason": "Camping with girlfriend matches gold"
+ },
+ {
+  "qid": "loco_20",
+  "category": 2,
+  "correct": true,
+  "reason": "Woodhaven matches gold"
+ },
+ {
+  "qid": "loco_21",
+  "category": 2,
+  "correct": true,
+  "reason": "20 June 2023 matches gold"
+ },
+ {
+  "qid": "loco_22",
+  "category": 2,
+  "correct": true,
+  "reason": "10 July 2023 matches gold"
+ },
+ {
+  "qid": "loco_23",
+  "category": 2,
+  "correct": true,
+  "reason": "Week before 2 May 2022 matches gold"
+ },
+ {
+  "qid": "loco_24",
+  "category": 3,
+  "correct": false,
+  "reason": "Answers No; gold says most likely yes he was lonely"
+ },
+ {
+  "qid": "loco_25",
+  "category": 3,
+  "correct": true,
+  "reason": "Filmmaker/film director matches gold"
+ },
+ {
+  "qid": "loco_26",
+  "category": 3,
+  "correct": true,
+  "reason": "Beach matches gold"
+ },
+ {
+  "qid": "loco_27",
+  "category": 3,
+  "correct": true,
+  "reason": "UNO matches gold"
+ },
+ {
+  "qid": "loco_28",
+  "category": 3,
+  "correct": false,
+  "reason": "Says power yoga; gold is Hatha Yoga"
+ },
+ {
+  "qid": "loco_29",
+  "category": 3,
+  "correct": true,
+  "reason": "Fitness tracker matches gold"
+ },
+ {
+  "qid": "loco_30",
+  "category": 3,
+  "correct": true,
+  "reason": "Gold Florida; answer says Florida (Tampa)."
+ },
+ {
+  "qid": "loco_31",
+  "category": 3,
+  "correct": true,
+  "reason": "Gold Canada; answer says Canada (Jasper)."
+ },
+ {
+  "qid": "loco_32",
+  "category": 3,
+  "correct": true,
+  "reason": "Covers motivation and dietary challenges plus support from Evan and structured programs; matches gold's meaning."
+ },
+ {
+  "qid": "loco_33",
+  "category": 3,
+  "correct": true,
+  "reason": "Small consistent changes, enjoyable activities, friendship/support - matches gold advice themes."
+ },
+ {
+  "qid": "loco_34",
+  "category": 3,
+  "correct": true,
+  "reason": "Gold 'Likely no'; answer 'Probably not' with correct rationale."
+ },
+ {
+  "qid": "loco_35",
+  "category": 3,
+  "correct": true,
+  "reason": "Gold obesity; answer says overweight/out of shape - equivalent."
+ },
+ {
+  "qid": "loco_36",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold 'experimenting with different genres'; answer matches exactly."
+ },
+ {
+  "qid": "loco_37",
+  "category": 4,
+  "correct": true,
+  "reason": "Sustainable/environmental projects (renewable energy, clean water) matches gold."
+ },
+ {
+  "qid": "loco_38",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold candle; answer candle."
+ },
+ {
+  "qid": "loco_39",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold career fair at a local school; answer matches."
+ },
+ {
+  "qid": "loco_40",
+  "category": 4,
+  "correct": true,
+  "reason": "Blog post about a hard moment in her life; matches gold."
+ },
+ {
+  "qid": "loco_41",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold 'find a trainer'; answer includes find a trainer."
+ },
+ {
+  "qid": "loco_42",
+  "category": 4,
+  "correct": true,
+  "reason": "Why he keeps hustling as a musician; matches gold."
+ },
+ {
+  "qid": "loco_43",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold basketball with autographs; answer 'signed ball' - equivalent."
+ },
+ {
+  "qid": "loco_44",
+  "category": 4,
+  "correct": false,
+  "reason": "Gold: fascinated with how machines work; answer gives 'grew up working on cars with dad' - misses the gold key fact."
+ },
+ {
+  "qid": "loco_45",
+  "category": 4,
+  "correct": true,
+  "reason": "Catch the eye and make people smile; matches gold."
+ },
+ {
+  "qid": "loco_46",
+  "category": 4,
+  "correct": true,
+  "reason": "Drama screenplay; matches gold."
+ },
+ {
+  "qid": "loco_47",
+  "category": 4,
+  "correct": true,
+  "reason": "Unique look; matches gold."
+ },
+ {
+  "qid": "loco_48",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold has a real fact (joined a nearby church); answer declines as not mentioned/attributes to Maria, contradicting gold."
+ },
+ {
+  "qid": "loco_49",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold has a real fact (custom controller decorations); answer declines and attributes to Nate, contradicting gold."
+ },
+ {
+  "qid": "loco_50",
+  "category": 5,
+  "correct": true,
+  "reason": "Benefit basketball game; matches gold."
+ },
+ {
+  "qid": "loco_51",
+  "category": 5,
+  "correct": true,
+  "reason": "Eisenhower Matrix; matches gold."
+ },
+ {
+  "qid": "loco_52",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold: grateful and thankful for her family; answer says scared/relieved - misses the key fact."
+ },
+ {
+  "qid": "loco_53",
+  "category": 5,
+  "correct": true,
+  "reason": "Knee injury; matches gold."
+ },
+ {
+  "qid": "loco_54",
+  "category": 5,
+  "correct": true,
+  "reason": "Ned; matches gold."
+ },
+ {
+  "qid": "loco_55",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold: considering adopting a rescue dog; answer says cherishing photos/memories - misses the key fact."
+ },
+ {
+  "qid": "loco_56",
+  "category": 5,
+  "correct": true,
+  "reason": "Rainbow sidewalk; matches gold."
+ },
+ {
+  "qid": "loco_57",
+  "category": 5,
+  "correct": true,
+  "reason": "Motivational quotes and strategies; matches gold."
+ },
+ {
+  "qid": "loco_58",
+  "category": 5,
+  "correct": true,
+  "reason": "Researching adoption agencies; matches gold."
+ },
+ {
+  "qid": "loco_59",
+  "category": 5,
+  "correct": true,
+  "reason": "Necklace; matches gold."
+ }
+]

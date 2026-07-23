@@ -1,0 +1,6 @@
+{
+ "qid": "loco_05",
+ "category": 1,
+ "correct": false,
+ "reason": "Gold key fact is \"West County\"; model answers \"John's old area\" without identifying it as West County, missing the required place name."
+}

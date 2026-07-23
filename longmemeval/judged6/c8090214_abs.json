@@ -1,0 +1,7 @@
+{
+ "question_id": "c8090214_abs",
+ "type": "temporal-reasoning",
+ "correct": true,
+ "abstained": true,
+ "reason": "Gold answer requires declining since iPad purchase was never mentioned; model correctly abstained."
+}

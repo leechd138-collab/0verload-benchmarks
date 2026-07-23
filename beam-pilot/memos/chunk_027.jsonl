@@ -1,0 +1,158 @@
+{"t":"auth-tokens","p":"note","c":"[None|user] Asked for the best practice for storing and managing refresh tokens securely."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends storing refresh tokens in a secure database with proper access controls."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends encrypting refresh tokens before storing them in the database."}
+{"t":"auth-tokens","p":"constraint","c":"[None|assistant] Recommends ensuring only authorized services can access refresh tokens."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends using short-lived access tokens, e.g. 15 minutes to 1 hour, to minimize exposure if compromised."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends implementing a mechanism to regularly refresh access tokens using refresh tokens."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends storing refresh tokens in HTTP-only cookies to prevent JavaScript access and reduce XSS risk."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends using the secure flag so cookies are only sent over HTTPS."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends generating refresh tokens with strong randomness to prevent guessing attacks, e.g. using UUIDs."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends maintaining a blacklist of revoked tokens to prevent unauthorized access."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends setting an expiry time for refresh tokens and automatically revoking them on expiry or logout."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends implementing rate limiting and throttling on the refresh token endpoint to prevent brute-force attacks."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends maintaining audit logs of token issuance and revocation and monitoring access patterns for suspicious activity."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Node.js example using jsonwebtoken and bcrypt: generateTokens creates an access token (expiresIn '1h') and refresh token (expiresIn '7d'), login stores the refresh token in a RefreshToken model and sets it in an HTTP-only cookie with maxAge 7 days, refreshTokenHandler verifies and rotates the token, and logout deletes it from the database."}
+{"t":"auth-tokens","p":"procedure","c":"[None|user] Implementing a password reset feature with an email verification link that expires in 20 minutes."}
+{"t":"auth-tokens","p":"state","c":"[None|user] Extended the JWT token expiry to 3 hours for better user session continuity."}
+{"t":"auth-tokens","p":"example","c":"[None|user] Python code using generate_password_reset_token/verify_password_reset_token with jwt.encode/jwt.decode, hardcoded 'secret_key', HS256 algorithm, and a 20-minute expiry via timedelta."}
+{"t":"auth-tokens","p":"note","c":"[None|user] Asked for a review of the password reset token code, especially regarding token expiry and verification."}
+{"t":"auth-tokens","p":"constraint","c":"[None|assistant] Recommends avoiding hardcoded secrets like the JWT secret key and using environment variables instead."}
+{"t":"auth-tokens","p":"note","c":"[None|assistant] States that a 20-minute token expiry is reasonable for a password reset link, and the token should be invalidated after use."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends improving error handling for more informative feedback and adding logging to track token generation and verification attempts."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends storing the token in a database and validating against it to prevent replay attacks."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Improved Python implementation loads SECRET_KEY via os.getenv('JWT_SECRET_KEY', 'default_secret_key'), with logging and separate handling of jwt.ExpiredSignatureError and jwt.InvalidTokenError."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Flask-SQLAlchemy PasswordResetToken model example validates tokens against db_token.created_at plus a 20-minute window to prevent replay attacks."}
+{"t":"auth-tokens","p":"note","c":"[None|assistant] Summary: recommends always using environment variables for sensitive info and validating tokens against a database to prevent replay attacks."}
+{"t":"auth-tokens","p":"note","c":"[None|user] Asked whether to set up a cron job to clean up expired tokens from the database."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends setting up a cron job to clean up expired tokens from the database as good practice."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Flask/SQLAlchemy cleanup script deletes PasswordResetToken rows where created_at is older than a 20-minute cutoff_time."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Instructs to run 'chmod +x cleanup_expired_tokens.py' to make the script executable, then 'crontab -e' to edit the crontab."}
+{"t":"auth-tokens","p":"reference","c":"[None|assistant] Cron entry '0 * * * * /usr/bin/python3 /path/to/cleanup_expired_tokens.py >> /path/to/logfile.log 2>&1' runs the cleanup script every hour, redirecting output to a log file."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends adding error handling to the cleanup script and testing it manually before scheduling it with cron."}
+{"t":"auth-tokens","p":"constraint","c":"[None|user] Instructed the assistant to always include token expiry durations when asked about authentication token management."}
+{"t":"auth-tokens","p":"note","c":"[None|assistant] Acknowledged the instruction to always include token expiry durations in future authentication token management responses."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Updated implementation introduces a TOKEN_EXPIRY_DURATION = timedelta(minutes=20) constant used by both generate_password_reset_token and verify_password_reset_token."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Updated cleanup script reuses the same TOKEN_EXPIRY_DURATION = timedelta(minutes=20) constant to compute cutoff_time."}
+{"t":"auth-tokens","p":"note","c":"[None|assistant] The cron job continues to run the cleanup script hourly to remove tokens expired more than 20 minutes ago."}
+{"t":"auth-tokens","p":"history","c":"[None|user] States they have never implemented a JWT-based authentication microservice with login and logout endpoints before and wants to learn how."}
+{"t":"auth-tokens","p":"decision","c":"[None|user] Wants to use the RS256 algorithm for the JWT authentication microservice."}
+{"t":"auth-tokens","p":"example","c":"[None|user] Starting code used timedelta(hours=2) for token expiry with hardcoded 'private_key'/'public_key' placeholder strings for RS256 signing."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends generating RSA keys via OpenSSL: 'openssl genpkey -algorithm RSA -out private_key.pem' then 'openssl rsa -pubout -in private_key.pem -out public_key.pem'."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] RS256 token generate_auth_token/verify_auth_token functions read private_key.pem and public_key.pem from disk, using TOKEN_EXPIRY_DURATION = timedelta(hours=2)."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Flask login/logout endpoints use User and Token SQLAlchemy models; /login issues a token via generate_auth_token and stores it in the Token table, /logout deletes the token matching the Authorization header."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends storing RSA key file paths in environment variables PRIVATE_KEY_PATH and PUBLIC_KEY_PATH, defaulting to 'private_key.pem'/'public_key.pem'."}
+{"t":"auth-tokens","p":"design","c":"[None|assistant] Recommends optionally storing tokens in a database Token model to manage active sessions."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] clean_up_expired_tokens function reuses TOKEN_EXPIRY_DURATION = timedelta(hours=2) to delete expired Token rows, scheduled via the same hourly cron entry."}
+{"t":"auth-tokens","p":"note","c":"[None|assistant] Summary: the RS256 implementation uses environment variables for key storage, database-backed session management, and cron-based cleanup of expired tokens."}
+{"t":"multi-turn-handling","p":"state","c":"[May-12-2024|user] 2% of 120 total integration tests for the chatbot API and authentication service are failing."}
+{"t":"auth-tokens","p":"warning","c":"[May-12-2024|user] Failing integration tests return a 401 Unauthorized error response."}
+{"t":"auth-tokens","p":"note","c":"[May-12-2024|user] Suspects the issue is with JWT tokens being passed in Axios requests from the React frontend."}
+{"t":"auth-tokens","p":"history","c":"[May-12-2024|user] Already tried adjusting the token expiry and refresh times, but the 401 problem persisted."}
+{"t":"auth-tokens","p":"note","c":"[None|assistant] Potential cause: the token may still expire before a request completes despite adjusted expiry, due to timing issues."}
+{"t":"auth-tokens","p":"note","c":"[None|assistant] Potential cause: issues with how the token refresh mechanism is implemented."}
+{"t":"auth-tokens","p":"note","c":"[None|assistant] Potential cause: Axios interceptors handling token refresh may not be functioning as expected."}
+{"t":"auth-tokens","p":"note","c":"[None|assistant] Potential cause: problems with server-side session management, or network delays causing the token to expire before the request is sent."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Debugging step: verify JWT tokens in Axios requests are valid, unexpired, and contain required claims like sub and exp."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Debugging step: review Axios interceptors responsible for refreshing tokens and add logging to track when and why they trigger."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Debugging step: review the token refresh logic for robustness against edge cases like network errors, and enable detailed server-side logging."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Debugging step: test with mock data simulating token expiry just before a request, and verify consistency between frontend and backend token handling."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Axios response interceptor example catches 401 responses, calls refreshToken() from './authService', and retries the original request with the new access token."}
+{"t":"auth-tokens","p":"note","c":"[None|user] Wants to implement retry logic for Axios requests when authentication API calls fail due to expired tokens or other errors."}
+{"t":"auth-tokens","p":"note","c":"[None|user] Is deciding between using the Axios Retry library or a custom solution using setTimeout."}
+{"t":"auth-tokens","p":"example","c":"[None|user] Current Axios instance is configured with baseURL 'https://example.com/api' and a static Bearer token in the Authorization header."}
+{"t":"auth-tokens","p":"note","c":"[None|user] Wants the retry mechanism to retry a failed request up to 3 times."}
+{"t":"auth-tokens","p":"decision","c":"[None|assistant] Recommends a custom retryRequest(config, maxRetries=3) function using a closure to track attempts, rather than a library."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] retryRequest function retries the Axios request specifically on 401 Unauthorized responses up to maxRetries (default 3), rethrowing other errors or after the retry limit is reached."}
+{"t":"latency-optimization","p":"state","c":"[None|user] Chatbot API average response time is around 280ms after integrating the authentication service."}
+{"t":"latency-optimization","p":"state","c":"[None|user] Response time can spike to 500ms or more during peak usage hours."}
+{"t":"latency-optimization","p":"history","c":"[None|user] Already tried optimizing database queries and implementing caching, but the response-time issue persists."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends using EXPLAIN plans to understand execution plans and identify slow database queries, and ensuring indexes exist on frequently queried columns."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends using caching such as Redis to reduce database hits and monitoring the cache hit rate."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends measuring authentication service call latency, since a slow auth service significantly impacts overall response time."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends ensuring the authentication service handles concurrent requests efficiently and scaling it if needed."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends checking network latency between the chatbot API and authentication service using ping or traceroute."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends profiling code with tools like Node.js profilers or Chrome DevTools, and using async/await properly to avoid blocking calls."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends adding indexes, rewriting slow queries, and batching database operations to reduce round trips."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends optimizing the authentication service's own queries, using parallel processing, and caching authentication tokens in Redis to reduce calls to the auth service."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends running the authentication service locally to minimize network latency where possible, and using load balancers to distribute traffic."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends minimizing external dependencies and using efficient, non-blocking I/O and error handling."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends monitoring with tools like Prometheus, Grafana, or New Relic, load testing with JMeter or LoadRunner, and centralized logging via ELK stack or Splunk."}
+{"t":"latency-optimization","p":"example","c":"[None|assistant] SQL example creates an index idx_user_id on user_sessions(user_id) and an optimized query filtering by user_id and last_active within the last 10 minutes."}
+{"t":"latency-optimization","p":"example","c":"[None|assistant] Redis caching example getUserSession(userId) caches session data for 10 minutes (600 seconds) via client.setex."}
+{"t":"latency-optimization","p":"example","c":"[None|assistant] authenticateUser function example posts a token to 'http://auth-service/authenticate' via axios to validate authentication."}
+{"t":"auth-tokens","p":"note","c":"[None|user] Wants to implement secure token storage on the React frontend using HttpOnly cookies."}
+{"t":"auth-tokens","p":"note","c":"[None|user] Is deciding between the React Cookie library or a custom cookie-management solution."}
+{"t":"auth-tokens","p":"warning","c":"[None|user] Current implementation stores the token via localStorage.getItem('token') rather than an HttpOnly cookie."}
+{"t":"auth-tokens","p":"decision","c":"[None|assistant] Recommends using the js-cookie library for cookie management on the frontend."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Instructs to run 'npm install js-cookie' to install the library."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Updated TokenStorage React component uses js-cookie's Cookies.get('token')/Cookies.set('token', newToken, {expires:1, secure:true, sameSite:'strict'}) and calls '/api/refresh-token' with credentials:'include'."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Express backend example using cookie-parser sets an httpOnly, secure, sameSite:'strict' cookie with maxAge of 1 minute (60000 ms) on POST /api/refresh-token."}
+{"t":"auth-tokens","p":"note","c":"[None|assistant] Using HttpOnly cookies with js-cookie and proper backend configuration helps prevent XSS attacks on stored tokens."}
+{"t":"auth-tokens","p":"state","c":"[None|user] Authentication service currently has JWT access token expiry set to 2 hours and refresh token expiry set to 7 days."}
+{"t":"auth-tokens","p":"note","c":"[None|user] Asked whether these expiry values are optimal and how to handle token refresh/expiry securely."}
+{"t":"auth-tokens","p":"reference","c":"[None|assistant] Recommended default access token expiry is 15 minutes to 1 hour; recommended default refresh token expiry is 7 to 30 days."}
+{"t":"auth-tokens","p":"decision","c":"[None|assistant] Recommends reducing the user's access token expiry from 2 hours to 1 hour for enhanced security, while keeping the 7-day refresh token expiry."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends implementing automatic access token refresh before expiry via a background task or timer, checked periodically."}
+{"t":"auth-tokens","p":"procedure","c":"[None|assistant] Recommends storing the refresh token in HttpOnly, Secure cookies, rate limiting the refresh endpoint, and implementing a server-side revocation mechanism."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] React TokenStorage component checks token expiry every 30 seconds via setInterval, refreshing when Date.now() reaches tokenExpiry set 1 hour ahead."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Express /api/login issues accessToken (expiresIn '1h', cookie maxAge 3600000 ms) and refreshToken (expiresIn '7d', cookie maxAge 604800000 ms), and /api/refresh-token verifies the refresh_token cookie and reissues a new 1-hour access token."}
+{"t":"auth-tokens","p":"note","c":"[None|user] Wants to implement role-based access control (RBAC) for the chatbot API using JWT tokens."}
+{"t":"auth-tokens","p":"note","c":"[None|user] Is deciding between a React RBAC library or a custom authorization solution."}
+{"t":"auth-tokens","p":"design","c":"[None|assistant] Recommends including the user's roles in the JWT payload when generating the token, and verifying roles on the backend via middleware."}
+{"t":"auth-tokens","p":"design","c":"[None|assistant] Recommends protecting frontend routes/components based on the user's roles."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Express /api/authenticate example signs a JWT with payload {userId, roles: ['admin','user']} (expiresIn '1h') for a simulated user, setting an httpOnly/secure/sameSite:'strict' cookie."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] checkRole(requiredRoles) Express middleware verifies the JWT and returns 403 Forbidden if the user's roles don't include a required role; protects routes /api/admin and /api/user."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] React authenticate() function posts to '/api/authenticate' and stores the token via document.cookie with secure=true and SameSite=Strict."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] useAuth hook decodes the JWT from the cookie using jwt-decode, and a ProtectedRoute component renders 'Forbidden' when the user lacks a required role."}
+{"t":"auth-tokens","p":"warning","c":"[None|assistant] The frontend authenticate() example sets the token via document.cookie in JavaScript, which is not actually HttpOnly despite the stated security goal."}
+{"t":"latency-optimization","p":"state","c":"[None|user] Chatbot API is stable at 270ms response time under 150 concurrent authenticated users."}
+{"t":"react-chat-ui","p":"reference","c":"[None|user] Using React Query v4.29 for data fetching and caching in the chat UI."}
+{"t":"multi-turn-handling","p":"note","c":"[None|user] Concerned that the context window size of 20 messages per session might be impacting performance."}
+{"t":"react-chat-ui","p":"example","c":"[None|user] Current useMessages hook uses React Query's useQuery('messages', fetchMessages) to fetch '/api/messages'."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Recommends limiting the number of messages fetched/stored in cache to reduce memory usage and improve performance."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Recommends implementing pagination or infinite scrolling to fetch messages incrementally instead of all at once."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Recommends using React Query's useInfiniteQuery for paginated message fetching, with staleTime and cacheTime options to control refetch frequency and cache retention."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Express /api/messages endpoint supports page and pageSize query params, default pageSize 20, and returns a sliced messages array."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] useMessages hook uses useInfiniteQuery with getNextPageParam, staleTime of 5 minutes (300000 ms), and cacheTime of 1 hour (3600000 ms)."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] An IntersectionObserver watches a #sentinel div to trigger fetchNextPage when visible, implementing infinite scroll."}
+{"t":"latency-optimization","p":"state","c":"[None|user] Chatbot API response time is currently averaging 280ms."}
+{"t":"react-chat-ui","p":"decision","c":"[None|user] Implemented React Suspense and React.lazy to code-split the Login and PasswordReset components."}
+{"t":"react-chat-ui","p":"example","c":"[None|user] App component uses React.lazy to import Login and PasswordReset, wrapped in Suspense with fallback={<div>Loading...</div>}."}
+{"t":"react-chat-ui","p":"note","c":"[None|assistant] Confirms React.lazy and Suspense is a good approach for improving initial load time by deferring component loading."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Recommends using useMemo and useCallback to memoize expensive computations/functions and avoid unnecessary re-renders."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends minimizing and batching network requests, and using HTTP/2 or HTTP/3 to reduce latency via multiplexing."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] Optimized App component extracts a separate LoadingFallback component for the Suspense fallback."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Recommends caching frequently accessed data with Redis, database optimization via indexes and connection pooling, rate limiting, and load balancing."}
+{"t":"latency-optimization","p":"example","c":"[None|assistant] Express plus Redis checkCache/setCache middleware example caches /api/messages responses for 60 seconds via client.set with EX, 60."}
+{"t":"auth-tokens","p":"note","c":"[None|user] Again asked about secure token storage on the frontend using HttpOnly cookies and how to handle refresh/expiry."}
+{"t":"auth-tokens","p":"example","c":"[None|user] Current useToken hook calls refreshToken() via axios.post('/api/token/refresh') on mount to set token state."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Express /api/login validates hardcoded test credentials ('testuser'/'password'), issuing an accessToken (secretKey, expiresIn '1h') and refreshToken (refreshSecretKey, expiresIn '7d') as httpOnly/secure/sameSite:'strict' cookies."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] /api/token/refresh endpoint verifies the refresh_token cookie with jwt.verify and refreshSecretKey, then issues a new httpOnly access token cookie."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] React Axios instance is configured with baseURL 'http://localhost:3000/api' and withCredentials:true so HttpOnly cookies are sent with requests."}
+{"t":"auth-tokens","p":"example","c":"[None|assistant] Axios response interceptor catches 401 errors, calls refreshToken(), updates the default Authorization header, and retries the original failed request."}
+{"t":"react-chat-ui","p":"warning","c":"[None|user] Experiencing caching and data consistency issues while using React Query v4.29 in the chat UI."}
+{"t":"react-chat-ui","p":"example","c":"[None|user] Resent the same useMessages hook using useQuery('messages', fetchMessages) as reference for the data-consistency issue."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Recommends configuring staleTime and cacheTime, and using refetchOnWindowFocus and refetchInterval to control React Query refetch behavior."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Recommends using the onSuccess callback and queryClient.setQueryData to update the query cache after successful fetches or manually when needed."}
+{"t":"react-chat-ui","p":"example","c":"[None|assistant] useMessages hook configured with staleTime 5 minutes, cacheTime 1 hour, refetchOnWindowFocus:false, refetchInterval 5 minutes, an onSuccess callback, and a window focus event listener that manually calls refetch()."}
+{"t":"multi-turn-handling","p":"decision","c":"[None|user] Wants to implement multi-turn conversation support with a context window size of 20 messages per session."}
+{"t":"multi-turn-handling","p":"example","c":"[None|user] Current useConversationContext hook fetches context from '/api/context' in a useEffect."}
+{"t":"multi-turn-handling","p":"design","c":"[None|assistant] Recommends managing conversation context state to keep track of only the last 20 messages, capping the window."}
+{"t":"multi-turn-handling","p":"design","c":"[None|assistant] Recommends appending new messages to the context and sending the updated context to the chatbot API on each interaction."}
+{"t":"multi-turn-handling","p":"example","c":"[None|assistant] Express backend maintains an in-memory context array; GET /api/context returns it, and POST /api/context pushes a new message and shifts the oldest one once length exceeds 20."}
+{"t":"multi-turn-handling","p":"example","c":"[None|assistant] useConversationContext hook's addMessageToContext posts new messages to '/api/context' and updates context state from the response."}
+{"t":"multi-turn-handling","p":"example","c":"[None|assistant] ChatUI React component renders the conversation context list and a form to submit new messages via addMessageToContext."}
+{"t":"react-chat-ui","p":"warning","c":"[None|user] Again reported caching and data-consistency issues in the chat UI, this time referring generally to React Query without a specific version."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Recommends the same staleTime/cacheTime/refetchOnWindowFocus/refetchInterval configuration again to address the recurring data-consistency issue."}
+{"t":"react-chat-ui","p":"procedure","c":"[None|assistant] Recommends handling errors gracefully with user feedback, and using setQueryData for manual cache updates outside the onSuccess callback."}
+{"t":"websocket-layer","p":"design","c":"[None|user] Implementing a WebSocket connection for real-time communication in the chat application."}
+{"t":"websocket-layer","p":"reference","c":"[None|user] Has been reading the WebSocket RFC 6455 specification."}
+{"t":"websocket-layer","p":"note","c":"[None|user] Unsure how to properly handle WebSocket disconnections."}
+{"t":"websocket-layer","p":"example","c":"[None|user] Current WebSocket server uses the 'ws' library on port 8080 with basic connection/message/close/error handlers."}
+{"t":"websocket-layer","p":"design","c":"[None|assistant] Recommends implementing graceful automatic reconnection when the WebSocket connection is lost."}
+{"t":"websocket-layer","p":"design","c":"[None|assistant] Recommends implementing a heartbeat mechanism to detect and recover from silent disconnections."}
+{"t":"websocket-layer","p":"design","c":"[None|assistant] Recommends an exponential backoff strategy for reconnection attempts to avoid overwhelming the server."}
+{"t":"websocket-layer","p":"design","c":"[None|assistant] Recommends properly handling the close event to clean up resources and inform the client."}
+{"t":"websocket-layer","p":"example","c":"[None|assistant] Server-side heartbeat implementation uses heartbeatInterval=30000ms (30s) and heartbeatTimeout=10000ms (10s), sending ws.ping and closing the connection if no pong arrives within the timeout."}
+{"t":"websocket-layer","p":"note","c":"[None|assistant] The error handler logs the error and closes the connection; the close handler clears the heartbeat timer."}
+{"t":"websocket-layer","p":"example","c":"[None|assistant] Client-side connectWebSocket function connects to 'ws://localhost:8080' and reconnects after a 5000ms (5s) delay via setTimeout when the close code is not 1000 (abnormal closure)."}

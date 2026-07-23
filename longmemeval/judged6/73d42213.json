@@ -1,0 +1,7 @@
+{
+ "question_id": "73d42213",
+ "type": "multi-session",
+ "correct": false,
+ "abstained": true,
+ "reason": "This is not an abstention question; gold expects \"9:00 AM\" but model abstained, so it is scored WRONG."
+}

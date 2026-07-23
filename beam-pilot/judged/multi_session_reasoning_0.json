@@ -1,0 +1,1 @@
+{"question_id": "multi_session_reasoning_0", "type": "multi_session_reasoning", "item_scores": [1.0, 0.5, 0.5, 1.0], "llm_judge_score": 0.75, "reason": "Covers franc reuse and a queue-with-backoff for DeepL rate limits fully; mentions Postgres indexes but not foreign keys, and cache-aside checking but not the specific 85% hit-rate target."}

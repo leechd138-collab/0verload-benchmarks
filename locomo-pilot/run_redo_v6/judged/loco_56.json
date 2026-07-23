@@ -1,0 +1,6 @@
+{
+ "qid": "loco_56",
+ "category": 5,
+ "correct": true,
+ "reason": "Model answer contains the gold key fact \"rainbow sidewalk\" with acceptable extra detail."
+}

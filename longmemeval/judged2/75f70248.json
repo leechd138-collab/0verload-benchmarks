@@ -1,0 +1,7 @@
+{
+  "question_id": "75f70248",
+  "type": "single-session-preference",
+  "correct": false,
+  "abstained": false,
+  "reason": "Model captures cat/shedding angle but omits the key fact about the recent deep clean stirring up dust, which gold requires."
+}

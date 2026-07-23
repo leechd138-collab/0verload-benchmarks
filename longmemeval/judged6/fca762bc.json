@@ -1,0 +1,7 @@
+{
+ "question_id": "fca762bc",
+ "type": "single-session-assistant",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer \"Memrise\" exactly matches gold answer \"Memrise\"."
+}

@@ -1,0 +1,135 @@
+[
+ {
+  "qid": "c4ea545c",
+  "type": "knowledge-update",
+  "gold": "Yes",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_0",
+  "is_abs": false
+ },
+ {
+  "qid": "3ba21379",
+  "type": "knowledge-update",
+  "gold": "Ford F-150 pickup truck",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_0",
+  "is_abs": false
+ },
+ {
+  "qid": "6aeb4375",
+  "type": "knowledge-update",
+  "gold": "four",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_0",
+  "is_abs": false
+ },
+ {
+  "qid": "d905b33f",
+  "type": "multi-session",
+  "gold": "20%",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_0",
+  "is_abs": false
+ },
+ {
+  "qid": "73d42213",
+  "type": "multi-session",
+  "gold": "9:00 AM",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_1",
+  "is_abs": false
+ },
+ {
+  "qid": "6c49646a",
+  "type": "multi-session",
+  "gold": "3,000 miles",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_1",
+  "is_abs": false
+ },
+ {
+  "qid": "a9f6b44c",
+  "type": "multi-session",
+  "gold": 2,
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_1",
+  "is_abs": false
+ },
+ {
+  "qid": "4baee567",
+  "type": "single-session-assistant",
+  "gold": "The Chiefs played the Jaguars 12 times at Arrowhead Stadium.",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_2",
+  "is_abs": false
+ },
+ {
+  "qid": "57f827a0",
+  "type": "single-session-preference",
+  "gold": "The user would prefer responses that take into account their existing plans to replace the bedroom dresser and their interest in mid-century modern style, suggesting furniture layouts that accommodate the new dresser and incorporate elements of this design aesthetic. They might not prefer general furniture arrangement tips or suggestions that do not consider their specific design preferences.",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_2",
+  "is_abs": false
+ },
+ {
+  "qid": "d24813b1",
+  "type": "single-session-preference",
+  "gold": "The user would prefer baking suggestions that take into account their previous success with the lemon poppyseed cake, such as variations of that recipe or other desserts that share similar qualities. They might prefer suggestions that balance impressiveness with manageability, considering their previous experience. The user may not prefer overly complex or unfamiliar recipes, or suggestions that do not build upon their existing baking experience.",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_3",
+  "is_abs": false
+ },
+ {
+  "qid": "1da05512",
+  "type": "single-session-preference",
+  "gold": "The user would prefer responses that take into account their current home network storage capacity issues and recent reliance on external hard drives, highlighting the potential benefits of a NAS device in addressing these specific needs. They might not prefer responses that ignore their current storage challenges or fail to consider their recent tech upgrades and priorities. Preferred responses would utilize the user's previous mentions of storage capacity issues and tech investments to inform their decision.",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_3",
+  "is_abs": false
+ },
+ {
+  "qid": "35a27287",
+  "type": "single-session-preference",
+  "gold": "The user would prefer responses that suggest cultural events where they can practice their language skills, particularly Spanish and French. They would also appreciate if the event has a focus on language learning resources. They would not prefer events that do not provide opportunities for language practice or cultural exchange.",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_3",
+  "is_abs": false
+ },
+ {
+  "qid": "c14c00dd",
+  "type": "single-session-user",
+  "gold": "Trader Joe's",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_3",
+  "is_abs": false
+ },
+ {
+  "qid": "5d3d2817",
+  "type": "single-session-user",
+  "gold": "Marketing specialist at a small startup",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_3",
+  "is_abs": false
+ },
+ {
+  "qid": "f8c5f88b",
+  "type": "single-session-user",
+  "gold": "the sports store downtown",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_3",
+  "is_abs": false
+ },
+ {
+  "qid": "caf9ead2",
+  "type": "single-session-user",
+  "gold": "5 hours",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_4",
+  "is_abs": false
+ },
+ {
+  "qid": "gpt4_45189cb4",
+  "type": "temporal-reasoning",
+  "gold": "First, I attended a NBA game at the Staples Center, then I watched the College Football National Championship game, and finally, I watched the NFL playoffs.",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_4",
+  "is_abs": false
+ },
+ {
+  "qid": "gpt4_65aabe59",
+  "type": "temporal-reasoning",
+  "gold": "Smart thermostat",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_5",
+  "is_abs": false
+ },
+ {
+  "qid": "2ebe6c90",
+  "type": "temporal-reasoning",
+  "gold": "21 days. 22 days (including the last day) is also acceptable.",
+  "shard_dir": "C:\\Users\\dbl1000\\benchmarks\\longmemeval\\shard_home_5",
+  "is_abs": false
+ }
+]

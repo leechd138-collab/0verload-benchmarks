@@ -1,0 +1,1 @@
+{"question_id": "contradiction_resolution_0", "type": "contradiction_resolution", "item_scores": [0.5, 1.0, 0.0, 0.0], "llm_judge_score": 0.375, "reason": "Notes an inconsistency and the franc v6.1.0/93% detail, but never states the 'never implemented' claim nor asks the user which statement is correct, instead resolving definitively with 'Yes'."}

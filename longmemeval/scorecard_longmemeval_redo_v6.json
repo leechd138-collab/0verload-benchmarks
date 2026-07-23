@@ -1,0 +1,18 @@
+{
+ "run": "lme_redo_v6 (2026-07-22)",
+ "total": 60,
+ "correct": 41,
+ "prior_v5": 60,
+ "by_type": {
+  "knowledge-update": "7/10",
+  "multi-session": "6/10",
+  "single-session-assistant": "9/10",
+  "single-session-preference": "6/10",
+  "single-session-user": "6/10",
+  "temporal-reasoning": "7/10"
+ },
+ "wrong_abstentions": 16,
+ "substantive_wrong": 3,
+ "diagnosis": "retrieval6 byte-identical to retrieval5 (proven) -> NOT retrieval. Answer agents (Sonnet) over-abstained: 16/19 misses are ABSTAIN on answerable Qs; ~289 tool calls / 120 agents = rung-6 live probing mostly skipped. Proven reachable: c14c00dd 'trader' = 2 direct hits, agent abstained without probing. Same failure mode as LoCoMo v6/v7. Engine/store/retrieval/enrichment all fine.",
+ "model_note": "Sonnet answer agents -> so NOT a weak-model issue; it is prompting/harness: per-question agents did not execute forced rung-6 probing like the 60/60 run did."
+}

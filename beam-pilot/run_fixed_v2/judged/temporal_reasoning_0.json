@@ -1,0 +1,10 @@
+{
+ "question_id": "temporal_reasoning_0",
+ "type": "temporal_reasoning",
+ "item_scores": [
+  1.0,
+  1.0
+ ],
+ "llm_judge_score": 1.0,
+ "reason": "7 days, March 25 to April 1, 2024 \u2014 both correct."
+}

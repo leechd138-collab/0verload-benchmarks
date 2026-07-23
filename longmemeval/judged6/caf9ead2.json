@@ -1,0 +1,7 @@
+{
+ "question_id": "caf9ead2",
+ "type": "single-session-user",
+ "correct": false,
+ "abstained": true,
+ "reason": "Question is not an abstention type; gold answer is \"5 hours\" but model abstained, which is WRONG per rules."
+}

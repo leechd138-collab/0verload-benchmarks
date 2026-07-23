@@ -1,0 +1,6 @@
+{
+ "qid": "loco_54",
+ "category": 5,
+ "correct": false,
+ "reason": "Gold key fact is the name \"Ned\"; model declined (\"not mentioned\") instead of giving Ned, so it misses the key fact."
+}

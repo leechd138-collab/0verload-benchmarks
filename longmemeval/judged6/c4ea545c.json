@@ -1,0 +1,7 @@
+{
+ "question_id": "c4ea545c",
+ "type": "knowledge-update",
+ "correct": false,
+ "abstained": true,
+ "reason": "Not an abstention question; gold answer is \"Yes\" but model abstained instead of confirming the frequency change, so it is wrong."
+}

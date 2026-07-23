@@ -1,0 +1,7 @@
+{
+ "question_id": "gpt4_93159ced_abs",
+ "type": "temporal-reasoning",
+ "correct": true,
+ "abstained": true,
+ "reason": "Gold expects decline/insufficient-info; model answered ABSTAIN, matching abstention expectation."
+}

@@ -1,0 +1,7 @@
+{
+  "question_id": "73d42213",
+  "type": "multi-session",
+  "correct": false,
+  "abstained": true,
+  "reason": "Non-abstention question with gold answer 9:00 AM; model abstained, scored as a miss."
+}

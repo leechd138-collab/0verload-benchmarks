@@ -1,0 +1,5 @@
+﻿{
+    "basis":  "beam10m_4/s001#4482,#4484 (Nov-05: 17 tasks, 88%); beam10m_4/s000#461,#2195 (Nov-01: 12 then 15 tasks, 90%)",
+    "question_id":  "knowledge_update_0",
+    "answer":  "For the sprint on 2024-11-05 you had 17 tasks logged in Jira, with a sprint completion target of 88%. On Nov-05-2024 you said you were updating the Jira task count \"to reflect the new total of 17 tasks\" to meet your \"sprint completion target of 88%\" - this superseded the earlier values from Nov-01-2024 (initially 12 tasks logged for context segmentation, then increased to 15 tasks aiming for a 90% completion rate)."
+}

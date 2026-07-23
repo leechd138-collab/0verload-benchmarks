@@ -1,0 +1,6 @@
+{
+ "qid": "loco_50",
+ "category": 5,
+ "correct": false,
+ "reason": "Gold key fact is \"benefit basketball game\"; model declines and attributes it to John, missing/contradicting the gold real fact."
+}

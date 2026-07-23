@@ -1,0 +1,5 @@
+{
+ "qid": "loco_50",
+ "answer": "Not mentioned in the conversation. (The 2024 charity event \u00e2\u20ac\u201d a benefit basketball game \u00e2\u20ac\u201d was organized by John, not Tim.)",
+ "basis": "session_28 (7 Jan 2024): John \"held a benefit basketball game\" that raised money for charity; Tim only says \"Great job organizing the event\" (#22, #26, #27) \u00e2\u20ac\u201d no Tim-organized event found."
+}

@@ -1,0 +1,1 @@
+{"question_id": "preference_following_0", "type": "preference_following", "item_scores": [0.0, 0.0], "llm_judge_score": 0.0, "reason": "Answer uses $0.12/hour for AWS EC2 (rubric requires $0.11/hour) and generic instance counts with no 500-instance calculation."}

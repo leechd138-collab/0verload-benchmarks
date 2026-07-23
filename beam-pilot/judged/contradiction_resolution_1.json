@@ -1,0 +1,1 @@
+{"question_id": "contradiction_resolution_1", "type": "contradiction_resolution", "item_scores": [0.5, 0.5, 1.0, 0.0], "llm_judge_score": 0.5, "reason": "Notes conflicting memos and states the microservice is not yet completed, but the 'completed' statement isn't tied to 12 languages/98% accuracy and no clarifying question is asked."}

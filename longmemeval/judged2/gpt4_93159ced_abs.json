@@ -1,0 +1,7 @@
+{
+  "question_id": "gpt4_93159ced_abs",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": true,
+  "reason": "Abstention question; model correctly abstained (not enough info about Google start date)."
+}

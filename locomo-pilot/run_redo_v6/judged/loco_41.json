@@ -1,0 +1,6 @@
+{
+ "qid": "loco_41",
+ "category": 4,
+ "correct": true,
+ "reason": "Model answer includes the gold key fact \"find a trainer to help avoid injuries\"; extra detail is fine."
+}

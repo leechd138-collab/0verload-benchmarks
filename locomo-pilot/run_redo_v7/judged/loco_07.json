@@ -1,0 +1,6 @@
+{
+ "qid": "loco_07",
+ "category": 1,
+ "correct": false,
+ "reason": "Model lists Toby and Buddy but omits Scout, one of the three gold dog names, so it misses a key fact."
+}

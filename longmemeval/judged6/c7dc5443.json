@@ -1,0 +1,7 @@
+{
+ "question_id": "c7dc5443",
+ "type": "knowledge-update",
+ "correct": true,
+ "abstained": false,
+ "reason": "Model answer includes the gold key fact \"5-2\" with correct supporting detail about the later update."
+}

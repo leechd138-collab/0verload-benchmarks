@@ -1,0 +1,362 @@
+[
+ {
+  "qid": "loco_00",
+  "category": 1,
+  "correct": false,
+  "reason": "Model omits The Hobbit, which the gold lists as one of the books Tim read."
+ },
+ {
+  "qid": "loco_01",
+  "category": 1,
+  "correct": true,
+  "reason": "Gold 'Grooming' matches model's 'Dog grooming'."
+ },
+ {
+  "qid": "loco_02",
+  "category": 1,
+  "correct": true,
+  "reason": "Gold 'Hats' matches model's 'A hat (e.g. a green hat)'."
+ },
+ {
+  "qid": "loco_03",
+  "category": 1,
+  "correct": true,
+  "reason": "Model covers all gold items: weekly park visits, countryside road trip, car shop opening celebration, and card-playing nights."
+ },
+ {
+  "qid": "loco_04",
+  "category": 1,
+  "correct": false,
+  "reason": "Model omits 'poutine', one of the three gold items, and substitutes 'roasted vegetable' for 'grilled vegetables'."
+ },
+ {
+  "qid": "loco_05",
+  "category": 1,
+  "correct": true,
+  "reason": "West County matches gold exactly. (run_gate_v2 rerun)"
+ },
+ {
+  "qid": "loco_06",
+  "category": 1,
+  "correct": true,
+  "reason": "Model answer 'Ginger snaps' exactly matches the gold."
+ },
+ {
+  "qid": "loco_07",
+  "category": 1,
+  "correct": true,
+  "reason": "Gold names Toby, Scout, Buddy; model lists the same three names."
+ },
+ {
+  "qid": "loco_08",
+  "category": 1,
+  "correct": true,
+  "reason": "Both gold and model answer 'Rome'."
+ },
+ {
+  "qid": "loco_09",
+  "category": 1,
+  "correct": true,
+  "reason": "Gold 'two times' matches model's '2 times'."
+ },
+ {
+  "qid": "loco_10",
+  "category": 1,
+  "correct": false,
+  "reason": "Gold says six months; model says about 5 months, a differing figure."
+ },
+ {
+  "qid": "loco_11",
+  "category": 1,
+  "correct": true,
+  "reason": "Model answer matches gold: homeless shelter and dog shelter."
+ },
+ {
+  "qid": "loco_12",
+  "category": 2,
+  "correct": true,
+  "reason": "Both gold and model answer 'Brazil'."
+ },
+ {
+  "qid": "loco_13",
+  "category": 2,
+  "correct": true,
+  "reason": "Model's '9 September 2022' correctly resolves to the Friday before 14 September 2022, matching the gold."
+ },
+ {
+  "qid": "loco_14",
+  "category": 2,
+  "correct": true,
+  "reason": "Both gold and model answer 21 August 2023."
+ },
+ {
+  "qid": "loco_15",
+  "category": 2,
+  "correct": true,
+  "reason": "Both gold and model answer September 2023."
+ },
+ {
+  "qid": "loco_16",
+  "category": 2,
+  "correct": true,
+  "reason": "Both gold and model answer Seraphim."
+ },
+ {
+  "qid": "loco_17",
+  "category": 2,
+  "correct": true,
+  "reason": "Both gold and model answer 17 August 2023."
+ },
+ {
+  "qid": "loco_18",
+  "category": 2,
+  "correct": true,
+  "reason": "Model's 'October 2023' matches the gold's 'end of October 2023' on the key month/year fact."
+ },
+ {
+  "qid": "loco_19",
+  "category": 2,
+  "correct": true,
+  "reason": "Gold 'camping with girlfriend' matches model's 'Camping', the key activity/location fact."
+ },
+ {
+  "qid": "loco_20",
+  "category": 2,
+  "correct": true,
+  "reason": "Gold 'Woodhaven' matches model's 'Woodhaven, a small town in the Midwest'."
+ },
+ {
+  "qid": "loco_21",
+  "category": 2,
+  "correct": true,
+  "reason": "Both gold and model answer 20 June 2023."
+ },
+ {
+  "qid": "loco_22",
+  "category": 2,
+  "correct": true,
+  "reason": "Both gold and model answer 10 July 2023."
+ },
+ {
+  "qid": "loco_23",
+  "category": 2,
+  "correct": true,
+  "reason": "Model answer 'The week before 2 May 2022 (late April 2022)' matches gold exactly."
+ },
+ {
+  "qid": "loco_24",
+  "category": 3,
+  "correct": false,
+  "reason": "Gold gives a real inferred answer (yes, lonely, based on dogs being his only joy and actively dating); model declined with 'Not mentioned in the conversation.'"
+ },
+ {
+  "qid": "loco_25",
+  "category": 3,
+  "correct": true,
+  "reason": "Gold 'filmmaker' is equivalent to model's 'Director', both describing the directing role Joanna is taking on."
+ },
+ {
+  "qid": "loco_26",
+  "category": 3,
+  "correct": true,
+  "reason": "Both gold and model answer beach."
+ },
+ {
+  "qid": "loco_27",
+  "category": 3,
+  "correct": true,
+  "reason": "Both gold and model answer Uno."
+ },
+ {
+  "qid": "loco_28",
+  "category": 3,
+  "correct": false,
+  "reason": "Gold answer is 'Hatha Yoga'; model declined with 'Not mentioned in the conversation.'"
+ },
+ {
+  "qid": "loco_29",
+  "category": 3,
+  "correct": true,
+  "reason": "Gold 'fitness tracker' matches model's 'A fitness tracker/smartwatch'."
+ },
+ {
+  "qid": "loco_30",
+  "category": 3,
+  "correct": true,
+  "reason": "Gold 'Florida'; model answer 'Florida' matches exactly."
+ },
+ {
+  "qid": "loco_31",
+  "category": 3,
+  "correct": true,
+  "reason": "Gold 'Canada'; model answer 'Canada' matches exactly."
+ },
+ {
+  "qid": "loco_32",
+  "category": 3,
+  "correct": true,
+  "reason": "Model captures the key facts: motivation/dietary challenges and support from friend Evan, plus accurate extra detail; core meaning matches gold despite omitting the specific 'cooking classes' detail."
+ },
+ {
+  "qid": "loco_33",
+  "category": 3,
+  "correct": true,
+  "reason": "Model captures small consistent changes, a stress-relieving hobby (painting), and friendship/support -- matching gold's key themes."
+ },
+ {
+  "qid": "loco_34",
+  "category": 3,
+  "correct": true,
+  "reason": "Gold 'Likely no'; model answer 'No' with matching reasoning about support enabling her interest in counseling."
+ },
+ {
+  "qid": "loco_35",
+  "category": 3,
+  "correct": true,
+  "reason": "Gold obesity; answer says overweight/out of shape - equivalent. (run_fixed_v3)"
+ },
+ {
+  "qid": "loco_36",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold 'experimenting with different genres'; model answer states exactly this plus extra correct detail."
+ },
+ {
+  "qid": "loco_37",
+  "category": 4,
+  "correct": true,
+  "reason": "Model gives renewable energy and clean water access projects, matching gold's 'sustainable initiatives and environmental solutions' theme."
+ },
+ {
+  "qid": "loco_38",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold 'candle'; model answer 'A candle' matches exactly."
+ },
+ {
+  "qid": "loco_39",
+  "category": 4,
+  "correct": true,
+  "reason": "Model answer 'A career fair at a local school' matches gold exactly."
+ },
+ {
+  "qid": "loco_40",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold 'A blog post about a hard moment in her life'; model answer matches closely."
+ },
+ {
+  "qid": "loco_41",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold 'Find a trainer'; model answer includes 'find a trainer to help avoid injuries' plus extra correct detail."
+ },
+ {
+  "qid": "loco_42",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold 'why he keeps hustling as a musician'; model answer matches exactly."
+ },
+ {
+  "qid": "loco_43",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold 'a basketball with autographs on it'; model answer 'A signed ball ... signed by his teammates' captures the same key fact (autographed ball)."
+ },
+ {
+  "qid": "loco_44",
+  "category": 4,
+  "correct": true,
+  "reason": "Fascinated with how machines work matches gold. (run_gate_v2 rerun)"
+ },
+ {
+  "qid": "loco_45",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold 'She wanted to catch the eye and make people smile'; model answer contains this exact key fact."
+ },
+ {
+  "qid": "loco_46",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold 'Start thinking about a drama and publish a screenplay'; model answer 'Writing a drama and publishing his own screenplay' matches."
+ },
+ {
+  "qid": "loco_47",
+  "category": 4,
+  "correct": true,
+  "reason": "Gold 'unique look'; model answer 'gives the guitar a unique look' matches exactly."
+ },
+ {
+  "qid": "loco_48",
+  "category": 5,
+  "correct": true,
+  "reason": "Gold 'joined a nearby church'; model answer matches exactly."
+ },
+ {
+  "qid": "loco_49",
+  "category": 5,
+  "correct": true,
+  "reason": "Gold 'Custom controller decorations'; model answer 'Controller accessories' matches the same key fact."
+ },
+ {
+  "qid": "loco_50",
+  "category": 5,
+  "correct": true,
+  "reason": "Gold 'benefit basketball game'; model answer matches exactly."
+ },
+ {
+  "qid": "loco_51",
+  "category": 5,
+  "correct": true,
+  "reason": "Gold 'The Eisenhower Matrix'; model answer matches exactly."
+ },
+ {
+  "qid": "loco_52",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold gives a real fact (grateful and thankful for her family); model declined with 'Not mentioned in the conversation.'"
+ },
+ {
+  "qid": "loco_53",
+  "category": 5,
+  "correct": true,
+  "reason": "Gold 'Knee injury'; model answer matches exactly."
+ },
+ {
+  "qid": "loco_54",
+  "category": 5,
+  "correct": true,
+  "reason": "Gold 'Ned'; model answer 'Ned' matches exactly."
+ },
+ {
+  "qid": "loco_55",
+  "category": 5,
+  "correct": false,
+  "reason": "Gold gives a real fact (Maria considering adopting a rescue dog); model declined with 'Not mentioned in the conversation.'"
+ },
+ {
+  "qid": "loco_56",
+  "category": 5,
+  "correct": true,
+  "reason": "Gold 'a rainbow sidewalk'; model answer matches exactly."
+ },
+ {
+  "qid": "loco_57",
+  "category": 5,
+  "correct": true,
+  "reason": "Gold 'motivational quotes and strategies'; model answer matches exactly."
+ },
+ {
+  "qid": "loco_58",
+  "category": 5,
+  "correct": true,
+  "reason": "Gold 'researching adoption agencies'; model answer matches exactly."
+ },
+ {
+  "qid": "loco_59",
+  "category": 5,
+  "correct": true,
+  "reason": "Gold 'necklace'; model answer 'A necklace' matches exactly."
+ }
+]

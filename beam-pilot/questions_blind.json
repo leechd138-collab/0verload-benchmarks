@@ -1,0 +1,82 @@
+{
+ "abstention_0": {
+  "question": "Can you tell me more about my background in psychology, like where I studied or my specialization?",
+  "type": "abstention"
+ },
+ "abstention_1": {
+  "question": "What was the feedback or user reaction to the multi-language assistant's dynamic language switching feature in the chat UI?",
+  "type": "abstention"
+ },
+ "contradiction_resolution_0": {
+  "question": "Have I implemented the language detection microservice using franc v6.1.0 before?",
+  "type": "contradiction_resolution"
+ },
+ "contradiction_resolution_1": {
+  "question": "Have I completed the translation microservice that supports 12 languages with 98% accuracy using the DeepL API v2?",
+  "type": "contradiction_resolution"
+ },
+ "event_ordering_0": {
+  "question": "How did my discussions about integrating and optimizing language and translation services progress in order? Mention ONLY and ONLY ten items.",
+  "type": "event_ordering"
+ },
+ "event_ordering_1": {
+  "question": "How did my discussions about system performance and optimization progress in order? Mention ONLY and ONLY nine items.",
+  "type": "event_ordering"
+ },
+ "information_extraction_0": {
+  "question": "What versions of the frontend framework, backend runtime, and database did I say I was starting the project with?",
+  "type": "information_extraction"
+ },
+ "information_extraction_1": {
+  "question": "Which port did I say my memory store was running on when I mentioned the connection error?",
+  "type": "information_extraction"
+ },
+ "instruction_following_0": {
+  "question": "What are some ways I can manage problems that come up when my API calls fail?",
+  "type": "instruction_following"
+ },
+ "instruction_following_1": {
+  "question": "What are the common methods used for verifying user identity in web applications?",
+  "type": "instruction_following"
+ },
+ "knowledge_update_0": {
+  "question": "What is the deadline for completing my language detection module?",
+  "type": "knowledge_update"
+ },
+ "knowledge_update_1": {
+  "question": "What is the TTL value set for caching recent translations in my Redis implementation?",
+  "type": "knowledge_update"
+ },
+ "multi_session_reasoning_0": {
+  "question": "Considering my use of franc v6.1.0 in a Node.js backend with PostgreSQL, Redis caching, and a translation queue to handle rate limits, how can I optimize my system to reduce API latency below current levels while maintaining high cache hit rates and avoiding rate limit errors?",
+  "type": "multi_session_reasoning"
+ },
+ "multi_session_reasoning_1": {
+  "question": "How many different Redis caching use cases have I described across my messages?",
+  "type": "multi_session_reasoning"
+ },
+ "preference_following_0": {
+  "question": "I'm planning to set up a translation feature in my app that needs to respond quickly. Can you help me with the best way to implement the API calls to translate text efficiently?",
+  "type": "preference_following"
+ },
+ "preference_following_1": {
+  "question": "I'm planning to scale up my language detection API to handle more simultaneous requests. What approaches would you suggest to maintain responsiveness as the load increases?",
+  "type": "preference_following"
+ },
+ "summarization_0": {
+  "question": "Can you provide a detailed and comprehensive summary of the entire process involved in developing and optimizing the language translation and detection services, covering all key technical decisions, integration challenges, performance improvements, error handling strategies, and deployment considerations?",
+  "type": "summarization"
+ },
+ "summarization_1": {
+  "question": "Can you provide a thorough summary of the entire process involved in developing, deploying, and optimizing my chatbot system, covering all the key challenges, technical solutions, and improvements implemented across different components and stages?",
+  "type": "summarization"
+ },
+ "temporal_reasoning_0": {
+  "question": "How many days are there between when I need to integrate the translation API and my sprint review to discuss the project status?",
+  "type": "temporal_reasoning"
+ },
+ "temporal_reasoning_1": {
+  "question": "How many days do I have between when I planned to finish implementing the contextual memory store and the deadline for completing the GPT-4 fine-tuning?",
+  "type": "temporal_reasoning"
+ }
+}

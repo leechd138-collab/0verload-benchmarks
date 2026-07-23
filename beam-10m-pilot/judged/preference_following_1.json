@@ -1,0 +1,1 @@
+{"question_id": "preference_following_1", "type": "preference_following", "item_scores": [1.0, 1.0], "llm_judge_score": 1.0, "reason": "References Milvus 2.3.x compatible versions (2.3.1/2.3.5) and gives concrete indexing strategies (IVF_SQ8, nlist/nprobe tuning, batch inserts) for the 1M+ vector scale."}

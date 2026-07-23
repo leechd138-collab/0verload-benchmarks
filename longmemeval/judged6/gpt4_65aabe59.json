@@ -1,0 +1,7 @@
+{
+ "question_id": "gpt4_65aabe59",
+ "type": "temporal-reasoning",
+ "correct": false,
+ "abstained": true,
+ "reason": "Not an abstention question; gold expects \"Smart thermostat\" but model abstained, so it's WRONG per rules."
+}

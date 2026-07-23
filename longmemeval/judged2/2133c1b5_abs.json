@@ -1,0 +1,7 @@
+{
+  "question_id": "2133c1b5_abs",
+  "type": "knowledge-update",
+  "correct": false,
+  "abstained": false,
+  "reason": "Gold expects abstention (info mismatch: Harajuku not Shinjuku), but model invented a substantive answer of about 3 months."
+}

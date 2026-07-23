@@ -1,0 +1,1 @@
+{"question_id": "summarization_1", "type": "summarization", "item_scores": [1.0, 0.5, 0.5, 0.5, 0.5], "llm_judge_score": 0.6, "reason": "Strong on initial modular design with query volume/latency targets, LB and caching; but advanced LB algorithms/health checks, Redis Cluster, container orchestration, and CI/CD/deployment strategies are absent or only partially covered."}

@@ -1,0 +1,18 @@
+{
+ "question_id": "event_ordering_0",
+ "type": "event_ordering",
+ "item_scores": [
+  1.0,
+  0.5,
+  1.0,
+  0.5,
+  0.0,
+  0.0,
+  0.5,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "llm_judge_score": 0.35,
+ "reason": "Covers integration/errors, rate limiting, partial caching/deployment; misses fine-tuning, RBAC, TLS, LLM streaming and chunk-size items."
+}

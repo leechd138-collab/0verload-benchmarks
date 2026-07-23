@@ -1,0 +1,157 @@
+{"t":"fine-tuning","p":"todo","c":"[None|user] User is trying to fine-tune their GPT-4 model by April 20, 2024 to align with the sprint schedule."}
+{"t":"project-stack","p":"note","c":"[None|user] User is having trouble implementing the fine-tuning process in TypeScript v5.0, recently adopted for backend services to improve type safety."}
+{"t":"fine-tuning","p":"note","c":"[None|assistant] Fine-tuning a GPT-4 model in TypeScript v5.0 involves environment setup, dataset preparation, and implementing the fine-tuning logic."}
+{"t":"fine-tuning","p":"procedure","c":"[None|assistant] Environment setup requires Node.js, TypeScript, and the Hugging Face Transformers library for fine-tuning utilities."}
+{"t":"fine-tuning","p":"example","c":"[None|assistant] Code example: npm install -g typescript and npm install @huggingface/inference @huggingface/transformers to set up the fine-tuning environment."}
+{"t":"project-stack","p":"reference","c":"[None|assistant] Recommended project structure: project-root/src/fine_tune.ts, tsconfig.json, package.json."}
+{"t":"project-stack","p":"example","c":"[None|assistant] Example tsconfig.json: target ESNext, module commonjs, strict true, esModuleInterop true, skipLibCheck true, forceConsistentCasingInFileNames true, outDir ./dist, include src/**/*.ts."}
+{"t":"fine-tuning","p":"example","c":"[None|assistant] Example fine_tune.ts uses @huggingface/transformers (AutoModelForSequenceClassification, AutoTokenizer, TrainingArguments, Trainer) and @huggingface/datasets load_dataset, model 'gpt4', num_labels 2, 80/20 train/test split, tokenizer max_length 512, TrainingArguments output_dir './results', num_train_epochs 3, per_device_train_batch_size 8, per_device_eval_batch_size 8, evaluation_strategy 'epoch', logging_dir './logs', logging_steps 10, save_steps 10000, save_total_limit 3, then trainer.train() saving to './fine_tuned_model'."}
+{"t":"fine-tuning","p":"procedure|example","c":"[None|assistant] Compile and run with: tsc then node dist/fine_tune.js."}
+{"t":"fine-tuning","p":"procedure","c":"[None|assistant] Ensure the dataset is properly preprocessed and formatted before fine-tuning."}
+{"t":"fine-tuning","p":"procedure","c":"[None|assistant] After fine-tuning, evaluate the model on a validation set to measure performance."}
+{"t":"fine-tuning","p":"procedure","c":"[None|assistant] Monitor resource usage and ensure sufficient computational power for fine-tuning."}
+{"t":"fine-tuning","p":"procedure","c":"[None|assistant] Implement robust error handling to manage issues during the fine-tuning process."}
+{"t":"version-control","p":"history","c":"[None|user] User tagged release v0.3.0 after memory store integration and testing and wants a review."}
+{"t":"version-control","p":"note","c":"[None|user] User wants feedback on improving the version control system for smoother future deployments, given TypeScript v5.0 backend services."}
+{"t":"version-control","p":"note","c":"[None|assistant] Review of release v0.3.0: successfully integrated the memory store, likely improving performance and reliability."}
+{"t":"version-control","p":"note","c":"[None|assistant] Release v0.3.0 included thorough testing to identify and fix bugs before deployment."}
+{"t":"version-control","p":"note","c":"[None|assistant] Release v0.3.0 was properly tagged, helping maintain a clear history of changes and versions."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Improvement area: ensure documentation is up to date and clearly describes changes in v0.3.0, including new features, bug fixes, and breaking changes."}
+{"t":"project-stack","p":"procedure","c":"[None|assistant] With TypeScript v5.0, ensure the codebase adheres to best practices and strong type safety, using ESLint and Prettier to enforce coding standards."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Enhance automated testing to cover unit, integration, and end-to-end tests to catch issues earlier and reduce regressions."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Implement a robust CI/CD pipeline to automate testing and deployment so changes are validated and deployed consistently."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Adopt a clear branching strategy such as Git Flow or Trunk-Based Development."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Git Flow: use feature branches for new features, release branches for preparing releases, and hotfix branches for urgent fixes."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Trunk-Based Development keeps a single trunk (main branch) and merges changes frequently to reduce merge conflicts."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Use pull requests to review changes before merging into the main branch, requiring at least one reviewer per PR."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Integrate automated checks (linting, testing) into the PR process so only high-quality code is merged."}
+{"t":"version-control","p":"procedure|reference","c":"[None|assistant] Follow Semantic Versioning (SemVer): MAJOR for breaking changes, MINOR for new features, PATCH for bug fixes."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Implement automated deployment via CI/CD pipelines to make deployments consistent and reduce human error."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Deploy changes to a staging environment first to test in a production-like setting."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Have a rollback strategy in place to quickly revert to a previous version if issues arise."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Example workflow: feature branch, then PR code review, then merge and test, then tag release with semver, then deploy to staging and production."}
+{"t":"memory-store","p":"example","c":"[None|user] Shared memory store code: MemoryStore class with async getMessage(id) using try/catch, logging errors via console.error, imported from './memory-store'."}
+{"t":"memory-store","p":"note","c":"[None|user] User wants to optimize the getMessage code to reduce memory usage and improve performance using TypeScript v5.0 type safety."}
+{"t":"memory-store","p":"procedure","c":"[None|assistant] Optimization recommendations: type safety and clarity, error handling, efficient async operations, caching/memoization, and code refactoring."}
+{"t":"memory-store","p":"example","c":"[None|assistant] Optimized getMessage code defines interface Message {id, content}, types getMessage as Promise<Message|null>, uses console.warn for missing messages and console.error with id context on failure, returning null on error."}
+{"t":"memory-store","p":"procedure","c":"[None|assistant] Define a Message interface for type safety and type getMessage's return as Promise<Message | null>."}
+{"t":"memory-store","p":"procedure","c":"[None|assistant] Use console.warn for non-critical warnings (e.g., message not found) and console.error for actual errors with more informative feedback."}
+{"t":"memory-store","p":"procedure","c":"[None|assistant] Check if the message is null and handle it appropriately, returning null on missing message or error."}
+{"t":"redis-cache","p":"procedure","c":"[None|assistant] If the same messages are requested frequently, consider implementing a caching mechanism to avoid redundant database queries."}
+{"t":"memory-store","p":"procedure","c":"[None|assistant] Use memoization techniques to cache results of expensive operations."}
+{"t":"latency-optimization","p":"procedure","c":"[None|assistant] Use tools like Chrome DevTools or Node.js performance analysis tools to identify and optimize performance bottlenecks."}
+{"t":"project-planning","p":"note","c":"[None|user] User is experiencing issues with project planning, specifically setting deadlines and tracking progress."}
+{"t":"fine-tuning","p":"todo","c":"[None|user] User wants guidance managing the project timeline to meet the fine-tuning completion deadline of April 20, 2024."}
+{"t":"project-planning","p":"procedure","c":"[None|assistant] Break the project into smaller milestones, each with a clear definition of what needs to be accomplished."}
+{"t":"fine-tuning","p":"reference","c":"[None|assistant] Example milestones: March 1 2024 data preparation, March 15 2024 model architecture design, April 1 2024 preliminary fine-tuning, April 15 2024 finalize fine-tuning, April 20 2024 finalize documentation and deploy."}
+{"t":"project-planning","p":"reference","c":"[None|assistant] Popular project management tools: Trello, Jira, Asana, and Microsoft Project."}
+{"t":"project-planning","p":"example","c":"[None|assistant] Example Trello board setup: Backlog, To Do, In Progress, Done, Review columns."}
+{"t":"project-planning","p":"procedure","c":"[None|assistant] Hold regular status meetings (daily stand-ups or weekly progress reviews) to discuss progress, address issues, and adjust plans."}
+{"t":"project-planning","p":"procedure","c":"[None|assistant] Weekly meeting agenda: review last week's progress, plan this week, discuss issues, adjust timeline if necessary."}
+{"t":"project-planning","p":"procedure","c":"[None|assistant] Implement time tracking to monitor time spent per task and identify inefficiencies."}
+{"t":"project-planning","p":"reference","c":"[None|assistant] Example time tracking tools: Toggl, Clockify, and Harvest."}
+{"t":"project-planning","p":"procedure","c":"[None|assistant] Identify potential risks and develop mitigation strategies, reviewing the risk management plan regularly."}
+{"t":"project-planning","p":"example","c":"[None|assistant] Example risk: delays in data preparation mitigated by allocating additional resources or extending the deadline; technical model issues mitigated by a backup plan and troubleshooting time."}
+{"t":"project-planning","p":"procedure","c":"[None|assistant] Regularly review the project management process and incorporate team feedback and lessons learned."}
+{"t":"fine-tuning","p":"reference","c":"[None|assistant] Example project plan assigns data preparation to Data Engineer (March 1), model architecture to ML Engineer (March 15), preliminary fine-tuning to ML Engineer (April 1), final fine-tuning to ML Engineer (April 15), and documentation/deployment to ML Engineer and DevOps Engineer (April 20, 2024)."}
+{"t":"version-control","p":"note","c":"[None|user] User reiterated that release v0.3.0 was tagged after memory store integration and testing and asked for version control best practices with TypeScript v5.0."}
+{"t":"version-control","p":"reference","c":"[None|assistant] SemVer format MAJOR.MINOR.PATCH: MAJOR for incompatible API changes, MINOR for backwards-compatible new functionality, PATCH for backwards-compatible bug fixes; v0.3.0 is a minor release."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Example CI/CD pipeline: build and test on every commit, lint/format with ESLint and Prettier, run static analysis, deploy to staging for manual testing, then auto-deploy to production after checks pass."}
+{"t":"version-control","p":"example|procedure","c":"[None|assistant] Tag releases with: git tag -a v0.3.0 -m \"Release v0.3.0\" then git push origin v0.3.0."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Maintain a changelog documenting new features, bug fixes, and breaking changes per release, plus upgrade guides for major releases."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Manage development, staging, and production environments using environment variables and tools like Docker and Kubernetes for configuration management."}
+{"t":"version-control","p":"procedure","c":"[None|assistant] Implement monitoring and logging in production using tools like Prometheus, Grafana, and the ELK stack, with alerting for real-time issue notification."}
+{"t":"memory-store","p":"example","c":"[None|user] Shared memory-store.ts code: MemoryStore class using uuid v4, private messages array of Message{id,text}, async getMessage(id) and async addMessage(text) methods."}
+{"t":"memory-store","p":"note","c":"[None|user] User wants a code review of memory-store.ts to improve type safety with TypeScript v5.0."}
+{"t":"memory-store","p":"warning","c":"[None|assistant] getMessage and addMessage were marked async but perform no asynchronous operations, so async should be removed."}
+{"t":"memory-store","p":"procedure","c":"[None|assistant] Suggested improvements: remove unnecessary async keywords, add type annotations, use readonly properties, add error handling, and consider generics for reuse."}
+{"t":"memory-store","p":"example","c":"[None|assistant] Improved memory-store.ts: private readonly messages array, synchronous getMessage(id): Message|undefined, addMessage(text): void, new removeMessage(id): boolean, and getAllMessages(): Message[]."}
+{"t":"memory-store","p":"procedure","c":"[None|assistant] Mark the messages property as readonly to ensure it cannot be reassigned after initialization."}
+{"t":"memory-store","p":"procedure","c":"[None|assistant] Added a removeMessage method returning a boolean indicating whether removal succeeded."}
+{"t":"memory-store","p":"example","c":"[None|assistant] Example usage: memoryStore.addMessage(\"Hello, world!\"), memoryStore.getMessage(\"some-id\"), memoryStore.getAllMessages(), memoryStore.removeMessage(\"some-id\")."}
+{"t":"postgres-setup","p":"note","c":"[None|user] User is optimizing PostgreSQL for faster query times using a new GIN index on JSONB columns."}
+{"t":"postgres-setup","p":"note","c":"[None|user] User heard partial indexing can further reduce query times during peak loads and wants to understand implementing it on JSONB columns."}
+{"t":"postgres-setup","p":"reference","c":"[None|user] User is currently using PostgreSQL 14 with a table containing a JSONB column storing user session data."}
+{"t":"postgres-setup","p":"todo","c":"[None|user] User's goal is to reduce query time from 120ms to 30ms."}
+{"t":"postgres-setup","p":"note","c":"[None|assistant] Partial indexing creates an index on a subset of rows meeting a condition, useful for large tables where only a portion of data is queried frequently."}
+{"t":"postgres-setup","p":"example","c":"[None|assistant] Example table: CREATE TABLE user_sessions (id SERIAL PRIMARY KEY, session_data JSONB NOT NULL)."}
+{"t":"postgres-setup","p":"example|procedure","c":"[None|assistant] Example partial GIN index: CREATE INDEX idx_user_sessions_session_data_partial ON user_sessions USING GIN (session_data jsonb_path_ops) WHERE session_data ? 'user_id'."}
+{"t":"postgres-setup","p":"note","c":"[None|assistant] Partial indexing reduces index size for faster scans, speeds queries matching the condition, and makes the optimizer more likely to use the index."}
+{"t":"postgres-setup","p":"example","c":"[None|assistant] Example query benefiting from the partial index: SELECT * FROM user_sessions WHERE session_data ->> 'user_id' = '12345'."}
+{"t":"postgres-setup","p":"procedure","c":"[None|assistant] Use EXPLAIN ANALYZE to verify the partial index is being used effectively and monitor query performance over time."}
+{"t":"postgres-setup","p":"todo","c":"[None|assistant] With careful planning and monitoring, the goal of reducing query time from 120ms to 30ms should be achievable."}
+{"t":"latency-optimization","p":"constraint","c":"[None|user] User instructed: always include cache hit rate statistics when I ask about caching strategies."}
+{"t":"redis-cache","p":"note","c":"[None|assistant] Assistant acknowledged the instruction to include cache hit rate statistics when discussing caching strategies."}
+{"t":"redis-cache","p":"procedure","c":"[None|assistant] Recommended Redis as an in-memory cache to store frequently accessed data and reduce load on PostgreSQL."}
+{"t":"redis-cache","p":"reference","c":"[None|assistant] Cache hit rate is calculated as the ratio of cache hits to total cache accesses."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] Example Redis client setup using ioredis in Node.js: new Redis({host: 'localhost', port: 6379}), with getFromCache/setInCache/removeFromCache functions using redis.get, redis.set with 'EX' ttl, and redis.del."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] Example getUserSession(userId) checks Redis cache first with key user_session:${userId}, falls back to a PostgreSQL query on session_data ->> 'user_id', and caches the result for 60 seconds."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] Example cache hit/miss tracking: recordCacheHit() calls redis.incr('cache_hits'), recordCacheMiss() calls redis.incr('cache_misses')."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] Example calculateCacheHitRate() computes hits/(hits+misses)*100 from Redis counters 'cache_hits' and 'cache_misses'."}
+{"t":"redis-cache","p":"state","c":"[None|user] User's current cache hit rate is around 70% using Redis as the cache store."}
+{"t":"redis-cache","p":"todo","c":"[None|user] User wants to optimize the cache hit rate further to reduce the number of database queries."}
+{"t":"redis-cache","p":"note","c":"[None|user] User wants an example of calculating cache hit rate and using it to evaluate caching strategy effectiveness."}
+{"t":"redis-cache","p":"reference","c":"[None|assistant] Cache Hit Rate = (Number of Cache Hits / Total Number of Cache Accesses) x 100."}
+{"t":"redis-cache","p":"procedure|example","c":"[None|assistant] Install the ioredis library via npm install ioredis to interact with Redis in Node.js."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] Initialize Redis client: const redis = new Redis({host: 'localhost', port: 6379})."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] Track hits/misses with recordCacheHit() (redis.incr('cache_hits')) and recordCacheMiss() (redis.incr('cache_misses'))."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] calculateCacheHitRate() reads cache_hits and cache_misses counters and returns hits/(hits+misses)*100, or 0 if no accesses."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] getUserSession(userId) checks Redis cache by key, records hit/miss, falls back to a Postgres query on session_data ->> 'user_id', and caches result for 60 seconds via redis.set with 'EX'."}
+{"t":"redis-cache","p":"example","c":"[None|assistant] Example usage periodically logs cache hit rate every 60000ms (60 seconds) via setInterval calling calculateCacheHitRate()."}
+{"t":"redis-cache","p":"procedure","c":"[None|assistant] To optimize cache hit rate: tune cache TTL/expiration times, preload frequently accessed data, use unique meaningful cache keys, monitor access patterns with redis-cli --stat, and profile/optimize slow database queries."}
+{"t":"fine-tuning","p":"note","c":"[April-18-2024|user] User is fine-tuning the GPT-4 model on a dataset of 10,000 anonymized clinical psychology dialogues using the OpenAI fine-tuning API v1."}
+{"t":"fine-tuning","p":"state","c":"[April-18-2024|user] User completed a 12-epoch training run achieving a validation loss reduction from 0.45 to 0.12."}
+{"t":"fine-tuning","p":"example","c":"[April-18-2024|user] User's code used a nonexistent FineTune class from openai with model=\"gpt-4\", dataset, validation_split=0.2, num_epochs=12, and called fine_tune.train()."}
+{"t":"fine-tuning","p":"warning","c":"[April-18-2024|assistant] The FineTune class does not exist in the openai library; openai.FineTune.create should be used instead."}
+{"t":"fine-tuning","p":"reference","c":"[April-18-2024|assistant] The openai fine-tuning dataset format expects a list of dicts with 'prompt' and 'completion' keys, e.g. {\"prompt\": \"Q: What is the capital of France?\\nA:\", \"completion\": \" Paris\"}."}
+{"t":"fine-tuning","p":"warning","c":"[April-18-2024|assistant] validation_split is not a supported parameter; the dataset must be manually split into training and validation sets."}
+{"t":"fine-tuning","p":"example","c":"[April-18-2024|assistant] Improved code formats the dataset into prompt/completion dicts, splits 80/20 into train_data.jsonl and val_data.jsonl, and calls openai.FineTune.create(model=\"gpt-4\", training_file=\"train_data.jsonl\", validation_file=\"val_data.jsonl\", n_epochs=12), printing response['id']."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Suggested experimenting with hyperparameters such as learning_rate_multiplier, batch_size, and weight_decay."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Use openai.FineTune.list_events to monitor fine-tuning job progress."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] After fine-tuning, evaluate the model on a separate test set to ensure it generalizes well."}
+{"t":"fine-tuning","p":"reference","c":"[April-18-2024|assistant] Referenced the OpenAI API documentation at platform.openai.com/docs/api-reference/fine-tunes for parameter details."}
+{"t":"fine-tuning","p":"note","c":"[April-18-2024|user] User agreed to reformat the dataset, manually split it, and use openai.FineTune.create properly."}
+{"t":"fine-tuning","p":"note","c":"[April-18-2024|user] User asked for tips on efficiently monitoring fine-tuning progress without constantly checking the API."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Suggested a script that periodically checks and logs fine-tuning job status instead of manually querying the API repeatedly."}
+{"t":"fine-tuning","p":"example","c":"[April-18-2024|assistant] Example monitor_finetune(job_id) Python script loops calling openai.FineTune.retrieve(id=job_id), prints status and last event, breaks on status \"succeeded\" or \"failed\", and sleeps 60 seconds (time.sleep(60)) between checks."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Replace \"ft-job-id-here\" with the actual job ID returned by openai.FineTune.create and run the script in the background to monitor hands-off."}
+{"t":"fine-tuning","p":"warning","c":"[April-18-2024|user] User got an error \"Validation loss not decreasing\" during fine-tuning and adjusting hyperparameters hasn't helped."}
+{"t":"fine-tuning","p":"state","c":"[April-18-2024|user] User is using OpenAI fine-tuning API v1 and completed 12 epochs with validation loss reduction from 0.45 to 0.12."}
+{"t":"fine-tuning","p":"warning","c":"[April-18-2024|assistant] Identified issues: nonexistent FineTune class usage, dataset not manually formatted with prompt/completion keys, unsupported validation_split parameter, and nonexistent validation_loss attribute, meaning job details must be retrieved to monitor validation loss."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Debugging steps: verify dataset format has prompt/completion keys, adjust hyperparameters (learning_rate_multiplier, batch_size, weight_decay), monitor with monitor_finetune, and review the events field for errors/warnings."}
+{"t":"fine-tuning","p":"example","c":"[April-18-2024|assistant] Example hyperparameter adjustment: openai.FineTune.create(..., learning_rate_multiplier=0.1, batch_size=4, weight_decay=0.01)."}
+{"t":"fine-tuning","p":"note","c":"[April-18-2024|user] User asked whether JSONL files must be manually uploaded to the OpenAI platform before fine-tuning."}
+{"t":"fine-tuning","p":"constraint","c":"[April-18-2024|assistant] Training and validation JSONL files must be uploaded to OpenAI's servers before fine-tuning can access them."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Use openai.File.create(file=open(path, \"rb\"), purpose='fine-tune') to upload files and obtain a file ID for use in fine-tuning."}
+{"t":"fine-tuning","p":"example","c":"[April-18-2024|assistant] Example: train_file_response = openai.File.create(...); val_file_response = openai.File.create(...); then openai.FineTune.create(model=\"gpt-4\", training_file=train_file_id, validation_file=val_file_id, n_epochs=12)."}
+{"t":"fine-tuning","p":"note","c":"[April-18-2024|user] User asked how to optimize the fine-tuning process for better results, mentioning larger datasets or hyperparameter adjustments."}
+{"t":"fine-tuning","p":"state","c":"[April-18-2024|user] User reiterated using OpenAI fine-tuning API v1 with 12 epochs and validation loss reduction from 0.45 to 0.12."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Increasing dataset size generally leads to better fine-tuning results; ensure data is clean and well-formatted with prompt/completion keys."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Tune learning_rate_multiplier (values less than 1 can prevent overfitting), try smaller batch sizes like 4 or 8, and add weight_decay (e.g. 0.01 or 0.1) for regularization."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] More epochs may help if validation loss is still decreasing beyond the completed 12 epochs."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Continuously monitor fine-tuning progress and implement early stopping if validation loss stops improving."}
+{"t":"fine-tuning","p":"example","c":"[April-18-2024|assistant] Full workflow example combines dataset formatting, splitting, uploading via openai.File.create, starting via openai.FineTune.create with n_epochs=12, learning_rate_multiplier=0.1, batch_size=4, weight_decay=0.01, and monitor_finetune polling every 60 seconds."}
+{"t":"fine-tuning","p":"note","c":"[April-18-2024|user] User asked whether new datasets need to be uploaded each time before further fine-tuning."}
+{"t":"fine-tuning","p":"note","c":"[April-18-2024|assistant] Uploaded training/validation files are stored on OpenAI's platform and can be reused for subsequent fine-tuning jobs without re-uploading."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Reuse existing file IDs when only adjusting hyperparameters or epochs; upload new files and use new file IDs only if the dataset changed significantly."}
+{"t":"fine-tuning","p":"warning","c":"[April-18-2024|assistant] Files uploaded to OpenAI are retained only for a certain period; if deleted or expired, they must be re-uploaded."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Store file IDs (e.g. to a file or environment variable) for future reuse across fine-tuning jobs."}
+{"t":"fine-tuning","p":"note","c":"[April-18-2024|user] User wants to track fine-tuning progress by getting the current epoch and validation loss via the OpenAI fine-tuning API v1."}
+{"t":"fine-tuning","p":"warning","c":"[April-18-2024|assistant] fine_tune.current_epoch and fine_tune.validation_loss attributes do not exist; job details must be retrieved via openai.FineTune.retrieve."}
+{"t":"fine-tuning","p":"example","c":"[April-18-2024|assistant] monitor_finetune(job_id) extracts current_epoch and validation_loss from job_details.events by checking for 'current_epoch' and 'validation_loss' keys in each event, printing them alongside job status until \"succeeded\" or \"failed\"."}
+{"t":"fine-tuning","p":"note","c":"[April-18-2024|user] User asked whether job status must be checked manually or if the API notifies on completion."}
+{"t":"fine-tuning","p":"constraint","c":"[April-18-2024|assistant] The OpenAI API does not automatically notify on fine-tuning job completion; status must be checked manually via openai.FineTune.retrieve."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] A polling script can be automated to check status and notify when done, e.g. via email, Slack, or a webhook."}
+{"t":"fine-tuning","p":"example","c":"[April-18-2024|assistant] Example send_email(subject, body, to_email) uses smtplib.SMTP('smtp.example.com', 587) with starttls() and login(), called from monitor_finetune when status is \"succeeded\" or \"failed\" to send a notification email."}
+{"t":"fine-tuning","p":"note","c":"[April-18-2024|user] User asked for an example of using the OpenAI fine-tuning API v1 to fine-tune GPT-4 on the clinical psychology dialogues dataset."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Full fine-tuning workflow: prepare dataset with prompt/completion keys, split and save to train_data.jsonl/val_data.jsonl, upload via openai.File.create, start via openai.FineTune.create, and monitor progress with monitor_finetune."}
+{"t":"fine-tuning","p":"example","c":"[April-18-2024|assistant] Full example script combines all steps with n_epochs=12, learning_rate_multiplier=0.1, batch_size=4, weight_decay=0.01 and monitor_finetune polling status every 60 seconds."}
+{"t":"fine-tuning","p":"warning","c":"[April-18-2024|user] User got an \"Invalid dataset format\" error during fine-tuning despite adjusting the dataset format."}
+{"t":"fine-tuning","p":"reference","c":"[April-18-2024|assistant] Each dataset entry must be a dict with 'prompt' (input text) and 'completion' (expected output text) keys."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Steps to fix: load/format dataset correctly, split into train/validation, save as JSONL, upload via openai.File.create, start via openai.FineTune.create, monitor progress."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Debugging tips: verify each entry has prompt and completion keys, verify JSONL files are correctly formatted, inspect uploaded files via the OpenAI dashboard or API, and check for additional error details."}
+{"t":"fine-tuning","p":"note","c":"[April-18-2024|user] User asked whether the dataset needs to be re-uploaded after making minor corrections."}
+{"t":"fine-tuning","p":"note","c":"[April-18-2024|assistant] Minor corrections not significantly altering structure/content may not require re-upload, but critical corrections should be re-uploaded for consistency and accuracy."}
+{"t":"fine-tuning","p":"warning","c":"[April-18-2024|assistant] Files are retained only for a period; if deleted or expired, they must be re-uploaded."}
+{"t":"fine-tuning","p":"procedure","c":"[April-18-2024|assistant] Re-upload steps: correct the dataset, save in JSONL format, re-upload via openai.File.create, and start/resume fine-tuning using the new file IDs."}
+{"t":"fine-tuning","p":"example","c":"[April-18-2024|assistant] Example re-upload uses clinical_dialogues_corrected.json, saving to train_data_corrected.jsonl and val_data_corrected.jsonl before re-uploading and calling openai.FineTune.create with the new file IDs, n_epochs=12, learning_rate_multiplier=0.1, batch_size=4, weight_decay=0.01."}

@@ -1,0 +1,7 @@
+{
+  "question_id": "0db4c65d",
+  "type": "temporal-reasoning",
+  "correct": true,
+  "abstained": false,
+  "reason": "Answer matches gold: 18 days."
+}

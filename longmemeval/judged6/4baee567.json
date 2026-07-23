@@ -1,0 +1,7 @@
+{
+ "question_id": "4baee567",
+ "type": "single-session-assistant",
+ "correct": false,
+ "abstained": true,
+ "reason": "Not an abstention question; gold provides a specific fact (12 times at Arrowhead) but model abstained instead of answering, so it is WRONG."
+}
